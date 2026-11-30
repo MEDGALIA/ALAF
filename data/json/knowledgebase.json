@@ -56,10 +56,10 @@
       "resource_name": "RDA Data Director Agentic AI Blueprint",
       "url": "https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/",
       "source_organization": "Microsoft, RDA",
-      "last_verified": "2026-11-19",
-      "verified_by": "@patbuen1",
+      "last_verified": "",
+      "verified_by": "",
       "added_edited_by": "@pbuendia",
-      "last_updated": "2026-11-19",
+      "last_updated": "2026-11-30",
       "version": "1.0",
       "publication_version_date": "2026-09-03",
       "resource_type": "Specification",
@@ -71,12 +71,16 @@
         "Workflows",
         "Implementation"
       ],
-      "alaf_checklist_mapping": [],
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access",
+        "Model Routing and Data Retention",
+        "Outbound Data Controls"
+      ],
       "relevance_to_research_cyberinfrastructure": "Makes data outputs FAIR at the point of publication",
       "maturity_level": "Emerging",
       "notes_key_takeaways": "",
       "discovery_date": "2026-05-26",
-      "_content_hash": "bbaf7094470246dcadc7aa85ec153666d9661e2308319f3f7f371601c9b717da"
+      "_content_hash": "2d6a22a7469db322dae26271daab08a089f32cb0685cb7fadc56ff4e352a219a"
     },
     {
       "id": "161f1860",
@@ -497,10 +501,10 @@
       "resource_name": "Anthropic Security Safeguards",
       "url": "https://code.claude.com/docs/en/security",
       "source_organization": "Anthropic",
-      "last_verified": "2026-09-01",
-      "verified_by": "Paty Buendia",
+      "last_verified": "",
+      "verified_by": "",
       "added_edited_by": "Claude",
-      "last_updated": "2026-09-01",
+      "last_updated": "2026-11-30",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Documentation",
@@ -514,13 +518,13 @@
       ],
       "alaf_checklist_mapping": [
         "Agent Manifesto",
-        "Zero Data Retention"
+        "Model Routing and Data Retention"
       ],
       "relevance_to_research_cyberinfrastructure": "Useful for research governance teams",
       "maturity_level": "Mature",
       "notes_key_takeaways": "Strong alignment with institutional risk controls.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "70f83d66f302be838a253bae0565697a0b89e59e2c210874c939cc67cbb15f18"
+      "_content_hash": "90d18b869021506d6290b52d38fcd467cc0b4e5cf126d3b277f8d3acd7956dba"
     },
     {
       "id": "69804f39",
@@ -898,10 +902,10 @@
       "resource_name": "OWASP Top 10 for Agentic Applications 2026",
       "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
       "source_organization": "OWASP GenAI Security Project",
-      "last_verified": "2026-08-31",
-      "verified_by": "Paty Buendia",
+      "last_verified": "",
+      "verified_by": "",
       "added_edited_by": "Claude",
-      "last_updated": "2026-08-31",
+      "last_updated": "2026-11-30",
       "version": "",
       "publication_version_date": "2026",
       "resource_type": "Security Guidance & Resources",
@@ -918,13 +922,14 @@
       ],
       "alaf_checklist_mapping": [
         "Runtime PII Screening",
-        "Human Approval Gate"
+        "Human Approval Gate",
+        "Service Identity and Delegated Access"
       ],
       "relevance_to_research_cyberinfrastructure": "Threat catalog for autonomous agents; names the risks a research platform must design against",
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Ten risk categories (ASI01-ASI10) for agents that plan, hold memory, and call tools, with threats and mitigations for each. Released December 2025, globally peer-reviewed. CC BY-SA 4.0, so it can be adapted with attribution. Initiative: https://github.com/genai-security-project/",
       "discovery_date": "2026-08-31",
-      "_content_hash": "ff4c3dc0a96b16eee566629ceb5132a7c62d33ef9f8c5bff5225432b3d29890b"
+      "_content_hash": "61a83410a452748c05504eeec297ef3e258729fcbddadb020413705dcc2ebe13"
     },
     {
       "id": "c580e5f8",

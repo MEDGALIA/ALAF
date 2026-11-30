@@ -27,6 +27,13 @@
       "version": "current",
       "url": "https://schema.org/CreativeWork",
       "notes": "Universal web-metadata vocabulary. Exact-type matches applied directly (e.g. APIReference, BlogPosting, ScholarlyArticle, SoftwareSourceCode, Dataset). For highly specific AI-radar terms with no exact schema.org type, the broader parent type is applied instead (e.g. several terms map to TechArticle) -- this is schema.org's own intended usage pattern (broad type + a custom category property), not a forced fit, but it means several distinct Resource Type terms intentionally share one Ontology ID here, unlike EDAM/ACM-CCS/NIST-AI-RMF where each backed term has its own distinct match."
+    },
+    {
+      "id": "ALAF-CHECKLIST",
+      "name": "ALAF Readiness Checklist",
+      "version": "0.2",
+      "url": "https://github.com/MEDGALIA/ALAF/blob/main/data/alaf/ALAF_CHECKLIST.md",
+      "notes": "Internal id namespace for data/alaf/ALAF_CHECKLIST.md items (ALAF-01..ALAF-09). Not a public ontology, defined here only so the Ontology/Ontology ID columns can carry a stable id, so a heading's wording can change without breaking the link to tagged Radar rows."
     }
   ],
   "columns": [
@@ -833,56 +840,72 @@
         {
           "name": "Remediate Oversharing",
           "definition": "Audit and tighten every mechanism that can grant access to the data, before the agent gets it.",
-          "ontology": "",
-          "ontology_id": "",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-01",
           "ontology_url": "",
           "colour": ""
         },
         {
           "name": "Deidentify Data",
           "definition": "Find and remove or hide sensitive information in the data before agents can reach it.",
-          "ontology": "",
-          "ontology_id": "",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-02",
           "ontology_url": "",
           "colour": ""
         },
         {
           "name": "Agent Manifesto",
           "definition": "The written rules governing agents, which they must read before tasks touching new data.",
-          "ontology": "",
-          "ontology_id": "",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-04",
           "ontology_url": "",
           "colour": ""
         },
         {
           "name": "Runtime PII Screening",
           "definition": "A check between the agent and each new data source, with findings written where the agent cannot read them.",
-          "ontology": "",
-          "ontology_id": "",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-05",
           "ontology_url": "",
           "colour": ""
         },
         {
           "name": "Human Approval Gate",
           "definition": "A named human must approve consequential actions, and the agent cannot bypass the gate.",
-          "ontology": "",
-          "ontology_id": "",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-06",
           "ontology_url": "",
           "colour": ""
         },
         {
           "name": "Provenance and Reversibility",
           "definition": "A record of what the agent did and who approved it, plus the ability to undo it.",
-          "ontology": "",
-          "ontology_id": "",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-07",
           "ontology_url": "",
           "colour": ""
         },
         {
-          "name": "Zero Data Retention",
-          "definition": "Third-party AI APIs configured for zero data retention, with the prompt caching TTL checked separately.",
-          "ontology": "",
-          "ontology_id": "",
+          "name": "Model Routing and Data Retention",
+          "definition": "Where each model route sends data, the authorized retention mode, and the prompt caching TTL checked separately.",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-03",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Service Identity and Delegated Access",
+          "definition": "How the agent authenticates and whose authority it acts under, including delegated and machine identities.",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-08",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Outbound Data Controls",
+          "definition": "What the agent may send out, to which destinations, and how that is enforced and observed.",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-09",
           "ontology_url": "",
           "colour": ""
         }

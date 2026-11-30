@@ -71,8 +71,17 @@ function isTableDelimiter(line) {
   return /^\|[\s:|-]+\|$/.test(line) && line.includes("-");
 }
 
+// A stable per-item id for linking the checklist to the Radar, e.g.
+// "<!-- alaf-id: ALAF-03 -->" under a heading. Not real Markdown comment
+// support, only this one tagged form, so it stays invisible here too. (#45)
+const ALAF_ID_LINE = /^<!--\s*alaf-id:\s*[A-Za-z0-9_-]+\s*-->$/;
+
 export function renderMarkdown(md) {
-  const lines = escapeHtml(md).split(/\r?\n/);
+  const stripped = md
+    .split(/\r?\n/)
+    .filter((line) => !ALAF_ID_LINE.test(line.trim()))
+    .join("\n");
+  const lines = escapeHtml(stripped).split(/\r?\n/);
   const out = [];
   let list = null; // "ul" | "ol"
   let para = [];

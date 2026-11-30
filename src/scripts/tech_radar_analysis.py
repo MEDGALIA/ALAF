@@ -44,6 +44,7 @@ DEFAULT_OUT = Path("data/reports/workbook_analysis.md")
 # two drift apart silently when either side is edited. See find_checklist_drift.
 CHECKLIST_COLUMN = "ALAF Checklist Mapping"
 DEFAULT_CHECKLIST = Path("data/alaf/ALAF_CHECKLIST.md")
+ONTOLOGY_STANDARD = "ALAF-CHECKLIST"
 
 NAME_LIKE_HEADERS = {"verified by", "source organization", "resource name"}
 DATE_EXPECTED_HEADERS = {"last verified", "deprecation date", "publication date", "discovery date"}
@@ -194,44 +195,70 @@ def find_checklist_drift(schema: dict, checklist_path: Path) -> dict | None:
     if col is None or not checklist_path.exists():
         return None
 
-    # Headings look like "## 3. Agent Manifesto" or "## (3) Agent Manifesto".
-    # Only the parenthesized form was matched before, so the scan silently
-    # found zero items after the checklist was renumbered. (#40)
-    headings = re.findall(
-        r"^##\s*(?:\(\d+\)|\d+\.)\s*(.+?)\s*$",
-        checklist_path.read_text(encoding="utf-8"),
+    # Headings look like "## 3. Agent Manifesto" or "## (3) Agent Manifesto",
+    # optionally followed by a stable id comment: "<!-- alaf-id: ALAF-03 -->".
+    # The id survives a wording change; the name match below is the fallback
+    # for an item that was never given one. (#45)
+    heading_re = re.compile(
+        r"^##\s*(?:\(\d+\)|\d+\.)\s*(?P<title>.+?)\s*$"
+        r"(?:\r?\n<!--\s*alaf-id:\s*(?P<id>[A-Za-z0-9_-]+)\s*-->)?",
         flags=re.MULTILINE,
     )
+    items = [
+        (m.group("title"), m.group("id"))
+        for m in heading_re.finditer(checklist_path.read_text(encoding="utf-8"))
+    ]
+    headings = [title for title, _id in items]
     terms = [t["name"] for t in col["terms"]]
 
     def norm(s: str) -> str:
         return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
-    # A term may be a shortened form of its heading, since cells hold several.
-    # Prefix matches are reported but not counted as drift; only a term that
-    # matches no heading at all has rotted.
-    unmatched_terms = list(terms)
+    unmatched_items = list(items)
+    unmatched_terms = list(col["terms"])
+
+    # Pass 1: match on the stable id, which survives either side being
+    # reworded. ONTOLOGY_STANDARD scopes it, so a term's Ontology ID is only
+    # read as a checklist id when it actually points at that standard.
+    for title, item_id in list(unmatched_items):
+        if not item_id:
+            continue
+        term = next(
+            (
+                t for t in unmatched_terms
+                if t["ontology"] == ONTOLOGY_STANDARD and t["ontology_id"] == item_id
+            ),
+            None,
+        )
+        if term:
+            unmatched_items.remove((title, item_id))
+            unmatched_terms.remove(term)
+
+    # Pass 2: name match for anything pass 1 left, so an item never given an
+    # id is still checked. A term may be a shortened form of its heading,
+    # since cells hold several. Prefix matches are reported but not counted
+    # as drift; only a term that matches no heading at all has rotted.
     unmapped_items, shortened = [], []
-    for heading in headings:
-        h = norm(heading)
-        exact = next((t for t in unmatched_terms if norm(t) == h), None)
+    for title, _item_id in unmatched_items:
+        h = norm(title)
+        exact = next((t for t in unmatched_terms if norm(t["name"]) == h), None)
         if exact:
             unmatched_terms.remove(exact)
             continue
-        prefix = next((t for t in unmatched_terms if h.startswith(norm(t))), None)
+        prefix = next((t for t in unmatched_terms if h.startswith(norm(t["name"]))), None)
         if prefix:
             unmatched_terms.remove(prefix)
-            shortened.append((prefix, heading))
+            shortened.append((prefix["name"], title))
             continue
-        unmapped_items.append(heading)
+        unmapped_items.append(title)
 
     return {
         "checklist_path": checklist_path,
         "headings": headings,
         "terms": terms,
-        "unmapped_items": unmapped_items,   # checklist item with no term
-        "orphan_terms": unmatched_terms,    # term with no item -- the rot case
-        "shortened": shortened,             # (term, heading) deliberate short forms
+        "unmapped_items": unmapped_items,            # checklist item with no term
+        "orphan_terms": [t["name"] for t in unmatched_terms],  # term with no item
+        "shortened": shortened,                      # (term, heading) deliberate short forms
     }
 
 
