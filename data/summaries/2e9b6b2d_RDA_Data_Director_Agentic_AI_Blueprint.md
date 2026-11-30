@@ -4,7 +4,7 @@ resource_name: RDA Data Director Agentic AI Blueprint
 url: https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/
 summarized_date: 2026-11-19
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@patbuen1"
 ---
 
 RDA-Microsoft community specification (v1.0, August 2026) for an agentic AI tool, the "Data Director", that helps researchers prepare and deposit FAIR-aligned research data. This summary covers only what is relevant to ALAF's scope: evaluating agentic system architecture and implementations used on scientific research data. It does not write policy, so the FAIR/CARE substantive content, RDA governance mechanics, and operational/business guidance are skipped. The architecture principles, non-functional requirements, and evaluation framework are the parts directly reusable as evaluation criteria.
