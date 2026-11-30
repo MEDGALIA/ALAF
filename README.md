@@ -32,8 +32,9 @@ change becomes a pull request another curator reviews. See
 
 ## ALAF Readiness Checklist
 
-A self-assessment an organization completes before giving AI agents access to its
-data. Seven items, each with a blocker rule.
+Use this self-assessment before giving AI agents access to organizational data. Apply it to a named deployment and data scope.
+Record the evidence for each result. For model routes, record authorization, effective retention and the result of the outbound test as separate evidence.
+
 
 - Read it in the browser: [ALAF Readiness Checklist](https://medgalia.github.io/ALAF/#checklist)
 - Read the source file: [data/alaf/ALAF_CHECKLIST.md](data/alaf/ALAF_CHECKLIST.md)

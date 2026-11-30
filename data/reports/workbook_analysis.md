@@ -56,7 +56,7 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### ALAF Checklist Mapping (`controlled_multi`)
 
-- Vocabulary size: 7; distinct values in use: 6
+- Vocabulary size: 9; distinct values in use: 8
 - Used but **not in `Vocabulary`**: none
 - In `Vocabulary` but **never used**: `Deidentify Data`
 
@@ -72,7 +72,6 @@ Populated rows with an empty controlled-vocabulary cell.
 
 **Knowledgebase**
 - row 2: `022e4e1c` is missing `ALAF Checklist Mapping`
-- row 3: `2e9b6b2d` is missing `ALAF Checklist Mapping`
 - row 4: `161f1860` is missing `ALAF Checklist Mapping`
 - row 5: `abbd844c` is missing `ALAF Checklist Mapping`
 - row 6: `b71baded` is missing `ALAF Checklist Mapping`
@@ -111,7 +110,7 @@ Populated rows with an empty controlled-vocabulary cell.
 
 ## Ontology coverage
 
-Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), `ACM-CCS` (https://dl.acm.org/ccs), `Schema.org` (https://schema.org/CreativeWork)
+Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), `ACM-CCS` (https://dl.acm.org/ccs), `Schema.org` (https://schema.org/CreativeWork), `ALAF-CHECKLIST` (https://github.com/MEDGALIA/ALAF/blob/main/data/alaf/ALAF_CHECKLIST.md)
 
 ### Resource Type
 
@@ -130,8 +129,8 @@ Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (
 
 ### ALAF Checklist Mapping
 
-- Standards-backed terms (0): none
-- **Not backed by any standard** (7): `Agent Manifesto`, `Deidentify Data`, `Human Approval Gate`, `Provenance and Reversibility`, `Remediate Oversharing`, `Runtime PII Screening`, `Zero Data Retention`
+- Standards-backed terms (9): `Agent Manifesto → ALAF-CHECKLIST`, `Deidentify Data → ALAF-CHECKLIST`, `Human Approval Gate → ALAF-CHECKLIST`, `Model Routing and Data Retention → ALAF-CHECKLIST`, `Outbound Data Controls → ALAF-CHECKLIST`, `Provenance and Reversibility → ALAF-CHECKLIST`, `Remediate Oversharing → ALAF-CHECKLIST`, `Runtime PII Screening → ALAF-CHECKLIST`, `Service Identity and Delegated Access → ALAF-CHECKLIST`
+- **Not backed by any standard** (0): none
 
 ### Maturity Level
 
@@ -153,6 +152,6 @@ Term pairs where one term's words are a subset of the other's. These were left a
 
 ## ALAF Checklist Mapping vs the checklist
 
-Source: `data/alaf/ALAF_CHECKLIST.md` (7 items, 7 vocabulary terms)
+Source: `data/alaf/ALAF_CHECKLIST.md` (9 items, 9 vocabulary terms)
 
 In sync: every checklist item has a term and every term has an item.

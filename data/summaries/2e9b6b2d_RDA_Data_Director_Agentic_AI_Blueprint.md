@@ -4,7 +4,7 @@ resource_name: RDA Data Director Agentic AI Blueprint
 url: https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/
 summarized_date: 2026-11-19
 summarized_by: Claude Sonnet 5
-reviewed_by: pbuendia
+reviewed_by:
 ---
 
 RDA-Microsoft community specification (v1.0, August 2026) for an agentic AI tool, the "Data Director", that helps researchers prepare and deposit FAIR-aligned research data. This summary covers only what is relevant to ALAF's scope: evaluating agentic system architecture and implementations used on scientific research data. It does not write policy, so the FAIR/CARE substantive content, RDA governance mechanics, and operational/business guidance are skipped. The architecture principles, non-functional requirements, and evaluation framework are the parts directly reusable as evaluation criteria.
@@ -14,7 +14,7 @@ RDA-Microsoft community specification (v1.0, August 2026) for an agentic AI tool
 Of the Blueprint's 14 principles, these map directly onto system-architecture evaluation rather than FAIR/CARE policy:
 
 - **Security by Design (P3)**: encryption, role-based access, and audit logging must be the default configuration, not opt-in.
-- **Human in the Loop (P4)**: no consequential or irreversible action proceeds without explicit human approval. Distinguishes human-in-the-loop (approval required before acting) from human-on-the-loop (ongoing monitoring with override), and requires each workflow to document which applies.
+- **Human in the Loop (P4)**: no consequential or irreversible action proceeds without explicit human approval, with human-in-the-loop and human-on-the-loop oversight modes documented per workflow.
 - **Full Traceability (P5)**: every agent action and output must be traceable to its inputs, agent version, and human authorization, recorded as a directed graph using a standard such as PROV-O.
 - **Data Sovereignty (P10)**: residency requirements extend beyond the dataset itself to AI processing, logs, temporary files, backups, and embeddings.
 - **Deploy Anywhere (P11)**: must not require cloud infrastructure as a prerequisite; a minimum viable deployment must exist for resource-constrained environments.
@@ -32,7 +32,7 @@ Section 7.2 defines measurable quality standards, several of which are directly 
 
 ## Reference architecture
 
-Section 9 lays out a layered architecture (presentation, application, AI, data, platform/integration) with named agent roles: Planning, Linking, Metadata, Repository, Provenance, and Validation agents, each with a defined scope. This is a concrete worked example of decomposing an agentic system into auditable components, useful as a comparison point when assessing other VT Radar entries' architecture diagrams.
+Section 9 lays out a layered architecture (presentation, application, AI, data, platform/integration) with named agent roles: Planning, Linking, Metadata, Repository, Provenance, and Validation agents, each with a defined scope. The platform layer names a dedicated Identity Management component, the authentication/authorization backbone for users, services and agents, a concrete architectural answer to C13's agent-identity requirement. This is a worked example of decomposing an agentic system into auditable components, useful when assessing other VT Radar entries' architecture diagrams.
 
 ## Evaluation framework and its caveats
 

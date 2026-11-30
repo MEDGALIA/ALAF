@@ -1,8 +1,8 @@
-﻿---
+---
 title: ALAF Readiness Checklist
 updated_date: 2026-11-30
 updated_by: "@pbuendia"
-reviewed_by: "@patbuen1"
+reviewed_by:
 ---
 
 # ALAF Readiness Checklist
@@ -29,6 +29,7 @@ For each applicable item, identify the owner and scope, define the expected resu
 ---
 
 ## 1. Remediate Oversharing
+<!-- alaf-id: ALAF-01 -->
 
 **Question**: Before granting access, have you audited every mechanism that can grant access to the data the agent will reach, corrected excessive permissions and verified the resulting access?
 
@@ -46,6 +47,7 @@ For each applicable item, identify the owner and scope, define the expected resu
 ---
 
 ## 2. Deidentify Data
+<!-- alaf-id: ALAF-02 -->
 
 **Question**: Have you verified that the data the agent will access meets your deidentification requirements and corrected any gaps?
 
@@ -61,6 +63,7 @@ For each applicable item, identify the owner and scope, define the expected resu
 ---
 
 ## 3. Model Routing and Data Retention
+<!-- alaf-id: ALAF-03 -->
 
 **Question:** Have you set and verified the data and retention rules for each model route?
 
@@ -71,14 +74,15 @@ For each applicable item, identify the owner and scope, define the expected resu
 
 | Scenario | Required safeguard |
 | --- | --- |
-| **Approved metadata sent to an external API** | Send only approved fields. Standard retention is acceptable within institutional policy. Metadata containing PHI follows the PHI rules. |
-| **Data containing PHI** | Process in an institution-controlled environment (preferred), air-gapped where required, **or** use an external route with verified zero data retention (ZDR), approval for the specific use and a business associate agreement (BAA) where required. Apply institutional access and retention rules to the chosen route. Suspend processing if neither route meets these conditions. [HHS guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html) |
+| **Approved metadata sent to an external API** | Send only approved fields. Standard retention is acceptable within institutional policy. Apply the PHI rules to metadata containing PHI. |
+| **Data containing PHI** | Prefer an institution-controlled environment, air-gapped where required. Use an external route only with approval for the specific use, a business associate agreement where required, and verified retention within approved limits. Require zero data retention only where policy or agreement calls for it. [HHS cloud computing guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html) |
 
-**Evidence check.** For external routes, record agreement coverage where applicable and the active retention mode for the exact account, project, endpoint and features, including caching, logs and exceptions. Run the synthetic test in [item 9](#9-outbound-data-controls) to verify what each route receives. Mark `Not applicable` when the workflow uses no model.
+**Evidence check.** For external routes, record agreement coverage where applicable and the active retention mode for the exact account, project, endpoint and features, including caching, logs and exceptions. Run the synthetic test in [item 9](#9-outbound-data-controls) to verify what each route receives. Mark `Yes` when both checks support the policy. Mark `No` when a required safeguard is missing or verification shows retention exceeds the approved limit, and keep the route disabled for the affected data class until fixed. Mark `Not applicable` when the workflow uses no model.
 
 ---
 
 ## 4. Agent Manifesto
+<!-- alaf-id: ALAF-04 -->
 
 **Question**: Have you defined the agent's data governance rules, put them into use and verified that they govern work with new data?
 
@@ -96,6 +100,7 @@ The manifesto must contain your data governance rules and be written in concise,
 ---
 
 ## 5. Runtime PII Screening
+<!-- alaf-id: ALAF-05 -->
 
 **Question**: Have you implemented and tested screening before the agent receives each in-scope data source, including that detailed findings are available only to authorised reviewers?
 
@@ -113,6 +118,7 @@ The manifesto must contain your data governance rules and be written in concise,
 ---
 
 ## 6. Human Approval Gate
+<!-- alaf-id: ALAF-06 -->
 
 **Question**: Have you implemented a gate for every consequential agent action and tested that the workflow holds the action until a named, authorised human approves it?
 
@@ -133,6 +139,7 @@ Two things are required, and the second is the one usually missed:
 ---
 
 ## 7. Provenance and Reversibility
+<!-- alaf-id: ALAF-07 -->
 
 **Question**: Have you demonstrated that you can reconstruct consequential actions and denials, recover reversible changes and apply safeguards before irreversible effects?
 
@@ -148,6 +155,7 @@ Two things are required, and the second is the one usually missed:
 ---
 
 ## 8. Service Identity and Delegated Access
+<!-- alaf-id: ALAF-08 -->
 
 **Question.** Have you identified each service that accepts or delegates work and verified that authentication, where required, and authorisation are enforced for the requested data, operation and project?
 
@@ -161,6 +169,7 @@ Two things are required, and the second is the one usually missed:
 ---
 
 ## 9. Outbound Data Controls
+<!-- alaf-id: ALAF-09 -->
 
 **Question.** Did you plan a test, and have you tested or verified that the deployment enforces which data each agent or service sends to a model, tool, remote agent or repository, and to which destination?
 

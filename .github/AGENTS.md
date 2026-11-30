@@ -59,6 +59,8 @@ Every push of a docker release tag triggers a full multi-arch Docker build (~20â
 
 ## 8. Commenting style and guide editing
 
+In this repo we use get-to-the-point language.
+
 Keep code comments and user/developer guides concise. A mention of why a decision was made has to be one sentence or shorter. Avoid AI-Slop. No em-dashes, instead use commas or reformulate. Mention, if applicable, the Github issue number that is relevant by adding it in parenthesis. Do not refer to files in .gitignore.
 
 What is AI-slop?
