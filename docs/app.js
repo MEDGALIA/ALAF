@@ -8,6 +8,7 @@ import {
   DEFAULT_SHEET,
   SUMMARIES_DIR,
   CHECKLIST_PATH,
+  SUMMARY_MAX_CHARS,
   VERIFY_WORKFLOW_FILE,
   STALE_VERIFICATION_DAYS,
   TOKEN_HELP_URL,
@@ -553,6 +554,7 @@ function openSummaryEditor(record, sheetName, markdown) {
     <div class="editor">
       <div class="editor__tabs" role="tablist">
         <button type="button" class="editor__tab is-active" role="tab" aria-selected="true" data-tab="write">Write</button>
+        <span class="editor__counter" id="summary-char-count" aria-live="polite"></span>
         <button type="button" class="editor__tab" role="tab" aria-selected="false" data-tab="preview">Preview</button>
       </div>
       <textarea id="summary-text" class="editor__text" rows="16"
@@ -567,6 +569,15 @@ function openSummaryEditor(record, sheetName, markdown) {
 
   const text = $("#summary-text");
   const preview = $("#summary-preview");
+  const counter = $("#summary-char-count");
+  const updateCounter = () => {
+    const len = text.value.length;
+    counter.textContent = `${len} / ${SUMMARY_MAX_CHARS}`;
+    counter.classList.toggle("is-over", len > SUMMARY_MAX_CHARS);
+  };
+  updateCounter();
+  text.addEventListener("input", updateCounter);
+
   $$(".editor__tab", host).forEach((tab) =>
     tab.addEventListener("click", () => {
       const showPreview = tab.dataset.tab === "preview";
@@ -586,8 +597,16 @@ function openSummaryEditor(record, sheetName, markdown) {
 }
 
 function stageSummary(record, sheetName, body) {
-  if (!body.trim()) {
+  const trimmed = body.trim();
+  if (!trimmed) {
     toast("Summary is empty, nothing to stage.", { type: "error" });
+    return;
+  }
+  if (trimmed.length > SUMMARY_MAX_CHARS) {
+    toast(
+      `Summary is ${trimmed.length} characters, ${trimmed.length - SUMMARY_MAX_CHARS} over the ${SUMMARY_MAX_CHARS} limit. Shorten it before staging.`,
+      { type: "error" }
+    );
     return;
   }
   state.stagedSummaries.set(record.id, {

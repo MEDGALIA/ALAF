@@ -7,6 +7,9 @@ export const DICTIONARY_FILE = "dictionary.json";
 export const SUMMARIES_DIR = "data/summaries";
 export const CHECKLIST_PATH = "data/alaf/ALAF_CHECKLIST.md";
 
+// Body only, the front matter header is written separately and never counts. (#55)
+export const SUMMARY_MAX_CHARS = 5000;
+
 // Reads go here: no rate limit and CORS-enabled for public repos, unlike the
 // 60/hour unauthenticated REST API. Writes still use the API. (#36)
 export const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}`;
