@@ -68,6 +68,8 @@ A summary is a short Markdown note about the resource, shown in the panel.
 
 Do not type the `---` header block. Your handle and today's date are written for you, and the reviewer's name is filled in when the change is approved.
 
+Before writing a summary for a brand-new resource, see [VT_RADAR_Contributing.md](VT_RADAR_Contributing.md) for what belongs on the VT Radar and what does not.
+
 ### 4. Submit
 
 Click **Open pull request** in `Staged edits`. A link to the pull request appears. Your edits are now waiting for a reviewer, and your staged list is cleared.

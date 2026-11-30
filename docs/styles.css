@@ -220,8 +220,10 @@ textarea { resize: vertical; }
 /* ---- Buttons ---- */
 
 .btn {
+  display: inline-block;
   font: inherit;
   font-weight: 500;
+  text-decoration: none;
   cursor: pointer;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
@@ -505,6 +507,15 @@ textarea { resize: vertical; }
 }
 
 .editor__tab.is-active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+
+.editor__counter {
+  align-self: center;
+  margin-left: var(--s1);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.editor__counter.is-over { color: var(--danger); font-weight: 600; }
 
 .editor__text {
   width: 100%;
