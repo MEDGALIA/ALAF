@@ -855,7 +855,7 @@
         },
         {
           "name": "Agent Manifesto",
-          "definition": "The written rules governing agents, which they must read before tasks touching new data.",
+          "definition": "Written data governance rules the agent must read before any task touching new data, stated as explicit prohibitions and verified to actually govern that work.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-04",
           "ontology_url": "",
@@ -863,7 +863,7 @@
         },
         {
           "name": "Runtime PII Screening",
-          "definition": "A check between the agent and each new data source, with findings written where the agent cannot read them.",
+          "definition": "A tested check between the agent and each new data source that screens for personal information, with findings visible only to authorised reviewers, never the agent.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-05",
           "ontology_url": "",
@@ -879,7 +879,7 @@
         },
         {
           "name": "Provenance and Reversibility",
-          "definition": "A record of what the agent did and who approved it, plus the ability to undo it.",
+          "definition": "A traceable record of agent actions and approvals, with reversible changes recoverable and preventive safeguards in place before any irreversible effect.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-07",
           "ontology_url": "",

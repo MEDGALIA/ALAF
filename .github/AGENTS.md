@@ -49,7 +49,7 @@ Document reusable scripts in a developer guide (.md). One-off scripts can be ski
 
 ## 6. Always investigate inconsistencies that look like errors
 Something that looks like an error may not cause a failure but if spotted, it should be investigated and reported. Example:  
-Agent was correcting errors in docker\github-workflows-docker-publish.yml but for some reason the file corrections did not affect the workflow as images were being pushed correctly to a docker repo. 
+Agent was correcting errors in docker\github-workflows-docker-publish.yml but for some reason the file corrections did not affect the workflow as images were being pushed to a docker repo with the errors. 
 The agent was using that file by error and did not realize that the file is old and irrelevant. We later deleted it.
 Always investigate WHY something has no effect and if so, then we do not need to keep it or it will confuse the AI agent and the developer.
 
@@ -114,21 +114,49 @@ DO NOT repeat yourself.
 
 Example:
 Line 266: For a bulk mechanical edit (a typo fixed across 12 rows), the curator did not re-check 12 URLs, so auto-stamping would inflate verification.
-and a few lines down you wrote: 
+and a few lines down it wrote: 
 Line 272: Worked example: a typo fixed across 12 rows. The curator did not re-open 12 URLs. Without the label, all 12 are marked verified, a false claim. With it, none are. No friction in the common case (one row, genuinely checked), one click in the case that would otherwise lie.
 
-They say the same thing! Mention it once. Reference the first mention where needed.
+Agent said the same thing twice! 
 
-## 14. Add ToDo Checklists
+Claim something once. Reference the first mention fo the claim where needed.
 
-Please add ToDo Checklists in these format at the top of each issue or planning file. Keep it short and link to sections with more details.
+## 14. Use checklists in this format
+
+Add a checklist in this format on top of every issue or implementation .md file we are working on, this is from another project:
 ```
 ## ToDo Checklist
-- [x] 0. Save this approved plan as `developer_guides/VANTAGE-Tech-Radar-Sync-Plan.md`
+- [x] 0. Save this approved plan as `drafts/Radar-Sync-Plan.md`
 - [x] 1. Add `openpyxl` to `src/scripts/requirements.txt` and install into `.venv`
-- [x] 2. Write `src/scripts/radar_sync_common.py` (shared helpers, reusable across any architecture)
-- [x] 3. Write the read-only data-quality scan as described in section `Data Quality Scan`
+- [x] 2. Write `src/scripts/radar_sync.py` (shared helpers, reusable across any architecture)
+- [x] 3. Write the read-only data-quality scan (since renamed `src/scripts/radar_analysis.py`). See section `Data Quality Scan`
 ```
+
+Also add a Checklist for User Step-by-Step Tests. Example:
+```
+## User test
+
+On `http://localhost:8085/#/register-study` (ToDo 3), then on fairlyz.com (ToDo 6). Each step names
+the issue it checks.
+
+- [ ] 1. `npm run build` in WSL at the repo root; `public.com/main.*.js` gets the current time.
+         Restart nothing; reload the page
+- [ ] 2. Open DevTools (F12): Console, and Network filtered on `TEMP`
+- [ ] 3. Fill in step 1, Next, fill in step 2's required fields
+- [ ] 4. Select Featured Image, choose Blur, choose your image.
+         While "Uploading…" shows, Save and Register are disabled (issue 5)
+```
+
+Also add a Checklist for Q&A containing Question by the Agent or USer and Answers. Example:
+```
+## Q&A
+
+- [ ] 1. Does 40_AbsentAdverseEvent count as a severity? 
+**Answer:**
+- [ ] 2. Are the proposed statuses right?  
+**Answer:**
+```
+
 ## 15. Do not git commit and always work in a branch
 
 Agent will not git commit, git push, open a PR and merge. Agent will ask the user to do it.

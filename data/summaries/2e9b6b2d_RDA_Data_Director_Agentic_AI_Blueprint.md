@@ -4,10 +4,10 @@ resource_name: RDA Data Director Agentic AI Blueprint
 url: https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/
 summarized_date: 2026-11-19
 summarized_by: Claude Sonnet 5
-reviewed_by: "@patbuen1"
+reviewed_by:
 ---
 
-RDA-Microsoft community specification (v1.0, August 2026) for an agentic AI tool, the "Data Director", that helps researchers prepare and deposit FAIR-aligned research data. This summary covers only what is relevant to ALAF's scope: evaluating agentic system architecture and implementations used on scientific research data. It does not write policy, so the FAIR/CARE substantive content, RDA governance mechanics, and operational/business guidance are skipped. The architecture principles, non-functional requirements, and evaluation framework are the parts directly reusable as evaluation criteria.
+RDA-Microsoft community specification (v1.0, dated August 2026, with the endorsed edition published 3 September 2026) for an agentic AI tool, the "Data Director", that helps researchers prepare and deposit FAIR-aligned research data. This summary covers only what is relevant to ALAF's scope: evaluating agentic system architecture and implementations used on scientific research data. It does not write policy, so the FAIR/CARE substantive content, RDA governance mechanics, and operational/business guidance are skipped. The architecture principles, non-functional requirements, and evaluation framework are the parts directly reusable as evaluation criteria.
 
 ## Architecture principles relevant to evaluating an agentic system
 
@@ -33,6 +33,12 @@ Section 7.2 defines measurable quality standards, several of which are directly 
 ## Reference architecture
 
 Section 9 lays out a layered architecture (presentation, application, AI, data, platform/integration) with named agent roles: Planning, Linking, Metadata, Repository, Provenance, and Validation agents, each with a defined scope. The platform layer names a dedicated Identity Management component, the authentication/authorization backbone for users, services and agents, a concrete architectural answer to C13's agent-identity requirement. This is a worked example of decomposing an agentic system into auditable components, useful when assessing other VT Radar entries' architecture diagrams.
+
+## Why this resource carries its three checklist tags
+
+- **Model Routing and Data Retention**: P9 and C12 cover institutional retention policy; P10 and C4 cover residency. A model provider's actual retention setting still needs that provider's own source as evidence.
+- **Service Identity and Delegated Access**: C1, C13 and the Identity Management component in Section 9.6 connect access control and agent attribution to a concrete architecture piece, covered above under `Reference architecture`.
+- **Outbound Data Controls**: C2 covers minimising sensitive output; C4 and P10 cover where data may be processed or transferred. The Blueprint states the requirement but leaves verifying each outbound route to the implementation.
 
 ## Evaluation framework and its caveats
 

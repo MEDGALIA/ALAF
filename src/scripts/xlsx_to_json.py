@@ -1,9 +1,10 @@
 """Convert the VT Radar workbook into JSON: one file per data sheet, plus a
 hierarchical schema file built from the metadata tabs.
 
-Bootstraps data/json/ from data/VANTAGE-Technology-Radar.xlsx, and is re-run
-whenever the xlsx changes (by hand, or by the GitHub Action that reacts to an
-uploaded xlsx in a PR).
+Mirrors the xlsx into data/json/, re-run whenever the xlsx changes (by hand, or
+by the GitHub Action reacting to an uploaded xlsx in a PR). This is one of two
+one-way syncs; the other is json_to_xlsx.py. Whichever side a human just
+edited is authoritative for that run, never both at once.
 
 The Dictionary/Vocabulary/Standards tabs are the schema, not records. They
 become data/json/dictionary.json, with each column's controlled-vocabulary

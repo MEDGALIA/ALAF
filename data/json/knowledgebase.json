@@ -902,8 +902,8 @@
       "resource_name": "OWASP Top 10 for Agentic Applications 2026",
       "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
       "source_organization": "OWASP GenAI Security Project",
-      "last_verified": "2026-11-30",
-      "verified_by": "@patbuen1",
+      "last_verified": "",
+      "verified_by": "",
       "added_edited_by": "Claude",
       "last_updated": "2026-11-30",
       "version": "",
@@ -923,23 +923,24 @@
       "alaf_checklist_mapping": [
         "Runtime PII Screening",
         "Human Approval Gate",
-        "Service Identity and Delegated Access"
+        "Service Identity and Delegated Access",
+        "Outbound Data Controls"
       ],
       "relevance_to_research_cyberinfrastructure": "Threat catalog for autonomous agents; names the risks a research platform must design against",
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Ten risk categories (ASI01-ASI10) for agents that plan, hold memory, and call tools, with threats and mitigations for each. Released December 2025, globally peer-reviewed. CC BY-SA 4.0, so it can be adapted with attribution. Initiative: https://github.com/genai-security-project/",
       "discovery_date": "2026-08-31",
-      "_content_hash": "61a83410a452748c05504eeec297ef3e258729fcbddadb020413705dcc2ebe13"
+      "_content_hash": "2b309328ef7671961dbbfa382434d3b72e4d2dda980dc6d75757a502f8b2496b"
     },
     {
       "id": "c580e5f8",
       "resource_name": "NIST AI RMF Playbook",
       "url": "https://airc.nist.gov/airmf-resources/playbook/",
       "source_organization": "NIST",
-      "last_verified": "2026-08-31",
-      "verified_by": "Paty Buendia",
+      "last_verified": "",
+      "verified_by": "",
       "added_edited_by": "Claude",
-      "last_updated": "2026-08-31",
+      "last_updated": "2026-11-30",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Governance Guidance",
@@ -956,13 +957,42 @@
       "alaf_checklist_mapping": [
         "Agent Manifesto",
         "Human Approval Gate",
-        "Provenance and Reversibility"
+        "Provenance and Reversibility",
+        "Outbound Data Controls"
       ],
       "relevance_to_research_cyberinfrastructure": "Focuses on 4 functions: Govern, Map, Measure, Manage. The Playbook is the companion document. NIST AI RMF 1.0 is used in this project's own vocabulary ",
       "maturity_level": "Mature",
       "notes_key_takeaways": "Companion to NIST AI RMF 1.0. Voluntary, free, and organised around Govern, Map, Measure and Manage, with suggested actions and references per outcome. Organisations take as many or as few suggestions as apply.",
       "discovery_date": "2026-08-31",
-      "_content_hash": "416fcf868aff2888adec183af0cc866bd8511a3488a5e8b72f1697a32d015bb6"
+      "_content_hash": "5cfbe39afefb87f8f320433f687b70917bcb758c1c34ba768e5663972ef4e23a"
+    },
+    {
+      "id": "419f37d3",
+      "resource_name": "OpenAI Enterprise Privacy",
+      "url": "https://openai.com/enterprise-privacy/",
+      "source_organization": "OpenAI",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude",
+      "last_updated": "2026-11-30",
+      "version": "",
+      "publication_version_date": "",
+      "resource_type": "Security Guidance & Resources",
+      "agentic_features_covered": [
+        "Risk Controls"
+      ],
+      "topic_focus": [
+        "Data governance",
+        "Security"
+      ],
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for API retention terms",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "API default: data retained up to 30 days. Zero data retention (ZDR) available for eligible endpoints with a qualifying use case, subject to OpenAI approval. For ChatGPT Enterprise, Edu or Healthcare, workspace admins set retention length.",
+      "discovery_date": "2026-11-30",
+      "_content_hash": "b93dab726d775296242ed7766bbb81876fbc13a80d646bfe395bad49141813df"
     }
   ]
 }
