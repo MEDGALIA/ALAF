@@ -554,11 +554,11 @@ function openSummaryEditor(record, sheetName, markdown) {
     <div class="editor">
       <div class="editor__tabs" role="tablist">
         <button type="button" class="editor__tab is-active" role="tab" aria-selected="true" data-tab="write">Write</button>
-        <span class="editor__counter" id="summary-char-count" aria-live="polite"></span>
         <button type="button" class="editor__tab" role="tab" aria-selected="false" data-tab="preview">Preview</button>
       </div>
       <textarea id="summary-text" class="editor__text" rows="16"
         aria-label="Summary Markdown">${escapeHtml(markdown)}</textarea>
+      <span class="editor__counter" id="summary-char-count" aria-live="polite"></span>
       <div id="summary-preview" class="editor__preview" hidden></div>
       <p class="field__hint">Saved as summarized_by ${escapeHtml(state.user?.login ? "@" + state.user.login : "you")}, ${todayIso()}. Front matter is written for you.</p>
       <div class="editor__actions">
@@ -589,6 +589,7 @@ function openSummaryEditor(record, sheetName, markdown) {
       if (showPreview) preview.innerHTML = renderMarkdown(text.value);
       preview.hidden = !showPreview;
       text.hidden = showPreview;
+      counter.hidden = showPreview;
     })
   );
 

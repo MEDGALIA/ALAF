@@ -1,8 +1,10 @@
 """Regenerate the VT Radar xlsx from data/json/*.json.
 
-data/json/ is the source of truth; the xlsx is a generated artifact for human
-consumption. Rebuilds the entire workbook from scratch every run, every sheet,
-row and metadata tab, and never reads the previous xlsx.
+Mirrors data/json/ into the xlsx for human consumption. This is one of two
+one-way syncs; the other is xlsx_to_json.py. Whichever side a human just
+edited is authoritative for that run, never both at once. Rebuilds the entire
+workbook from scratch every run, every sheet, row and metadata tab, and never
+reads the previous xlsx.
 
 Column widths, frozen header row and bold headers are regenerated defaults, so
 hand-tweaked formatting in a previous xlsx is not preserved.

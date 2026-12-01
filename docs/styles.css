@@ -509,8 +509,9 @@ textarea { resize: vertical; }
 .editor__tab.is-active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
 
 .editor__counter {
-  align-self: center;
-  margin-left: var(--s1);
+  display: block;
+  text-align: right;
+  margin-top: var(--s1);
   font-size: 0.8rem;
   color: var(--text-muted);
   font-variant-numeric: tabular-nums;

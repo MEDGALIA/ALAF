@@ -8,9 +8,9 @@ Read-only scan. No cell in the workbook was modified. Findings are flagged, not 
 
 ### Knowledgebase
 
-- Total data rows: 33
+- Total data rows: 34
 - Empty rows: 0 (rows none)
-- Populated rows: 33
+- Populated rows: 34
 - Anomalous cells: 0
 
 ### Deprecated

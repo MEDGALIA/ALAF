@@ -42,7 +42,7 @@ The backend implementation plan has four steps so far:
 
 The controlled vocabulary is backed by four standards where a genuine match exists: [EDAM ontology](http://edamontology.org/topic_3071) (`Data management` branch, primary), [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) (secondary axis), ACM Computing Classification System 2012, and Schema.org. Terms with no ontology mapping are project-local.
 
-`data/json/` is a machine-readable mirror (one JSON file per tab) that agents can read and edit directly; `xlsx_to_json.py` and `json_to_xlsx.py` keep it and the xlsx in sync. Any added/removed/edited row clears that row's `Verified By`/`Last Verified`. Old values stay recoverable from git history on the json files.
+`data/json/` is a machine-readable mirror (one JSON file per tab) that agents can read and edit directly; `xlsx_to_json.py` and `json_to_xlsx.py` keep it and the xlsx in sync, one script per direction. Whichever side a human just edited is authoritative for that run: after editing one side, run the sync into the other, never edit both independently in the same pass. Any added/removed/edited row clears that row's `Verified By`/`Last Verified`. Old values stay recoverable from git history on the json files.
 
 ### GitOps Implementation
 

@@ -14,6 +14,9 @@ control, PII handling, or leak prevention, whether or not it names a specific re
 - **Duplication**: the topic is already covered by an existing resource.
 - **Not relevant**: fails the scope test above.
 - **Heavy overlap**: shares 70% or more of its content with an existing resource.
+- **Too old**: published more than 3 years ago, with no strong reason to include it anyway. The
+  agentic AI field moves fast; a dated resource usually describes capabilities or risks that no
+  longer match current practice.
 
 Search the table first. If a close match exists, add to or correct that resource's summary
 instead of adding a new row.
