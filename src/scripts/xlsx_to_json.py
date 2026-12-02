@@ -261,6 +261,17 @@ def merge_with_previous(
 
 
 def convert(xlsx_path: Path, out_dir: Path, fresh: bool = False, actor: str | None = None) -> None:
+    # A wrong or mis-resolved --out-dir (e.g. a path that only exists under a
+    # different shell's idea of /tmp) looks identical to a genuine first run:
+    # load_sheet_json() finds nothing and returns None either way. Treating
+    # that silently as --fresh stamps every row as new and writes it back into
+    # the xlsx with no warning. Require --fresh to be explicit instead.
+    if not fresh and not out_dir.exists():
+        raise SystemExit(
+            f"{out_dir} does not exist -- refusing to treat every row as new. "
+            "Pass --fresh if this is really the first run, or fix --out-dir."
+        )
+
     if assign_missing_ids(xlsx_path):
         print("assigned a new ID to every row that was missing one")
 

@@ -694,7 +694,7 @@
           "colour": ""
         },
         {
-          "name": "Self‑hosted AI",
+          "name": "Self-hosted AI",
           "definition": "Self‑hosted, open‑weights models in contrast to API‑based models like OpenAI, Anthropic, or Gemini",
           "ontology": "",
           "ontology_id": "",
@@ -820,6 +820,14 @@
           "ontology_id": "",
           "ontology_url": "",
           "colour": ""
+        },
+        {
+          "name": "Semantic Integrity",
+          "definition": "Whether data and metadata retain their original meaning after an AI agent reads, summarizes, or transforms them, distinct from schema validity or output reproducibility.",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
         }
       ]
     },
@@ -887,7 +895,7 @@
         },
         {
           "name": "Model Routing and Data Retention",
-          "definition": "Where each model route sends data, the authorized retention mode, and the prompt caching TTL checked separately.",
+          "definition": "Defines the destinations to which agent data may be sent, the permitted data-retention settings, and applicable prompt-caching policies.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-03",
           "ontology_url": "",
@@ -903,7 +911,7 @@
         },
         {
           "name": "Outbound Data Controls",
-          "definition": "What the agent may send out, to which destinations, and how that is enforced and observed.",
+          "definition": "Defines validation tests that confirm outbound data controls operate as intended by examining what content is transmitted to external endpoints and checking for policy violations.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-09",
           "ontology_url": "",

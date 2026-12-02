@@ -5,6 +5,8 @@ The VANTAGE Technology Radar (VT Radar) is maintained through the **VT Radar Cur
 
 Edits are not immediately added to the VT Radar. Every change becomes a pull request that another curator reviews and merges.
 
+Before editing, see [VT_RADAR_Contributing.md](VT_RADAR_Contributing.md) for scope and inclusion/exclusion guidelines.
+
 | You want to | Go to |
 |---|---|
 | Look something up | [Browse](#browse), no sign-in needed |
