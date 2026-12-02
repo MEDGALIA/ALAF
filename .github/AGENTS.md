@@ -10,12 +10,12 @@ Containerization tasks: Before publishing a Docker image, the agent has confirme
 
 Test guides: Before handing the user a command to run (a test step, a CLI invocation), the agent has already run it (or the closest safe equivalent, e.g. `--help`) to confirm dependencies are installed and the command executes, not just that the code parses.
 
-## 1. Reuse scripts (Token Economy)
+## 1. Reuse scripts 
 Always save unnecessary tokens. If a script exists that can run a task where you spend zero tokens, then run the script.
 Example: when generating html, write a script once for that task. After that always run it to generate the html files. Do not modify the HTML file directly, use the script.
 If the script fails, report the failure and only then go and fix the script.
 
-## 2. Communication style: Brevity is preferred (Token Economy)
+## 2. Communication style: Brevity is preferred 
 
 Remind the user to set in the chatbox: `/config verbose=false`
 

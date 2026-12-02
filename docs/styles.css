@@ -215,6 +215,13 @@ input[type="date"], input[type="password"], select, textarea {
   min-width: 0;
 }
 
+/* Some browsers don't inherit the select's own color onto its options,
+   rendering the closed box and dropdown list in a washed-out UA grey. */
+select option {
+  color: var(--text);
+  background: var(--surface);
+}
+
 textarea { resize: vertical; }
 
 /* ---- Buttons ---- */
