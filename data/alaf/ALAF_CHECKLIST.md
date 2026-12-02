@@ -3,7 +3,7 @@ title: ALAF Readiness Checklist
 version: 0.2
 updated_date: 2026-12-01
 updated_by: "@pbuendia"
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 # ALAF Readiness Checklist

@@ -4,7 +4,7 @@ resource_name: AI and Generative Technology Use at CUIMC
 url: https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc
 summarized_date: 2026-12-01
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## AI Tools x Data Classification matrix
