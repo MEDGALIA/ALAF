@@ -1,8 +1,9 @@
 ---
 title: ALAF Readiness Checklist
-updated_date: 2026-11-30
+version: 0.2
+updated_date: 2026-12-01
 updated_by: "@pbuendia"
-reviewed_by: "@patbuen1"
+reviewed_by:
 ---
 
 # ALAF Readiness Checklist
@@ -75,7 +76,7 @@ For each applicable item, identify the owner and scope, define the expected resu
 | Scenario | Required safeguard |
 | --- | --- |
 | **Approved metadata sent to an external API** | Send only approved fields. Standard retention is acceptable within institutional policy. Apply the PHI rules to metadata containing PHI. |
-| **Data containing PHI** | Prefer an institution-controlled environment, air-gapped where required. Use an external route only with approval for the specific use, a business associate agreement where required, and verified retention within approved limits. Require zero data retention only where policy or agreement calls for it. [HHS cloud computing guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html) |
+| **Data containing PHI** | Prefer an institution-controlled environment, air-gapped where required. Use an external route only with approval for the specific use, a business associate agreement where required, and verified retention within approved limits. Require zero data retention only where policy or agreement calls for it. [HHS cloud computing guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html). Worked example: [Columbia/CUIMC's AI Tools x Data Classification matrix](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc) |
 
 **Evidence check.** For external routes, record agreement coverage where applicable and the active retention mode for the exact account, project, endpoint and features, including caching, logs and exceptions. Run the synthetic test in [item 9](#9-outbound-data-controls) to verify what each route receives. Mark `Yes` when both checks support the policy. Mark `No` when a required safeguard is missing or verification shows retention exceeds the approved limit, and keep the route disabled for the affected data class until fixed. Mark `Not applicable` when the workflow uses no model.
 

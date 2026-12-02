@@ -95,9 +95,13 @@ If a guide is wrong let the user know, and ask for permission to rewrite it.
 ## 10. Fix my typos
 Fix my spelling in any planning document or .md file where you see typos.
 
-## 11. Fix obvious errors without asking, don't ignore or work around them
+## 11. Fix the root cause and obvious errors without asking, don't ignore or work around them
 
-Example: You write a guide, or comment that says "command X does A",
+When a script or workflow fails, report the error but do not only fix the immediate issue. Immediately update the script, test, or validation logic so the same failure cannot happen again.
+
+Example 1: A path mismatch caused a script to treat existing records as new and overwrite metadata. Then fix the script to prevent recurrence.
+
+Example 2: You write a guide, or comment that says "command X does A",
 if then you find out that "command X does B but not A", then fix the guide.
 
 If you discover some code is wrong in a file you are editing  and it is an obvious bug that breaks the feature, and it is wrong, this is the time to fix it. Just fix it and inform me that you are fixing it because it is incorrect. Ask me about it if you are unsure it is an error and you believe it could be a valid feature. 
@@ -147,14 +151,16 @@ the issue it checks.
          While "Uploading…" shows, Save and Register are disabled (issue 5)
 ```
 
-Also add a Checklist for Q&A containing Question by the Agent or USer and Answers. Example:
+Also add a Checklist for Q&A containing Question by the Agent or USer and Answers. Example:  
 ```
 ## Q&A
 
-- [ ] 1. Does 40_AbsentAdverseEvent count as a severity? 
-**Answer:**
-- [ ] 2. Are the proposed statuses right?  
-**Answer:**
+- [ ] 1. Does 40_AbsentAdverseEvent count as a severity?  
+**Answer:** (Example answer: Yes.)
+
+- [ ] 2. Are the proposed statuses right?   
+**Answer:** (Example answer: No.)
+
 ```
 
 ## 15. Do not git commit and always work in a branch

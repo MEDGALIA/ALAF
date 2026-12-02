@@ -23,15 +23,15 @@
   "records": [
     {
       "id": "022e4e1c",
-      "resource_name": "VS Code Copilot Agents Overview",
-      "url": "https://code.visualstudio.com/docs/copilot/agents/overview",
+      "resource_name": "VS Code Agent Trust and Safety",
+      "url": "https://code.visualstudio.com/docs/agents/concepts/trust-and-safety",
       "source_organization": "Microsoft",
-      "last_verified": "2026-05-15",
-      "verified_by": "Paty Buendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "2026-05-15",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-02",
       "version": "",
-      "publication_version_date": "2026-05-20",
+      "publication_version_date": "",
       "resource_type": "Documentation",
       "agentic_features_covered": [
         "Hooks",
@@ -42,14 +42,19 @@
       "topic_focus": [
         "Architecture",
         "Implementation",
-        "Deployment"
+        "Deployment",
+        "Security"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "IDE integration for agentic workflows",
+      "alaf_checklist_mapping": [
+        "Human Approval Gate",
+        "Model Routing and Data Retention",
+        "Outbound Data Controls"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for VS Code's agent sandboxing and approval controls",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "Canonical reference for VS Code agent capabilities.",
+      "notes_key_takeaways": "Describes controls for limiting what an agent can do and reviewing its results. OS-level sandboxing restricts terminal-command access, tool availability and tool-use approval are separate decisions, and sensitive-file approval adds review before certain edits. A sandbox is not a guarantee that no data leaves the machine either: permitted network access and tools outside the sandbox have their own separate controls, and trust is decided separately for workspaces, extensions, MCP servers, and network destinations, so a trusted workspace does not imply a trusted outbound destination. Stored session history and agent memory can persist beyond the current request; where they are stored and who can access them depends on the harness, service, and configuration. Relevant where an agent reaches research data through VS Code tooling, not for the IDE generally.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "b7c82a3a29188bd125527f025e5567706a9e30a0a30f5e9b9fb03056f4b4fc1f"
+      "_content_hash": "9e66abb8166c2aa2f22a744f70d00bef7fe458283c508dc2aa365ba88bffb812"
     },
     {
       "id": "2e9b6b2d",
@@ -69,7 +74,8 @@
       ],
       "topic_focus": [
         "Workflows",
-        "Implementation"
+        "Implementation",
+        "Semantic Integrity"
       ],
       "alaf_checklist_mapping": [
         "Service Identity and Delegated Access",
@@ -80,7 +86,7 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "",
       "discovery_date": "2026-05-26",
-      "_content_hash": "2d6a22a7469db322dae26271daab08a089f32cb0685cb7fadc56ff4e352a219a"
+      "_content_hash": "33347d07c9bd85bd9e9ab87af3cff621e2199eb68408e5d5ab4685668df55dbe"
     },
     {
       "id": "161f1860",
@@ -113,86 +119,35 @@
     },
     {
       "id": "abbd844c",
-      "resource_name": "GitHub MCP Documentation",
-      "url": "https://github.com/modelcontextprotocol",
-      "source_organization": "GitHub/OpenAI",
-      "last_verified": "2026-11-24",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "API Reference",
-      "agentic_features_covered": [
-        "MCP",
-        "Tools",
-        "Server Integration"
-      ],
-      "topic_focus": [
-        "Architecture",
-        "Implementation"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Key for interoperable agent tools",
-      "maturity_level": "Emerging",
-      "notes_key_takeaways": "Fast-moving ecosystem.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "3abab93f60540dcf86972af6f0a10c2efbeaf7a052fd1b33bf7b827b09f486d8"
-    },
-    {
-      "id": "b71baded",
-      "resource_name": "OpenAI MCP Specification",
-      "url": "https://spec.modelcontextprotocol.io",
-      "source_organization": "OpenAI",
+      "resource_name": "MCP Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+      "source_organization": "Model Context Protocol (Linux Foundation)",
       "last_verified": "",
       "verified_by": "",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-02",
       "version": "",
       "publication_version_date": "",
-      "resource_type": "Specification",
+      "resource_type": "Security Guidance & Resources",
       "agentic_features_covered": [
         "MCP",
-        "Tools",
-        "Server Patterns"
+        "Safety / guardrails",
+        "Risk Controls"
       ],
       "topic_focus": [
-        "Architecture",
+        "Security",
         "Governance"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Critical for cross-platform agent interoperability",
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access",
+        "Outbound Data Controls",
+        "Human Approval Gate"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for MCP's known attack vectors and required authorization/consent controls",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "Becoming a de facto standard.",
+      "notes_key_takeaways": "Security considerations, attack vectors and best practices for MCP implementations. Confused deputy and token-passthrough attacks: MCP servers must not accept tokens not issued for them, and must not forward client tokens unvalidated to downstream APIs. SSRF: MCP clients must block private/reserved IP ranges and enforce HTTPS when following OAuth discovery URLs, since a malicious server can point them at internal services or cloud metadata endpoints. Local MCP server compromise: clients must show an explicit consent dialog with the exact command before running a locally configured server, and run it sandboxed with minimal privileges. Also covers state-handle hijacking and scope minimization (least-privilege, incremental scope elevation over broad upfront grants).",
       "discovery_date": "2026-04-01",
-      "_content_hash": "18a8b5ef92198b515b067545b688eba251e8bf79bc3e91fae66ce58ab46d3d05"
-    },
-    {
-      "id": "2b23adbb",
-      "resource_name": "Anthropic Model Context Protocol",
-      "url": "https://modelcontextprotocol.io/specification/2025-11-25 ",
-      "source_organization": "Anthropic",
-      "last_verified": "2026-06-09",
-      "verified_by": "Paty Buendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "2026-06-09",
-      "version": "",
-      "publication_version_date": "2025-11-11",
-      "resource_type": "Documentation",
-      "agentic_features_covered": [
-        "MCP",
-        "Agent Patterns"
-      ],
-      "topic_focus": [
-        "Architecture",
-        "Governance"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Integration between LLM applications and external data sources and tools",
-      "maturity_level": "Emerging",
-      "notes_key_takeaways": "Strong safety emphasis.",
-      "discovery_date": "2025-11-01",
-      "_content_hash": "29699fc4a7908fccdea00f8b5f6f7d2d82fadefa1321bde4c8cdbea20f76838c"
+      "_content_hash": "065565b55b8953b3eb9ec060d37edc6f34a9b25a8960d9b4d6f59135cac1ee1d"
     },
     {
       "id": "d6d28dfa",
@@ -574,7 +529,7 @@
         "Tools"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Architecture",
         "Implementation",
         "Deployment"
@@ -584,7 +539,7 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Essential for secure TLAs via PagedAttention and FP8/AWQ optimization. Capabilities: Parallel sampling & tool-calling.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "6546163d2a0ea6ca24c57db1a7f2d69b77a2cf8b359fc44bbeb8a2571ac1e0d9"
+      "_content_hash": "cbacb2e88e2d71272567204f060fe946752749041773ab583cb407e84feb93c2"
     },
     {
       "id": "8a50b5eb",
@@ -602,7 +557,7 @@
         "Deployment patterns"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Implementation",
         "Deployment"
       ],
@@ -611,7 +566,7 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Eliminates network dependency errors by cleanly bundling open model weights. Capabilities: Local embedding & zero-config tools.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "a87fbafa2195f9f403d42e40059e1432fffb4c0c21325979049f985dc0124827"
+      "_content_hash": "a3f1fe4cf4779e06bf9ee36322385647b327c663a56cead3d8ff4147bab7f466"
     },
     {
       "id": "763797cd",
@@ -629,7 +584,7 @@
         "Deployment patterns"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Architecture",
         "Implementation",
         "Deployment"
@@ -639,7 +594,7 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Grammar constraints ensure localized agentic pipelines always return valid JSON/code. Capabilities: Grammar-based constrained sampling.",
       "discovery_date": "2026-05-20",
-      "_content_hash": "87b6eab367637cbf10d544fa98d0837721e3c59d336f4aa517f3feef2777112d"
+      "_content_hash": "97a1010a456e353882bac08e407ccd6b69a2ad5bc7dac6eeb0290afef58d89cc"
     },
     {
       "id": "2d2470f7",
@@ -657,7 +612,7 @@
         "Retrieval"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Implementation",
         "Deployment"
       ],
@@ -666,7 +621,7 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Solves local file parsing/RAG bottlenecks entirely within secure client networks. Capabilities: Local RAG pipelines & offline functions.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "2464486f250fdeb75f2fe479ecf0b4eb3231364b7b786c37dc898c2de71382c9"
+      "_content_hash": "74f51ef01fac93817c6ace4e71a960514202c073614bcdfb5932d9f7913a2060"
     },
     {
       "id": "eb79015c",
@@ -684,7 +639,7 @@
         "Deployment patterns"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Compute Infrastructure",
         "Implementation",
         "Network Isolation",
@@ -697,7 +652,7 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Outlines the exact connected-to-disconnected asset transfer workflow for enterprise GPUs. Capabilities: Tensor-parallel caching & optimized tool-calling.",
       "discovery_date": "2026-05-08",
-      "_content_hash": "849145a77faf8521090ea77d0645c04053c2844a7fa7e6584c656b2ebf1d808d"
+      "_content_hash": "a975df99634c253c0a1999067bcd81a8f36ab55346f7cd94d8fbed1a9066995a"
     },
     {
       "id": "80527de7",
@@ -715,7 +670,7 @@
         "Deployment patterns"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Implementation",
         "Network Isolation",
         "Infrastructure Security",
@@ -728,7 +683,7 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Built-in vulnerability scanning ensures agent images remain clean behind the firewall. Capabilities: Artifact version-locking & immutable tags.",
       "discovery_date": "2026-05-08",
-      "_content_hash": "f52b810f37c74fd0a0d383e0e6b4020f8dbeb3495038e9c34d1ccb4bc6932fac"
+      "_content_hash": "75f4442fa3a940358c63a4fa7a95a323f9f4fdc995328527d629d6d5287fab2a"
     },
     {
       "id": "b4b5a468",
@@ -747,7 +702,7 @@
         "Retrieval"
       ],
       "topic_focus": [
-        "Self‑hosted AI",
+        "Self-hosted AI",
         "Infrastructure Security"
       ],
       "alaf_checklist_mapping": [
@@ -757,34 +712,7 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Moves past simple how-to guides into formal data isolation and local compliance frameworks. Capabilities: End-to-end local reference applications.",
       "discovery_date": "2026-05-08",
-      "_content_hash": "22560628572e7d57c5cbac07c55abe348472cc4d47212681d2c355ce957f8fea"
-    },
-    {
-      "id": "0d0a50a7",
-      "resource_name": "On-Premise vs Cloud: GenAI TCO (2026 Edition)",
-      "url": "https://lenovopress.lenovo.com/lp2368-on-premise-vs-cloud-generative-ai-total-cost-of-ownership-2026-edition ",
-      "source_organization": "Lenovo Press",
-      "last_verified": "2026-08-25",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "@biddyman11",
-      "last_updated": "2026-08-25",
-      "version": "NA",
-      "publication_version_date": "",
-      "resource_type": "Whitepaper",
-      "agentic_features_covered": [
-        "Deployment patterns"
-      ],
-      "topic_focus": [
-        "Self‑hosted AI",
-        "Architecture",
-        "Governance"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "High (Mandatory for spec'ing out server node VRAM limits)",
-      "maturity_level": "Mature",
-      "notes_key_takeaways": "Discusses a \"Token Economics\" framework. Breaks down the \"Memory Wall\" economics showing an on-prem breakeven velocity of ~4 months. Capabilities: Hardware performance scaling & VRAM sizing.",
-      "discovery_date": "2026-02-01",
-      "_content_hash": "e8d703abf8d439febc0af7c2cddba7592cd56bb75d0bff672acd8b36893e8959"
+      "_content_hash": "8fc8bf790cdd0cc29cd530e9701df600936a74aeedfb6669c3e46b1c32de2932"
     },
     {
       "id": "359b5ac8",
@@ -872,13 +800,13 @@
     },
     {
       "id": "b39dc1d1",
-      "resource_name": "Responses API",
+      "resource_name": "OpenAI Responses API Migration Guide",
       "url": "https://developers.openai.com/api/docs/guides/migrate-to-responses",
       "source_organization": "OpenAI",
-      "last_verified": "2026-07-17",
-      "verified_by": "Paty Buendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "2026-07-17",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-02",
       "version": "GPT-5.6",
       "publication_version_date": "",
       "resource_type": "Documentation",
@@ -888,14 +816,17 @@
         "Retrieval"
       ],
       "topic_focus": [
-        "Architecture"
+        "Architecture",
+        "Data governance"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Useful for domain-specific agents",
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for the Responses API's stateless ZDR option via encrypted reasoning",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "MIgrated from API Assistants  - now deprecated.",
+      "notes_key_takeaways": "Replaces the legacy Chat Completions/Assistants API with an agentic loop by default: built-in tools for web search, file search, computer use, code interpreter and remote MCP. store: true keeps state turn-to-turn, preserving reasoning and tool context. Organizations with Zero Data Retention (ZDR) requirements cannot use the stateful mode due to compliance or data retention policy, so OpenAI offers encrypted reasoning items: with store: false, each response still returns encrypted_content, which must be preserved and replayed by the caller. For ZDR organizations OpenAI enforces store: false automatically; encrypted_content is decrypted in memory to generate the next response, then securely discarded.",
       "discovery_date": "2026-07-09",
-      "_content_hash": "f5747a413bba48cc540fadca1b987652d1f7d521b1d2bef8adc3f63677d6a600"
+      "_content_hash": "74b88fb750787deb98530b9c7b5e24bc1ef9ade74d1f6f1fd91fdb1b6716628b"
     },
     {
       "id": "9717f0f1",
@@ -993,6 +924,37 @@
       "notes_key_takeaways": "API default: data retained up to 30 days. Zero data retention (ZDR) available for eligible endpoints with a qualifying use case, subject to OpenAI approval. For ChatGPT Enterprise, Edu or Healthcare, workspace admins set retention length.",
       "discovery_date": "2026-11-30",
       "_content_hash": "b93dab726d775296242ed7766bbb81876fbc13a80d646bfe395bad49141813df"
+    },
+    {
+      "id": "55d8a289",
+      "resource_name": "AI and Generative Technology Use at CUIMC",
+      "url": "https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc",
+      "source_organization": "Columbia University Irving Medical Center",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-01",
+      "version": "",
+      "publication_version_date": "",
+      "resource_type": "Governance Guidance",
+      "agentic_features_covered": [
+        "Governance",
+        "Risk Controls"
+      ],
+      "topic_focus": [
+        "Data governance",
+        "Security",
+        "Semantic Integrity"
+      ],
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention",
+        "Outbound Data Controls"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for an AI-tool x data-classification routing matrix with IRB handoff",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "Published AI Tools x Data Classification matrix naming which approved tools (Columbia ChatGPT Education, Microsoft Copilot, CU AI Toolkit/OpenAI, AWS Bedrock) may take Sensitive Data including PHI. Excludes the OpenAI API's live web search feature from Sensitive Data use. Research use on sensitive data is routed through IRB to CUIMC's AI governance committee. Flags that Claude Fable 5 and Mythos 5 on Bedrock are not HIPAA compliant.",
+      "discovery_date": "2026-12-01",
+      "_content_hash": "20b0e3a7c0795f82dbe106d5460db5e2610774aa12614c38b5702afc3c1d8329"
     }
   ]
 }
