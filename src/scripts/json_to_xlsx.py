@@ -69,7 +69,7 @@ def _write_header(ws: Worksheet, headers: list[str]) -> None:
     for i, header in enumerate(headers, start=1):
         cell = ws.cell(row=1, column=i, value=header)
         cell.font = HEADER_FONT
-    ws.freeze_panes = "A2"
+    ws.freeze_panes = "C2"
     _autosize(ws, headers)
 
 

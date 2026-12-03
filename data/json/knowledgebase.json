@@ -52,9 +52,9 @@
       ],
       "relevance_to_research_cyberinfrastructure": "Primary source for VS Code's agent sandboxing and approval controls",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "Describes controls for limiting what an agent can do and reviewing its results. OS-level sandboxing restricts terminal-command access, tool availability and tool-use approval are separate decisions, and sensitive-file approval adds review before certain edits. A sandbox is not a guarantee that no data leaves the machine either: permitted network access and tools outside the sandbox have their own separate controls, and trust is decided separately for workspaces, extensions, MCP servers, and network destinations, so a trusted workspace does not imply a trusted outbound destination. Stored session history and agent memory can persist beyond the current request; where they are stored and who can access them depends on the harness, service, and configuration. Relevant where an agent reaches research data through VS Code tooling, not for the IDE generally.",
+      "notes_key_takeaways": "Describes layered controls on what a VS Code agent can do and what it can reach: OS-level sandboxing, separate approval for tool use and sensitive-file edits, and independent trust decisions for workspaces, extensions, MCP servers, and network destinations.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "9e66abb8166c2aa2f22a744f70d00bef7fe458283c508dc2aa365ba88bffb812"
+      "_content_hash": "9915d589e43e070372c9f4189df0b5114686308589bd2e7ca3b6a8903124673f"
     },
     {
       "id": "2e9b6b2d",
@@ -145,9 +145,9 @@
       ],
       "relevance_to_research_cyberinfrastructure": "Primary source for MCP's known attack vectors and required authorization/consent controls",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "Security considerations, attack vectors and best practices for MCP implementations. Confused deputy and token-passthrough attacks: MCP servers must not accept tokens not issued for them, and must not forward client tokens unvalidated to downstream APIs. SSRF: MCP clients must block private/reserved IP ranges and enforce HTTPS when following OAuth discovery URLs, since a malicious server can point them at internal services or cloud metadata endpoints. Local MCP server compromise: clients must show an explicit consent dialog with the exact command before running a locally configured server, and run it sandboxed with minimal privileges. Also covers state-handle hijacking and scope minimization (least-privilege, incremental scope elevation over broad upfront grants).",
+      "notes_key_takeaways": "Documents MCP's known attack vectors and required mitigations: confused deputy and token-passthrough attacks, SSRF during OAuth discovery, and consent/sandboxing requirements before running a local MCP server.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "065565b55b8953b3eb9ec060d37edc6f34a9b25a8960d9b4d6f59135cac1ee1d"
+      "_content_hash": "a816122bc8b6d6ab60ed36e116fdcaba07866a511e50de10e5c4fa59e2401674"
     },
     {
       "id": "d6d28dfa",
@@ -824,9 +824,9 @@
       ],
       "relevance_to_research_cyberinfrastructure": "Primary source for the Responses API's stateless ZDR option via encrypted reasoning",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "Replaces the legacy Chat Completions/Assistants API with an agentic loop by default: built-in tools for web search, file search, computer use, code interpreter and remote MCP. store: true keeps state turn-to-turn, preserving reasoning and tool context. Organizations with Zero Data Retention (ZDR) requirements cannot use the stateful mode due to compliance or data retention policy, so OpenAI offers encrypted reasoning items: with store: false, each response still returns encrypted_content, which must be preserved and replayed by the caller. For ZDR organizations OpenAI enforces store: false automatically; encrypted_content is decrypted in memory to generate the next response, then securely discarded.",
+      "notes_key_takeaways": "The Responses API adds built-in tools (web search, file search, code interpreter, computer use, MCP) and supports either stateful interactions (store: true) or stateless, zero-retention operation (store: false). In zero-retention mode, encrypted reasoning data is temporarily processed in memory and then discarded.",
       "discovery_date": "2026-07-09",
-      "_content_hash": "74b88fb750787deb98530b9c7b5e24bc1ef9ade74d1f6f1fd91fdb1b6716628b"
+      "_content_hash": "a1a6fdec1eedb6d0193a15ba129e5dd20d49ac3260f5438371f136f89c999179"
     },
     {
       "id": "9717f0f1",

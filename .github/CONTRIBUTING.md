@@ -59,6 +59,24 @@ Two things to expect:
 
 There is no CLA or DCO. Contributions are taken under the same license as the files you change.
 
+## Attributing AI-assisted work
+
+If an AI coding agent helped write a commit, credit it with up to three trailers:
+
+- **`Signed-off-by: FirstName LastName <GitHub username>`** — always. The human takes
+  responsibility for the change, including anything the agent contributed.
+- **`Architected-by: FirstName LastName <GitHub username>`** — only when the human designed the
+  approach and had the agent implement it.
+- **`Co-authored-by: Agent Name <noreply@anthropic.com>`** — name the agent specifically, e.g.
+  `Claude Opus 5.5`.
+
+Example:
+```
+Architected-by: Patricia Buendia <pbuendia>
+Signed-off-by: Patricia Buendia <pbuendia>
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+```
+
 ## Ground rules
 
 - Every change goes through a pull request, no direct pushes to `main`.
