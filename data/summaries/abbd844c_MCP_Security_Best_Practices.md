@@ -4,7 +4,7 @@ resource_name: MCP Security Best Practices
 url: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices
 summarized_date: 2026-12-02
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Confused deputy and token passthrough

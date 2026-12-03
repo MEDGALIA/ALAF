@@ -4,7 +4,7 @@ resource_name: VS Code Agent Trust and Safety
 url: https://code.visualstudio.com/docs/agents/concepts/trust-and-safety
 summarized_date: 2026-12-02
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Layered controls, not one switch

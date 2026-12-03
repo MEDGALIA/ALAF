@@ -4,7 +4,7 @@ resource_name: OpenAI Responses API Migration Guide
 url: https://developers.openai.com/api/docs/guides/migrate-to-responses
 summarized_date: 2026-12-02
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## An agentic loop by default
