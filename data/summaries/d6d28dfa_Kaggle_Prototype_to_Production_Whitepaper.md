@@ -4,10 +4,10 @@ resource_name: Kaggle Prototype to Production Whitepaper
 url: https://www.kaggle.com/whitepaper-prototype-to-production
 summarized_date: 2026-11-24
 summarized_by: "@pbuendia"
-reviewed_by: "@patbuen1"
+reviewed_by:
 ---
 
-Technical guide (Google, updated May 2026) on moving AI agents from prototype to production. This summary covers only the security-relevant material, filtered for scientific research data processing involving PII and IP. Skipped: People/Process org chart, CI/CD mechanics, rollout strategies, A2A/MCP interoperability, and tool/agent registries.
+This technical guide (Google, updated May 2026) covers moving AI agents from prototype to production. This summary covers only the security-relevant material, filtered for scientific research data processing involving PII and IP. Skipped: People/Process org chart, CI/CD mechanics, rollout strategies, A2A/MCP interoperability, and tool/agent registries.
 
 ## Agent-specific risks (vs. traditional software)
 
@@ -19,10 +19,10 @@ Because agents reason, choose tools, and hold memory across sessions, they intro
 
 ## Three-layer defense model
 
-1. **System Instructions ("the agent's constitution")**: policy for desired/undesired behavior engineered directly into the prompt. For PII/IP handling, this is where data-handling rules (what may never be disclosed, which fields are restricted) are stated explicitly, not assumed.
+1. **System Instructions ("the agent's constitution")**: policy for desired/undesired behavior is engineered directly into the prompt. For PII/IP handling, this is where data-handling rules (what may never be disclosed, which fields are restricted) are stated explicitly, not assumed.
 2. **Guardrails / enforcement layer**:
    - *Input filtering*: classifiers screen prompts before they reach the agent.
-   - *Output filtering*: a safety-filter pass on the agent's response before it reaches the user, specifically callable out to block **PII**, toxic content, or policy violations. A second, centralized check (gateway-level) screens for prompt injection, tool poisoning, and sensitive data leakage.
+   - *Output filtering*: a safety-filter pass checks the agent's response before it reaches the user, specifically called out to block **PII**, toxic content, or policy violations. A second, centralized check (gateway-level) screens for prompt injection, tool poisoning, and sensitive data leakage.
    - *Human-in-the-loop escalation*: high-risk or ambiguous actions pause for human review rather than executing automatically. Relevant for any action touching restricted research data or IP-bearing material.
 3. **Continuous assurance**: re-run the full evaluation/safety pipeline on any change to the model or its safety systems; maintain dedicated red-teaming and adversarial test datasets rather than one-time sign-off.
 

@@ -4,12 +4,12 @@ resource_name: AI and Generative Technology Use at CUIMC
 url: https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc
 summarized_date: 2026-12-01
 summarized_by: Claude Sonnet 5
-reviewed_by: "@pbuendia"
+reviewed_by:
 ---
 
 ## AI Tools x Data Classification matrix
 
-Columbia University Irving Medical Center's public AI-use guidance for staff, faculty and
+Columbia University Irving Medical Center publishes public AI-use guidance for staff, faculty and
 researchers. Its core artifact is an AI Tools x Data Classification matrix: for each approved tool
 (Columbia ChatGPT Education, Microsoft Copilot, the CU AI Toolkit on OpenAI, AWS Bedrock), the page
 states which data classification, including Sensitive Data such as PHI, that tool may take. It

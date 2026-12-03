@@ -4,13 +4,13 @@ resource_name: OpenAI Responses API Migration Guide
 url: https://developers.openai.com/api/docs/guides/migrate-to-responses
 summarized_date: 2026-12-02
 summarized_by: Claude Sonnet 5
-reviewed_by: "@pbuendia"
+reviewed_by:
 ---
 
 ## An agentic loop by default
 
-OpenAI's guide for migrating off the legacy Chat Completions and Assistants APIs to the Responses
-API. The new API ships an agentic loop by default, with built-in tools the legacy API never had:
+This OpenAI guide covers migrating off the legacy Chat Completions and Assistants APIs to the
+Responses API. The new API ships an agentic loop by default, with built-in tools the legacy API never had:
 web search, file search, computer use, code interpreter, and remote MCP. `store: true` keeps state
 turn-to-turn, preserving reasoning and tool context across a conversation without the caller
 resending it each time.
