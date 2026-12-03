@@ -9,13 +9,7 @@ reviewed_by: "@pbuendia"
 
 ## Layered controls, not one switch
 
-Microsoft's documentation for what limits a VS Code agent, and separately, what it does with the
-results. Agent sandboxing uses OS-level isolation to restrict what terminal commands running inside
-it can reach on the host machine. Making a tool available to the agent and approving a specific use
-of that tool are kept as two separate decisions, with Manual permissions letting runtime rules and
-saved approvals govern which tool calls proceed without a fresh prompt each time. Sensitive-file
-approval adds a review step before edits to designated files, on top of the general diff review
-agents already produce.
+Microsoft's documentation describes both the controls that limit a VS Code agent and the controls that govern how its results are handled. Agent sandboxing uses OS-level isolation to restrict which host resources and terminal commands an agent can access. VS Code separates tool availability from tool approval, allowing administrators and users to decide independently which tools an agent may access and which specific tool calls may proceed. Manual permissions use runtime rules and saved approvals to determine when tool calls can run without requiring a new prompt. Sensitive-file approval requires review before an agent edits designated files, adding an additional safeguard beyond the diff reviews agents already generate.
 
 ## Trust does not transfer between boundaries
 

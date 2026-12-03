@@ -4,29 +4,16 @@ resource_name: MCP Security Best Practices
 url: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices
 summarized_date: 2026-12-02
 summarized_by: Claude Sonnet 5
-reviewed_by: "@pbuendia"
+reviewed_by:
 ---
 
-## Confused deputy and token passthrough
+## Validate every token; never forward one unchecked
 
-The Model Context Protocol's own security guide, covering attack vectors and required mitigations
-for MCP implementations. Confused deputy attacks exploit an MCP proxy server that uses a static
-client ID with a third-party authorization server, letting an attacker skip user consent and steal
-an authorization code. Token passthrough is a related, explicitly forbidden anti-pattern: an MCP
-server must not accept tokens that were not issued specifically for it, and must not forward a
-client's token unvalidated to a downstream API, since doing so breaks the downstream service's trust
-boundary and audit trail.
+The Model Context Protocol security guide defines required implementation practices, each designed to prevent a specific attack. An MCP server must reject any token not issued specifically for that server and must validate a client's token before forwarding requests to downstream APIs. Failing to perform these checks enables confused-deputy attacks, where a proxy server's static client ID allows an attacker to bypass user consent and obtain an authorization code.
 
-## Network and local-execution risks
+## Block risky destinations; gate local execution on consent
 
-Server-Side Request Forgery (SSRF) is a named risk during OAuth discovery: a malicious MCP server
-can point a client at internal services or cloud metadata endpoints unless the client blocks
-private/reserved IP ranges and enforces HTTPS. Local MCP servers carry their own risk, since they
-run with the same privileges as the client that launched them; the guide requires an explicit
-consent dialog showing the exact command before a locally configured server runs, plus sandboxed
-execution with minimal privileges. The guide also covers state-handle hijacking (never treat
-possession of a handle as authentication) and scope minimization (grant the least privilege needed,
-elevate incrementally, rather than requesting broad scopes upfront).
+Clients must block private and reserved IP ranges and enforce HTTPS when following OAuth discovery URLs, because a malicious MCP server could otherwise redirect them to internal services or cloud metadata endpoints through SSRF attacks. An MCP implementation requires an explicit consent dialog showing the exact command before a local server runs, because local MCP servers execute with the same privileges as the client that starts them. It must also sandbox local execution, treat a state handle as insufficient for authentication on its own, and apply least-privilege access by granting only the permissions initially required and expanding them incrementally when needed.
 
 ## Why this is in scope
 
