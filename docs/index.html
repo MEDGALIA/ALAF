@@ -122,12 +122,11 @@
     <form id="signin-form" method="dialog">
       <h2 id="signin-title">Sign in to edit</h2>
       <p class="dialog__hint">
-        Paste a fine-grained personal access token scoped to this repository with
-        <strong>Contents</strong>, <strong>Pull requests</strong> and <strong>Actions</strong>
-        set to read and write. The token is kept in this tab only and cleared when you close it.
+        Paste a classic personal access token with the <strong>repo</strong> scope. The token is
+        kept in this tab only and cleared when you close it.
       </p>
       <label class="field__label" for="pat-input">Personal access token</label>
-      <input type="password" id="pat-input" autocomplete="off" placeholder="github_pat_…" />
+      <input type="password" id="pat-input" autocomplete="off" placeholder="ghp_…" />
       <p class="field__error" id="pat-error" hidden></p>
       <p class="dialog__hint"><a id="token-help" href="#" target="_blank" rel="noopener">Create a token on GitHub</a></p>
       <div class="dialog__actions">

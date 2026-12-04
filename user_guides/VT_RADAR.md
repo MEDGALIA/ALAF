@@ -30,25 +30,17 @@ There is also a [read-only Google Sheet mirror](https://docs.google.com/spreadsh
 
 ### 1. Sign in with your own token
 
-The site signs you in with a GitHub personal access token rather than a password. **Create your own; never share one.** The token is your identity here: `Added/Edited By`, `Verified By` and `reviewed_by` are all stamped with the handle that owns it.
+The site signs you in with a GitHub personal access token rather than a password. **Create your own; never share one, and never paste it anywhere but the sign-in box.** The token is your identity here: `Added/Edited By`, `Verified By` and `reviewed_by` are all stamped with the handle that owns it. See GitHub's guide on [keeping personal access tokens secure](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
 
-You create the token once. It stays valid until it expires, and you paste it into the site once per browser session.
-
-1. Go to https://github.com/settings/personal-access-tokens/new
-2. **Token name:** anything, for example `ALAF curator UI`.
-3. **Resource owner:** select **MEDGALIA**. Not your personal account, or the token cannot see this repository.
-4. **Repository access:** *Only select repositories*, then **MEDGALIA/ALAF**.
-5. **Repository permissions**, set three:
-   - **Contents:** Read and write
-   - **Pull requests:** Read and write
-   - **Actions:** Read and write
-   
-   `Metadata: Read-only` is added automatically and cannot be removed.
-6. **Generate token** and copy it. GitHub shows it once.
+1. Go to https://github.com/settings/tokens/new
+2. **Note:** anything, for example `ALAF curator UI`.
+3. **Expiration:** pick what you're comfortable with, for example 90 days, but you will have to generate a new one when it expires.
+4. **Select scopes:** check **repo** (Full control of private repositories). That single scope covers everything the curator UI needs: reading and writing files, opening pull requests, and the Actions permissions used when approving a pull request.
+5. **Generate token** and copy it. GitHub shows it once.
 
 Then click **Sign in to edit** on the site and paste it. Your avatar and a `Can edit` badge appear.
 
-The token is held for that browser tab only and is gone when you close it, so expect to paste it again next session. Keep your copy somewhere safe, such as a password manager, or generate a fresh one when it expires.
+The token is held for that browser tab only and is gone when you close it. If you clsoe the tab, expect to paste it again next session. Keep your copy somewhere safe, such as a password manager, or generate a fresh one when it expires.
 
 ### 2. Change a resource
 

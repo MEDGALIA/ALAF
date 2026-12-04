@@ -25,7 +25,7 @@ A static site hosted on GitHub Pages from `docs/`, client-side JavaScript only, 
 
 - **Reads** come from `raw.githubusercontent.com`: CORS-enabled and not rate limited, unlike the REST API's 60 requests/hour for unauthenticated callers. Browsing works signed out.
 - **Writes** go through the GitHub REST API as the signed-in user: branch, file contents, pull request, review, merge, workflow dispatch. The token needs Contents, Pull requests and Actions, read and write.
-- **Auth** is a fine-grained personal access token pasted once and held in `sessionStorage` for that tab only. The UI hides what the token cannot do; GitHub enforces it server-side.
+- **Auth** is a classic personal access token (`repo` scope) pasted once and held in `sessionStorage` for that tab only. The UI hides what the token cannot do; GitHub enforces it server-side.
 - **No conversion logic is reimplemented.** The page edits `data/json/` and opens a pull request; the scripts and Actions keep the xlsx in sync.
 
 Files in `docs/`: `index.html`, `styles.css`, and the modules `config.js` (constants), `github-api.js` (REST and raw access), `schema.js` (field definitions from `dictionary.json`), `markdown.js` (summary rendering), `ui.js` (shared primitives), `app.js` (application logic).
