@@ -43,5 +43,4 @@ export const VERIFY_WORKFLOW_FILE = "verify-rows.yml";
 // Verification older than this is flagged stale in the table.
 export const STALE_VERIFICATION_DAYS = 365;
 
-export const TOKEN_HELP_URL =
-  "https://github.com/settings/personal-access-tokens/new";
+export const TOKEN_HELP_URL = "https://github.com/settings/tokens/new";

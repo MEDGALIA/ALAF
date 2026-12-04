@@ -64,8 +64,11 @@ In this repo we use get-to-the-point language.
 Keep code comments and user/developer guides concise but use full sentences. A mention of why a decision was made has to be one sentence or shorter. Avoid AI-Slop. No em-dashes, instead use commas or reformulate. Mention, if applicable, the Github issue number that is relevant by adding it in parenthesis. Do not refer to files in .gitignore.
 
 What is AI-slop?
-- AI overuses em-dashes 
-- AI likes to say "Not X, but Y" often when it does not need to. E.g.: "a policy, not a mechanism."
+Non-human-like language. Examples:
+- AI overusesem dashes (—), especially where commas, parentheses, colons, or separate sentences would work just as well. 
+- AI generates contrast statements: "Not X, but Y" often when it does not need to. E.g.: "a policy, not a mechanism."
+- AI uses vague abstractions instead of concrete statements. E.g.: "drives meaningful outcomes"
+- AI writes conclusions that restate the obvious: "Ultimately, the key is finding the right balance."
 
 
 Example 1: A developer following a guide to deploy a release doesn't need an incident report
@@ -116,14 +119,15 @@ Example: if an app is deployed to Google App Engine, and the app has a feature t
 
 DO NOT repeat yourself.
 
-Example:
+Example:  
 Line 266: For a bulk mechanical edit (a typo fixed across 12 rows), the curator did not re-check 12 URLs, so auto-stamping would inflate verification.
-and a few lines down it wrote: 
+
+A few lines down it wrote: 
 Line 272: Worked example: a typo fixed across 12 rows. The curator did not re-open 12 URLs. Without the label, all 12 are marked verified, a false claim. With it, none are. No friction in the common case (one row, genuinely checked), one click in the case that would otherwise lie.
 
 Agent said the same thing twice! 
 
-Claim something once. Reference the first mention fo the claim where needed.
+Claim something once. Reference the first mention of the claim where needed.
 
 ## 14. Use checklists in this format
 
@@ -151,7 +155,7 @@ the issue it checks.
          While "Uploading…" shows, Save and Register are disabled (issue 5)
 ```
 
-Also add a Checklist for Q&A containing Question by the Agent or USer and Answers. Example:  
+Also add a Checklist for Q&A containing Questions and Answers by the Agent and User . Example:   
 ```
 ## Q&A
 
@@ -176,5 +180,5 @@ Do not chain commands with &&, ||, or pipes, and do not use multi-line blocks or
 
 Do not refer to gitignored files in guides. If a file is in a gitignored folder called "drafts" do not refer to it from a file that will be pushed to GitHub. 
 
-Public facing planning guides in GitHub, do not mention minor features/tasks that were planned but then dropped. They should mention what was built, at a high level of abstraction, with a short statement of the reason. They should mention what is planned but not built yet.
+Public facing planning guides in GitHub do not mention minor features/tasks that were planned but then dropped. Use a high level of abstraction for each feature description with a short statement of the reason. 
 
