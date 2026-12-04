@@ -34,13 +34,13 @@ The site signs you in with a GitHub personal access token rather than a password
 
 1. Go to https://github.com/settings/tokens/new
 2. **Note:** anything, for example `ALAF curator UI`.
-3. **Expiration:** pick what you're comfortable with, for example 90 days, but you will have to generate a new one when it expires.
+3. **Expiration:** pick what you're comfortable with, for example, 90 days, but you will have to generate a new one when it expires.
 4. **Select scopes:** check **repo** (Full control of private repositories). That single scope covers everything the curator UI needs: reading and writing files, opening pull requests, and the Actions permissions used when approving a pull request.
 5. **Generate token** and copy it. GitHub shows it once.
 
 Then click **Sign in to edit** on the site and paste it. Your avatar and a `Can edit` badge appear.
 
-The token is held for that browser tab only and is gone when you close it. If you clsoe the tab, expect to paste it again next session. Keep your copy somewhere safe, such as a password manager, or generate a fresh one when it expires.
+The token is held for that browser tab only and is gone when you close it. If you close the tab, expect to paste it again next session. Keep your copy somewhere safe, such as a password manager, or generate a fresh one when it expires.
 
 ### 2. Change a resource
 
