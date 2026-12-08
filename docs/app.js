@@ -14,7 +14,7 @@ import {
   TOKEN_HELP_URL,
 } from "./config.js";
 import * as gh from "./github-api.js";
-import { parseFrontMatter, renderMarkdown } from "./markdown.js";
+import { parseFrontMatter, renderMarkdown, slug } from "./markdown.js";
 import {
   loadDictionary,
   groupedEditableFields,
@@ -438,6 +438,7 @@ function showDrawer(sheetName, record, { expandSummary = false } = {}) {
 
   openDrawer();
   wireUrlField($("#drawer-form"));
+  wireChecklistMappingLink($("#drawer-form"));
   wireSummary(record, sheetName, expandSummary);
   $("#drawer-close").addEventListener("click", closeDrawer);
   $("#drawer-cancel").addEventListener("click", closeDrawer);
@@ -646,9 +647,18 @@ function renderField(field, value) {
         </label>`
       )
       .join("");
+    // Jumps straight to the first mapped item instead of making the curator
+    // hunt for it in the full checklist. Only this field's terms are actual
+    // checklist items; other controlled_multi fields have unrelated terms.
+    const first =
+      field.key === "alaf_checklist_mapping" ? [...field.terms].find((t) => selected.has(t.name)) : null;
+    const checklistLink = first
+      ? `<a class="btn btn--ghost btn--sm" href="#checklist" data-open-checklist-term="${escapeHtml(first.name)}">Open in ALAF Checklist</a>`
+      : "";
     return `<div class="field">
       <span class="field__label" id="${id}-label">${escapeHtml(field.name)}</span>${hint}
       <div class="chips" role="group" aria-labelledby="${id}-label" data-key="${escapeHtml(field.key)}">${chips}</div>
+      ${checklistLink}
     </div>`;
   }
 
@@ -675,6 +685,15 @@ function renderField(field, value) {
     control = `<input type="text" id="${id}" data-key="${escapeHtml(field.key)}" value="${escapeHtml(value || "")}"${describedBy} />`;
   }
   return `<div class="field"><label class="field__label" for="${id}">${escapeHtml(field.name)}</label>${hint}${control}</div>`;
+}
+
+function wireChecklistMappingLink(form) {
+  const link = form.querySelector("[data-open-checklist-term]");
+  if (!link) return;
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    openChecklistAtTerm(link.dataset.openChecklistTerm);
+  });
 }
 
 function wireUrlField(form) {
@@ -1068,6 +1087,26 @@ function wireControls() {
 // ---- ALAF checklist reader -------------------------------------------------
 
 let checklistMarkdown = null;
+let pendingChecklistAnchor = null;
+
+function openChecklistAtTerm(termName) {
+  pendingChecklistAnchor = termName;
+  if (location.hash.replace(/^#/, "") === "checklist") {
+    scrollToChecklistAnchor();
+  } else {
+    location.hash = "checklist";
+  }
+}
+
+// Checklist headings are "N. Term Name"; their rendered id ends with the
+// term's own slug regardless of N, so no item-number lookup is needed.
+function scrollToChecklistAnchor() {
+  if (!pendingChecklistAnchor) return;
+  const suffix = `-${slug(pendingChecklistAnchor)}`;
+  const heading = $$("h2[id], h3[id]", $("#reader-body")).find((h) => h.id.endsWith(suffix));
+  if (heading) heading.scrollIntoView({ behavior: "smooth", block: "start" });
+  pendingChecklistAnchor = null;
+}
 
 function syncReaderToHash() {
   const reader = $("#reader");
@@ -1085,7 +1124,10 @@ function syncReaderToHash() {
 
 async function renderChecklist() {
   const body = $("#reader-body");
-  if (checklistMarkdown !== null) return; // Fetched once per page load.
+  if (checklistMarkdown !== null) {
+    scrollToChecklistAnchor(); // Already rendered, just jump to the term.
+    return;
+  }
   renderLoading(body, "Loading the checklist…");
   try {
     checklistMarkdown = await gh.fetchRawText(CHECKLIST_PATH, DEFAULT_BRANCH);
@@ -1113,6 +1155,7 @@ async function renderChecklist() {
       if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     })
   );
+  scrollToChecklistAnchor();
 }
 
 async function main() {

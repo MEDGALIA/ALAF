@@ -1,0 +1,55 @@
+name: Submit a use case
+description: Describe an agentic data research solution, to ground ALAF's scope and checklist in real systems
+title: "[Use Case] "
+labels: ["use-case", "vantage-wg"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use cases help keep ALAF's checklist and the VT Radar grounded in systems actually touching research data, rather than hypothetical ones. A maintainer may follow up with questions.
+  - type: input
+    id: name
+    attributes:
+      label: Solution name
+      description: What to call it in any follow-up
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do
+      description: The agentic system's purpose and how agents are involved
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: What data does it touch
+      description: "Research data types, e.g. PHI, genomic data, unpublished results, lab records"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist_items
+    attributes:
+      label: Which ALAF Readiness Checklist items feel most relevant here
+      description: Optional, check any that apply
+      options:
+        - label: Remediate Oversharing
+        - label: Deidentify Data
+        - label: Model Routing and Data Retention
+        - label: Agent Manifesto
+        - label: Runtime PII Screening
+        - label: Human Approval Gate
+        - label: Provenance and Reversibility
+        - label: Service Identity and Delegated Access
+        - label: Outbound Data Controls
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: A public repository, paper, or site describing it, if one exists
+  - type: input
+    id: organization
+    attributes:
+      label: Organization
+      description: Optional
