@@ -879,7 +879,7 @@
         },
         {
           "name": "Human Approval Gate",
-          "definition": "A named human must approve consequential actions, and the agent cannot bypass the gate.",
+          "definition": "A named, authorised reviewer must be able to understand and reject a proposal or request a correction. The action stays on hold until the reviewer approves it, and the agent cannot bypass the gate.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-06",
           "ontology_url": "",
