@@ -1100,10 +1100,13 @@ function openChecklistAtTerm(termName) {
 
 // Checklist headings are "N. Term Name"; their rendered id ends with the
 // term's own slug regardless of N, so no item-number lookup is needed.
+// renderMarkdown reserves h1/h2 for the page layout, so a markdown "##"
+// heading actually renders as h4 (see its level math) -- match on id alone
+// rather than a hardcoded tag, since only headings get an id here.
 function scrollToChecklistAnchor() {
   if (!pendingChecklistAnchor) return;
   const suffix = `-${slug(pendingChecklistAnchor)}`;
-  const heading = $$("h2[id], h3[id]", $("#reader-body")).find((h) => h.id.endsWith(suffix));
+  const heading = $$("[id]", $("#reader-body")).find((h) => h.id.endsWith(suffix));
   if (heading) heading.scrollIntoView({ behavior: "smooth", block: "start" });
   pendingChecklistAnchor = null;
 }
