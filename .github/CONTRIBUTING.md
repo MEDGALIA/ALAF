@@ -17,6 +17,7 @@ By participating you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 | Anyone | Report an error, suggest a resource, report a bug, discuss direction | [Open an issue](https://github.com/MEDGALIA/ALAF/issues/new/choose) |
 | Anyone | Reuse or build on ALAF independently | Fork, under BSD 3-Clause and CC BY 4.0 |
 | Anyone | Propose a code or documentation change | Pull request from a fork, see [Code and documentation changes](#code-and-documentation-changes) |
+| Anyone implementing an agentic data research solution | Submit a use case | [Open an issue](https://github.com/MEDGALIA/ALAF/issues/new/choose) |
 | Collaborator with write access | Edit the VT Radar in the curator UI and open a pull request | [Curator UI](https://medgalia.github.io/ALAF/), see [`user_guides/VT_RADAR.md`](../user_guides/VT_RADAR.md) |
 | Code owner | Approve and merge changes to the VT Radar | Pull request review, see [CODEOWNERS](CODEOWNERS) |
 | Admin | Branch protection, collaborator access, workflow secrets | Repository settings |
