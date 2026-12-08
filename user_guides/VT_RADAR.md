@@ -103,6 +103,8 @@ The bot also comments on the pull request saying what it stamped.
 
 Two different "Approve" buttons exist. Only the one in step 3 is the review. Step 1's button just releases the automation.
 
+**Deleting a row:** the Checks tab may still show the deletion-authorization check as failing right after you approve, from an older run recorded before your approval. Try **Merge pull request** anyway before re-running anything; if it's genuinely still blocked, re-run that failed check from the Checks tab.
+
 ## Alternative route: upload the spreadsheet
 
 The curator UI is the normal way in, but editing the workbook still works and is a better fit for bulk changes across many rows. Everything happens through github.com, with no `git` command line.
