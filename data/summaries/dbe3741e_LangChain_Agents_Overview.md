@@ -4,7 +4,7 @@ resource_name: LangChain Agents Overview
 url: https://docs.langchain.com/oss/python/langchain/overview
 summarized_date: 2026-12-08
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Agent = Model + Harness

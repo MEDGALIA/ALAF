@@ -4,7 +4,7 @@ resource_name: HuggingFace Hub Security Features
 url: https://huggingface.co/docs/hub/main/en/security
 summarized_date: 2026-12-08
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Hub-wide account and repository security

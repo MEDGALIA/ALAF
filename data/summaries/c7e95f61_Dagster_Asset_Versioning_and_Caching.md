@@ -4,7 +4,7 @@ resource_name: Dagster Asset Versioning and Caching
 url: https://docs.dagster.io/guides/build/assets/asset-versioning-and-caching
 summarized_date: 2026-12-08
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Code version, data version, and provenance
