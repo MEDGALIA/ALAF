@@ -85,10 +85,24 @@ For curators listed in [`.github/CODEOWNERS`](../.github/CODEOWNERS). **Approvin
 
 Work in the `Pending review` panel on the site, or on github.com.
 
-1. If the Checks tab says *"N workflows awaiting approval"*, click **Approve workflows to run**. This only releases the automation and records nothing about verification. See [Approving workflow runs from forks](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks).
+1. If the Checks tab says *"N workflows awaiting approval"*, click **Approve workflows to run**.
+   This is **not** the review — it only releases the automation and records nothing about
+   verification. (Confusingly, GitHub also calls this one "Approve". The actual review is step 3.)
+   See [Approving workflow runs from forks](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks).
 2. Read the change and open the resource links to check them.
-3. Click **Approve & merge** on the site. On github.com it is **Files changed** → **Review changes** → **Approve** → **Submit review**, then **Merge pull request**.
-4. Confirm the header reads **Merged** in purple, not "Closed" in red.
+3. Approve it:
+   - **On the site:** click **Approve & merge**, one button does both.
+   - **On github.com:** a green **Submit review** button sits in the top-right corner of the PR
+     page, visible on any tab including the **Overview** tab you land on first. Click it, a panel
+     opens with **Approve** as one of the options; choose it, then confirm.
+4. Still on github.com: go back to the **Overview** tab and click **Merge pull request**. It stays
+   greyed out, saying *"Approvals: 1 still required"*, until step 3's review is actually
+   submitted — submitting the review is what unlocks it.
+   - **Deleting a row?** The Checks tab may still show the deletion-authorization check as
+     failing right after you approve, from an older run recorded before your approval. Try
+     **Merge pull request** anyway before re-running anything; if it's genuinely still blocked,
+     re-run that failed check from the Checks tab.
+5. Confirm the header reads **Merged** in purple, not "Closed" in red.
 
 Within about a minute a commit from `vt-radar-verification-bot` lands on `main` and writes:
 
@@ -100,10 +114,6 @@ The bot also comments on the pull request saying what it stamped.
 **You cannot approve your own pull request.** GitHub blocks this for everyone, including admins. Another curator has to review it.
 
 **Bulk or mechanical edits:** if you did not check the resources row by row, add the **`no-verify`** label before merging and nothing will be stamped.
-
-Two different "Approve" buttons exist. Only the one in step 3 is the review. Step 1's button just releases the automation.
-
-**Deleting a row:** the Checks tab may still show the deletion-authorization check as failing right after you approve, from an older run recorded before your approval. Try **Merge pull request** anyway before re-running anything; if it's genuinely still blocked, re-run that failed check from the Checks tab.
 
 ## Alternative route: upload the spreadsheet
 
