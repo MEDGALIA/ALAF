@@ -76,7 +76,7 @@ Once a second Write collaborator exists, set `enforce_admins: true` on `main`. I
 **Workflow**
 1. Bootstrap (one time): `xlsx_to_json.py` converts the xlsx into `data/json/*.json`.
 2. Ongoing edits go through a PR, either directly to the json, or by uploading a changed xlsx (`xlsx-to-json.yml` converts the upload into the same kind of json diff, stamping `Added/Edited By` with the uploader's GitHub handle).
-3. Any added/removed/edited row has `Verified By`/`Last Verified` cleared automatically as part of that conversion. A row that disappears with no match in any other sheet requires an admin's approval (`deletion-authorization.yml`, a required status check) before the PR can merge.
+3. Any added/removed/edited row has `Verified By`/`Last Verified` cleared automatically as part of that conversion. A row that disappears with no match in any other sheet requires an admin's approval (`deletion-authorization.yml`, a required status check) before the PR can merge. The check runs on both the PR itself and on each new review, so a commit that failed before approval and the passing re-run after approval can both show up as separate `check` entries for the same commit; if the PR still looks blocked after an admin approves, try merging directly before re-running anything.
 4. Curator checks the resources and approves. **Approving is the verification**, no downloading or re-uploading.
 5. Curator merges. `stamp-verification.yml` then writes `Verified By` = the approving reviewer and `Last Verified` = the approval's date into both the JSON and the xlsx, and pushes that to `main`. The contributor stays recorded in `Added/Edited By`.
 
