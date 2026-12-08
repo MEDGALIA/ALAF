@@ -8,9 +8,9 @@ Read-only scan. No cell in the workbook was modified. Findings are flagged, not 
 
 ### Knowledgebase
 
-- Total data rows: 32
+- Total data rows: 29
 - Empty rows: 0 (rows none)
-- Populated rows: 32
+- Populated rows: 29
 - Anomalous cells: 0
 
 ### Deprecated
@@ -44,9 +44,9 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Agentic Features Covered (`controlled_multi`)
 
-- Vocabulary size: 30; distinct values in use: 26
+- Vocabulary size: 30; distinct values in use: 24
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Agent Patterns`, `Context window management`, `Server Integration`, `Server Patterns`
+- In `Vocabulary` but **never used**: `Agent Patterns`, `Context window management`, `Retrieval Agents`, `Server Integration`, `Server Patterns`, `Triggers`
 
 ### Topic Focus (`controlled_multi`)
 
@@ -73,21 +73,16 @@ Populated rows with an empty controlled-vocabulary cell.
 **Knowledgebase**
 - row 4: `161f1860` is missing `ALAF Checklist Mapping`
 - row 6: `d6d28dfa` is missing `ALAF Checklist Mapping`
-- row 7: `f488464f` is missing `ALAF Checklist Mapping`
 - row 8: `dbe3741e` is missing `ALAF Checklist Mapping`
-- row 9: `ddd42289` is missing `ALAF Checklist Mapping`
-- row 10: `c7e95f61` is missing `ALAF Checklist Mapping`
-- row 11: `73426de0` is missing `ALAF Checklist Mapping`
-- row 12: `3294a13f` is missing `ALAF Checklist Mapping`
-- row 13: `f51ea180` is missing `ALAF Checklist Mapping`
-- row 14: `89f36cc1` is missing `ALAF Checklist Mapping`
-- row 15: `4ccfda21` is missing `ALAF Checklist Mapping`
-- row 16: `2e24be4d` is missing `ALAF Checklist Mapping`
-- row 19: `3758624e` is missing `ALAF Checklist Mapping`
-- row 20: `8a50b5eb` is missing `ALAF Checklist Mapping`
-- row 21: `763797cd` is missing `ALAF Checklist Mapping`
-- row 22: `2d2470f7` is missing `ALAF Checklist Mapping`
-- row 27: `5f3954c2` is missing `ALAF Checklist Mapping`
+- row 10: `3294a13f` is missing `ALAF Checklist Mapping`
+- row 11: `f51ea180` is missing `ALAF Checklist Mapping`
+- row 12: `4ccfda21` is missing `ALAF Checklist Mapping`
+- row 13: `2e24be4d` is missing `ALAF Checklist Mapping`
+- row 16: `3758624e` is missing `ALAF Checklist Mapping`
+- row 17: `8a50b5eb` is missing `ALAF Checklist Mapping`
+- row 18: `763797cd` is missing `ALAF Checklist Mapping`
+- row 19: `2d2470f7` is missing `ALAF Checklist Mapping`
+- row 24: `5f3954c2` is missing `ALAF Checklist Mapping`
 
 **Deprecated**
 - row 2: `805047b4` is missing `ALAF Checklist Mapping`

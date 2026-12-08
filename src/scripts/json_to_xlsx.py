@@ -198,6 +198,7 @@ def build_vocabulary_sheet(wb, schema: dict) -> None:
     ws = wb.create_sheet("Vocabulary")
     headers = ["Column Name", "Term", "Definition", "Ontology", "Ontology ID", "Ontology URL", "Colour"]
     _write_header(ws, headers)
+    ws.column_dimensions["B"].width = 35
     ws.column_dimensions["C"].width = 80
 
     row_idx = 2

@@ -61,8 +61,8 @@
       "resource_name": "RDA Data Director Agentic AI Blueprint",
       "url": "https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/",
       "source_organization": "Microsoft, RDA",
-      "last_verified": "2026-11-30",
-      "verified_by": "@patbuen1",
+      "last_verified": "",
+      "verified_by": "",
       "added_edited_by": "@pbuendia",
       "last_updated": "2026-11-30",
       "version": "1.0",
@@ -80,13 +80,14 @@
       "alaf_checklist_mapping": [
         "Service Identity and Delegated Access",
         "Model Routing and Data Retention",
-        "Outbound Data Controls"
+        "Outbound Data Controls",
+        "Human Approval Gate"
       ],
       "relevance_to_research_cyberinfrastructure": "Makes data outputs FAIR at the point of publication",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "",
+      "notes_key_takeaways": "Blueprint P4 and C13 support requiring human approval before consequential actions proceed. C14 supports ALAF-06’s requirement that reviewers understand an agent’s proposal and can challenge it.",
       "discovery_date": "2026-05-26",
-      "_content_hash": "33347d07c9bd85bd9e9ab87af3cff621e2199eb68408e5d5ab4685668df55dbe"
+      "_content_hash": "d1846a9ddb2f50756f8a06cfb239dd7334cb3838be45a1207d465485f7c49d58"
     },
     {
       "id": "161f1860",
@@ -179,41 +180,40 @@
     },
     {
       "id": "f488464f",
-      "resource_name": "HuggingFace Agents Documentation",
-      "url": "https://huggingface.co/docs/hub/en/agents",
+      "resource_name": "HuggingFace Hub Security Features",
+      "url": "https://huggingface.co/docs/hub/main/en/security",
       "source_organization": "HuggingFace",
       "last_verified": "",
       "verified_by": "",
-      "added_edited_by": "Claude",
-      "last_updated": "2026-08-31",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-07",
       "version": "",
       "publication_version_date": "",
-      "resource_type": "Documentation",
+      "resource_type": "Security Guidance & Resources",
       "agentic_features_covered": [
-        "Tools",
-        "Skills",
-        "Model Integration"
+        "Risk Controls"
       ],
       "topic_focus": [
-        "Architecture",
-        "Implementation"
+        "Security"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Useful for open-source agent experimentation",
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for vetting third-party model artifacts before loading them",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "Rapidly evolving.",
+      "notes_key_takeaways": "Covers Hub-wide account and repo security: access tokens, 2FA, SSO, resource-group access control, and automated malware/pickle/secrets scanning on uploaded files. Pickle-format checkpoints can execute arbitrary code on load, before any of an agent's own safeguards apply, so this scanning is a pre-deployment gate during implementation, not a runtime agent control. Contains a guide for cases when the implementation allows an agent to autonomously choose and download \"the best available checkpoint\" as part of handling a live task. Not yet mapped to its own ALAF checklist item; access-control features map to Service Identity and Delegated Access, but artifact vetting itself has no matching item yet.",
       "discovery_date": "2026-03-01",
-      "_content_hash": "a3bc9ef1a6d29e7dad10e5fd14b747a4a567401bee5441758c504927b12848ed"
+      "_content_hash": "8c95a8edb0566421cf5c8372c2b1fb41a9bcd7b5e8e8b008d0f07925656d0dbf"
     },
     {
       "id": "dbe3741e",
       "resource_name": "LangChain Agents Overview",
-      "url": "https://python.langchain.com/docs/modules/agents",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
       "source_organization": "LangChain",
       "last_verified": "",
       "verified_by": "",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-07",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Documentation",
@@ -229,91 +229,37 @@
       "alaf_checklist_mapping": [],
       "relevance_to_research_cyberinfrastructure": "Relevant for workflow prototyping",
       "maturity_level": "Research",
-      "notes_key_takeaways": "Widely used in research.",
+      "notes_key_takeaways": "Kept as the one resource defining and describing how to implement agents, needed as a baseline reference even without its own compliance content. Core framing: \"Agent = Model + Harness\", LangChain's create_agent is a minimal, configurable harness over a unified model interface (OpenAI, Anthropic, Google, etc.).",
       "discovery_date": "2026-04-01",
-      "_content_hash": "a60917ebe87152d456da4f3af9337ae58d7d15815210099cc6e3efb45a2245f7"
-    },
-    {
-      "id": "ddd42289",
-      "resource_name": "LlamaIndex Agents",
-      "url": "https://docs.llamaindex.ai/en/stable/agent/",
-      "source_organization": "LlamaIndex",
-      "last_verified": "",
-      "verified_by": "",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "Documentation",
-      "agentic_features_covered": [
-        "Tools",
-        "Skills",
-        "Retrieval Agents"
-      ],
-      "topic_focus": [
-        "Architecture",
-        "Governance"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Useful for data-rich research platforms",
-      "maturity_level": "Research",
-      "notes_key_takeaways": "Strong retrieval-centric design.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "c669a6bf2297877a6a277d75d161b4163788939e5440b3866918aa7171985b0f"
+      "_content_hash": "e84ff0f53e282cd9247c631909dcdfa99aa3a8781c54f9626608a45bbe0757f1"
     },
     {
       "id": "c7e95f61",
-      "resource_name": "Dagster Automation/Agent Patterns",
-      "url": "https://docs.dagster.io/getting-started/ai-tools",
+      "resource_name": "Dagster Asset Versioning and Caching",
+      "url": "https://docs.dagster.io/guides/build/assets/asset-versioning-and-caching",
       "source_organization": "Dagster Labs",
-      "last_verified": "2026-03-01",
-      "verified_by": "Paty Buendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "2026-03-01",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-08",
       "version": "1.3.15",
       "publication_version_date": "",
       "resource_type": "Documentation",
       "agentic_features_covered": [
-        "Workflow Automation",
-        "Orchestration"
+        "Workflow Automation"
       ],
       "topic_focus": [
-        "Architecture",
-        "Deployment"
+        "Data governance",
+        "Implementation"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Relevant for scientific pipelines",
+      "alaf_checklist_mapping": [
+        "Provenance and Reversibility"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for Dagster's code/data versioning-based reproducibility mechanism",
       "maturity_level": "Mature",
-      "notes_key_takeaways": "Strong reproducibility focus.",
+      "notes_key_takeaways": "Every asset materialization can carry a code_version (the version of the code that computed it) and a data_version (the version of the resulting data). Dagster compares these against the previous materialization to predict whether re-running would change the output, avoiding redundant computation. DataProvenance returns the code_version and the input_data_versions behind an asset's most recent materialization, so what produced a given result can be traced and checked for reproducibility.",
       "discovery_date": "2026-03-01",
-      "_content_hash": "45303e7b71fd2a5607fb2d4daaeb692a887bda701824f7532442c7806afc7321"
-    },
-    {
-      "id": "73426de0",
-      "resource_name": "Prefect Automations/Agents",
-      "url": "https://docs.prefect.io/latest/concepts/automations/",
-      "source_organization": "Prefect",
-      "last_verified": "",
-      "verified_by": "",
-      "added_edited_by": "Claude",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "Documentation",
-      "agentic_features_covered": [
-        "Workflow Agents",
-        "Triggers"
-      ],
-      "topic_focus": [
-        "Implementation",
-        "Deployment"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Useful for data processing pipelines",
-      "maturity_level": "Mature",
-      "notes_key_takeaways": "Good hybrid cloud/HPC support.",
-      "discovery_date": "2026-03-01",
-      "_content_hash": "61064f35d98e914f6b2b2d502ccc6e4bf16c7cbeacb5341482e821f0be10706e"
+      "_content_hash": "73a901de3bd3570b32cabc96b9b12b8ea1bdf6845dfc9fd2f2e9167111099f76"
     },
     {
       "id": "3294a13f",
@@ -368,34 +314,6 @@
       "notes_key_takeaways": "We may need to confirm the level of maturity, but is more than emerging. Separates client tools, which run in the user’s own environment, from server tools that Anthropic runs. Strict mode enforces the tool schema. The client/server split matters for deciding where research data is processed.",
       "discovery_date": "2026-04-01",
       "_content_hash": "853855dc0ddf65146b5667383f5d13770faf11705f24a8f877bd1eab39b09ce8"
-    },
-    {
-      "id": "89f36cc1",
-      "resource_name": "Microsoft Semantic Kernel Agents",
-      "url": "https://learn.microsoft.com/semantic-kernel/agents",
-      "source_organization": "Microsoft",
-      "last_verified": "",
-      "verified_by": "",
-      "added_edited_by": "Claude",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "Documentation",
-      "agentic_features_covered": [
-        "Skills",
-        "Tools",
-        "Orchestration"
-      ],
-      "topic_focus": [
-        "Architecture",
-        "Implementation"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Useful for enterprise-grade agent workflows",
-      "maturity_level": "Research",
-      "notes_key_takeaways": "Strong .NET + Python support.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "fab105404ee78fb31fd4b09e1748ba8d7f9538c34965078165c1fe977a72b963"
     },
     {
       "id": "4ccfda21",

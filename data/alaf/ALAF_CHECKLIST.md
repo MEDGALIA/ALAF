@@ -3,7 +3,7 @@ title: ALAF Readiness Checklist
 version: 0.2
 updated_date: 2026-12-01
 updated_by: "@pbuendia"
-reviewed_by: "@pbuendia"
+reviewed_by:
 ---
 
 # ALAF Readiness Checklist
@@ -135,7 +135,7 @@ Two things are required, and the second is the one usually missed:
 1. A **named** person is accountable, not "someone on the team".
 2. The agent **cannot get around the gate**. It must not be able to approve its own work, turn the gate off, or edit the rules that decide what needs approval.
 
-**Evidence check.** Run a representative workflow and verify that the action stays on hold without valid approval and can proceed after an authorised decision. Verify that the approval records the reviewer, the action, the exact artefact version and the destination. Change the draft or destination and confirm that the workflow requires a fresh decision before sending anything.
+**Evidence check.** Run a representative workflow. Verify that the reviewer can see what the agent proposes, why it proposes it, and what data and destination are involved. Have the reviewer reject the proposal or request a correction and confirm the action stays on hold. Verify that valid approval lets it proceed and records the reviewer, action, exact artefact version and destination. Change the artefact or destination and confirm that fresh approval is required.
 
 ---
 

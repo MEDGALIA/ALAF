@@ -182,3 +182,10 @@ Do not refer to gitignored files in guides. If a file is in a gitignored folder 
 
 Public facing planning guides in GitHub do not mention minor features/tasks that were planned but then dropped. Use a high level of abstraction for each feature description with a short statement of the reason. 
 
+## 18. Write the Best Code Solution that Touches the Fewest Number of Lines of Code
+
+The best Coding Agent today can write code that adds or changes the fewest number of lines of codes and reuses what is already written.
+Before planning, state the smallest change that accomplishes the task in an elegant and efficient way.
+Write it first in an issue file as "Smallest fix: <the change, in lines>".
+A guard, helper, cap, extra feature or test for those extras is not part of the fix: offer them in the Q&A and build it only if the user says yes.
+Before handing over, check `git diff --stat` for the original fix. If the diff is larger than the smallest fix, cut the rest if it does not affect the solution or say why in one line.
