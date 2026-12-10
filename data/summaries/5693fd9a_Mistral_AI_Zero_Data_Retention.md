@@ -4,7 +4,7 @@ resource_name: Mistral AI Zero Data Retention
 url: https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr
 summarized_date: 2026-12-10
 summarized_by: Claude Sonnet 5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Zero Data Retention excludes agents, explicitly
