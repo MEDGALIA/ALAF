@@ -262,31 +262,32 @@
       "_content_hash": "73a901de3bd3570b32cabc96b9b12b8ea1bdf6845dfc9fd2f2e9167111099f76"
     },
     {
-      "id": "3294a13f",
-      "resource_name": "Jupyter AI",
-      "url": "https://jupyter-ai.readthedocs.io",
-      "source_organization": "Project Jupyter",
+      "id": "5693fd9a",
+      "resource_name": "Mistral AI Zero Data Retention",
+      "url": "https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr",
+      "source_organization": "Mistral AI",
       "last_verified": "",
       "verified_by": "",
       "added_edited_by": "Claude",
-      "last_updated": "",
+      "last_updated": "2026-12-10",
       "version": "",
       "publication_version_date": "",
-      "resource_type": "Documentation",
+      "resource_type": "Security Guidance & Resources",
       "agentic_features_covered": [
-        "Notebook Agents",
-        "Workflow Automation"
+        "Risk Controls"
       ],
       "topic_focus": [
-        "Implementation",
-        "Data governance"
+        "Data governance",
+        "Security"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Relevant for research notebooks",
-      "maturity_level": "Emerging",
-      "notes_key_takeaways": "Strong alignment with scientific workflows.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "b32f4b3c820d8802626c1f2f2d4050fba6609ef8d76ccb7d3c3b6b6256d671e3"
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for Mistral's EU-hosted retention and Zero Data Retention terms",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "Data is replicated across multiple EU zones. Standard API use retains input and output for 30 rolling days for abuse monitoring, unless Zero Data Retention (ZDR) applies. ZDR is available only for pay-as-you-go accounts, only on stateless endpoints (chat completions, FIM completions, embeddings, moderations and classifications, OCR, audio speech and transcription), and only after an approved request stating a legitimate reason. ZDR does not apply to stateful products, explicitly including the Agents API, batch files, conversations, libraries, and Chat.",
+      "discovery_date": "2026-12-10",
+      "_content_hash": "df15310af3583190079a88b523a91e3214f4df9d3cf5cc73bc790eb6fa8d4bf9"
     },
     {
       "id": "f51ea180",

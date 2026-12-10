@@ -1,9 +1,9 @@
 ---
 title: ALAF Readiness Checklist
 version: 0.2
-updated_date: 2026-12-01
+updated_date: 2026-12-10
 updated_by: "@pbuendia"
-reviewed_by: "@pbuendia"
+reviewed_by:
 ---
 
 # ALAF Readiness Checklist
@@ -45,6 +45,8 @@ For each applicable item, identify the owner and scope, define the expected resu
 
 **Evidence check.** Record the access review and permissions changed. Verify the effective permissions of representative agent identities, including that intended data is available and out-of-scope data remains inaccessible.
 
+**Worked examples:** [NVIDIA NIM Air-Gap Deployment Guide](https://docs.nvidia.com/nim/large-language-models/latest/deploy-air-gap.html), [AI Engineering Blueprint for On-Premises RAG Systems](https://arxiv.org/abs/2604.01395), [Docker AI Governance & Sandboxes](https://docs.docker.com/ai/sandboxes/governance/org/)
+
 ---
 
 ## 2. Deidentify Data
@@ -76,9 +78,11 @@ For each applicable item, identify the owner and scope, define the expected resu
 | Scenario | Required safeguard |
 | --- | --- |
 | **Approved metadata sent to an external API** | Send only approved fields. Standard retention is acceptable within institutional policy. Apply the PHI rules to metadata containing PHI. |
-| **Data containing PHI** | Prefer an institution-controlled environment, air-gapped where required. Use an external route only with approval for the specific use, a business associate agreement where required, and verified retention within approved limits. Require zero data retention only where policy or agreement calls for it. [HHS cloud computing guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html). Worked example: [Columbia/CUIMC's AI Tools x Data Classification matrix](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc) |
+| **Data containing PHI** | Prefer an institution-controlled environment, air-gapped where required. Use an external route only with approval for the specific use, a business associate agreement where required, and verified retention within approved limits. Require zero data retention only where policy or agreement calls for it. [HHS cloud computing guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html). Worked examples: [Columbia/CUIMC's AI Tools x Data Classification matrix](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc), [Mistral AI's Zero Data Retention terms](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr) |
 
 **Evidence check.** For external routes, record agreement coverage where applicable and the active retention mode for the exact account, project, endpoint and features, including caching, logs and exceptions. Run the synthetic test in [item 9](#9-outbound-data-controls) to verify what each route receives. Mark `Yes` when both checks support the policy. Mark `No` when a required safeguard is missing or verification shows retention exceeds the approved limit, and keep the route disabled for the affected data class until fixed. Mark `Not applicable` when the workflow uses no model.
+
+**Worked examples (general routing and retention):** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [Anthropic Security Safeguards](https://code.claude.com/docs/en/security), [OpenAI Responses API Migration Guide](https://developers.openai.com/api/docs/guides/migrate-to-responses), [OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)
 
 ---
 
@@ -98,6 +102,8 @@ The manifesto must contain your data governance rules and be written in concise,
 
 **Evidence check.** Confirm that the approved rules are in effect for a representative task involving new data. Use benign test content to confirm that instructions in uploaded files and tool responses cannot change the policy or create an approval. Verify that the service with authority to perform a consequential action enforces the policy.
 
+**Worked examples:** [Anthropic Security Safeguards](https://code.claude.com/docs/en/security), [Microsoft Responsible AI Standard](https://www.microsoft.com/ai/responsible-ai), [Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/), [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/)
+
 ---
 
 ## 5. Runtime PII Screening
@@ -115,6 +121,8 @@ The manifesto must contain your data governance rules and be written in concise,
 **The findings must go somewhere the agent cannot read**, for a person to review. An agent that can read its own findings can also repeat, summarize, or act on the very personal information it just flagged, which defeats the point of checking. The agent receives only the policy decision and any reason code it needs. Record what data and formats the screening component examined.
 
 **Evidence check.** Use synthetic samples with a known identifier, a clean sample and a sample the detector cannot assess. Confirm that policy distinguishes findings, a completed check with no findings and a skipped or failed check. Verify that restricted content is held for review when screening is required and cannot complete.
+
+**Worked example:** [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
 
 ---
 
@@ -137,6 +145,8 @@ Two things are required, and the second is the one usually missed:
 
 **Evidence check.** Run a representative workflow. Verify that the reviewer can see what the agent proposes, why it proposes it, and what data and destination are involved. Have the reviewer reject the proposal or request a correction and confirm the action stays on hold. Verify that valid approval lets it proceed and records the reviewer, action, exact artefact version and destination. Change the artefact or destination and confirm that fresh approval is required.
 
+**Worked examples:** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [MCP Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [Microsoft Responsible AI Standard](https://www.microsoft.com/ai/responsible-ai), [Docker AI Governance & Sandboxes](https://docs.docker.com/ai/sandboxes/governance/org/), [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/)
+
 ---
 
 ## 7. Provenance and Reversibility
@@ -153,6 +163,8 @@ Two things are required, and the second is the one usually missed:
 
 **Evidence check.** Verify that an operator can trace a decision to the actor, policy and action outcome without exposing sensitive values or credentials to unauthorised readers. Demonstrate recovery for a reversible change. For external publication or disclosure, document the pre-release safeguard and any withdrawal or incident response procedure.
 
+**Worked examples:** [Dagster Asset Versioning and Caching](https://docs.dagster.io/guides/build/assets/asset-versioning-and-caching), [Harbor User Documentation](https://goharbor.io/docs/), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/)
+
 ---
 
 ## 8. Service Identity and Delegated Access
@@ -167,6 +179,8 @@ Two things are required, and the second is the one usually missed:
 
 **Evidence check.** Review identity and network boundaries across the app, orchestrator, agents, tools and brokers. Confirm that an unverified caller is refused at exposed service boundaries and that credentials cannot authorise a different agent, service or project. Where a deployment relies on a private service boundary, verify its isolation and record the residual risk.
 
+**Worked examples:** [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [MCP Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [HuggingFace Hub Security Features](https://huggingface.co/docs/hub/main/en/security), [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
+
 ---
 
 ## 9. Outbound Data Controls
@@ -180,6 +194,8 @@ Two things are required, and the second is the one usually missed:
 - [ ] Not applicable
 
 **Evidence check.** Use distinguishable public and restricted synthetic records with a local mock endpoint for each selected route. Confirm that permitted content reaches the mock endpoint and review what it received for any prohibited content. Review derived metadata as well as file contents. Check separately that prompts, traces and other retained copies follow the organisation's access and retention rules. Mark `Yes` only after running the planned outbound test and recording the observed result for the routes in scope.
+
+**Worked examples:** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [MCP Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/), [AI and Generative Technology Use at CUIMC](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc)
 
 ---
 

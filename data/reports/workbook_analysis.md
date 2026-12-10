@@ -44,9 +44,9 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Agentic Features Covered (`controlled_multi`)
 
-- Vocabulary size: 30; distinct values in use: 24
+- Vocabulary size: 30; distinct values in use: 23
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Agent Patterns`, `Context window management`, `Retrieval Agents`, `Server Integration`, `Server Patterns`, `Triggers`
+- In `Vocabulary` but **never used**: `Agent Patterns`, `Context window management`, `Notebook Agents`, `Retrieval Agents`, `Server Integration`, `Server Patterns`, `Triggers`
 
 ### Topic Focus (`controlled_multi`)
 
@@ -74,7 +74,6 @@ Populated rows with an empty controlled-vocabulary cell.
 - row 4: `161f1860` is missing `ALAF Checklist Mapping`
 - row 6: `d6d28dfa` is missing `ALAF Checklist Mapping`
 - row 8: `dbe3741e` is missing `ALAF Checklist Mapping`
-- row 10: `3294a13f` is missing `ALAF Checklist Mapping`
 - row 11: `f51ea180` is missing `ALAF Checklist Mapping`
 - row 12: `4ccfda21` is missing `ALAF Checklist Mapping`
 - row 13: `2e24be4d` is missing `ALAF Checklist Mapping`
