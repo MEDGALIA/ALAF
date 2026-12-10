@@ -4,8 +4,15 @@ name: Deletion authorization
 # (an ID missing from every data sheet in data/json/, not moved to
 # Deprecated) unless an admin (.github/RADAR-ADMINS) has approved the PR.
 #
-# Runs on both PR content changes and new reviews, so a review submitted
-# after a failing check re-runs it against the same commit.
+# Runs only on review submission, not on every PR push. A PR needs at least
+# one approving review to merge regardless (branch protection's own
+# required_approving_review_count), so this always fires before a merge is
+# possible -- no need to also run on pull_request. Running on both used to
+# create two independent check runs for the same commit (an early one before
+# any approval existed, a later one after it); GitHub does not supersede one
+# Actions check run with another sharing the same name, so the stale early
+# failure kept blocking merge even after the later run passed, no matter how
+# many times the PR was re-approved. One trigger, one run, no race. (#fix)
 #
 # Checks approval, not merge: a repo admin can still merge past a failing
 # check via branch protection's admin-bypass setting.
@@ -13,8 +20,6 @@ name: Deletion authorization
 # No `paths:` filter: a required check that's skipped never reports,
 # leaving the PR blocked. Exits immediately when no row was deleted.
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
   pull_request_review:
     types: [submitted]
 
