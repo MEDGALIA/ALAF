@@ -1098,6 +1098,21 @@ function openChecklistAtTerm(termName) {
   }
 }
 
+// .reader__head is sticky *inside* the same element that scrolls (.reader
+// itself, not reader-body), so plain scrollIntoView lands a target right
+// behind it. Scroll the container directly, offset by the header's height.
+function scrollReaderTo(target) {
+  const container = $("#reader");
+  const header = $(".reader__head", container);
+  const top =
+    target.getBoundingClientRect().top -
+    container.getBoundingClientRect().top +
+    container.scrollTop -
+    header.getBoundingClientRect().height -
+    16; // breathing room so the heading isn't flush against the header
+  container.scrollTo({ top, behavior: "smooth" });
+}
+
 // Checklist headings are "N. Term Name"; their rendered id ends with the
 // term's own slug regardless of N, so no item-number lookup is needed.
 // renderMarkdown reserves h1/h2 for the page layout, so a markdown "##"
@@ -1107,7 +1122,7 @@ function scrollToChecklistAnchor() {
   if (!pendingChecklistAnchor) return;
   const suffix = `-${slug(pendingChecklistAnchor)}`;
   const heading = $$("[id]", $("#reader-body")).find((h) => h.id.endsWith(suffix));
-  if (heading) heading.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (heading) scrollReaderTo(heading);
   pendingChecklistAnchor = null;
 }
 
@@ -1155,7 +1170,7 @@ async function renderChecklist() {
     link.addEventListener("click", (e) => {
       e.preventDefault();
       const target = body.querySelector(`#${CSS.escape(link.getAttribute("href").slice(1))}`);
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (target) scrollReaderTo(target);
     })
   );
   scrollToChecklistAnchor();
