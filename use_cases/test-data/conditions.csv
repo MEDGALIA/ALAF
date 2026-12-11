@@ -1,0 +1,1037 @@
+condition_id,patient_id,other_code,snomed_code,icd10_code,display,onset_date
+FHIR-00001-cond1,FHIR-00001,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00001-cond2,FHIR-00001,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",9/7/2021
+FHIR-00001-cond3,FHIR-00001,Cameron Rivera,709044004,N18,Chronic kidney disease,4/8/2026
+FHIR-00002-cond1,FHIR-00002,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2009
+FHIR-00002-cond2,FHIR-00002,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",6/30/2022
+FHIR-00003-cond1,FHIR-00003,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00004-cond1,FHIR-00004,Yuna Flores,46635009,E10,Diabetes mellitus type 1,6/30/2009
+FHIR-00004-cond2,FHIR-00004,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",10/22/2012
+FHIR-00005-cond1,FHIR-00005,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00005-cond2,FHIR-00005,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",1/29/2019
+FHIR-00006-cond1,FHIR-00006,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00006-cond2,FHIR-00006,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",11/10/2018
+FHIR-00006-cond3,FHIR-00006,Gabriel Park,4855003,E11.3,Diabetic retinopathy,7/30/2024
+FHIR-00006-cond4,FHIR-00006,Gabriel Park,230572002,E11.4,Diabetic neuropathy,7/8/2020
+FHIR-00006-cond5,FHIR-00006,Gabriel Park,371087003,E11.621,Diabetic foot ulcer,7/21/2025
+FHIR-00007-cond1,FHIR-00007,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/1993
+FHIR-00007-cond2,FHIR-00007,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",12/12/2003
+FHIR-00007-cond3,FHIR-00007,Amelia Gupta,4855003,E11.3,Diabetic retinopathy,9/30/2021
+FHIR-00007-cond4,FHIR-00007,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,2/25/2011
+FHIR-00007-cond5,FHIR-00007,Amelia Gupta,709044004,N18,Chronic kidney disease,11/13/2024
+FHIR-00008-cond1,FHIR-00008,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00008-cond2,FHIR-00008,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",11/13/2022
+FHIR-00009-cond1,FHIR-00009,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00010-cond1,FHIR-00010,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00011-cond1,FHIR-00011,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00011-cond2,FHIR-00011,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",10/4/2025
+FHIR-00012-cond1,FHIR-00012,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00013-cond1,FHIR-00013,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00013-cond2,FHIR-00013,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",12/10/2023
+FHIR-00013-cond3,FHIR-00013,Gabriel Park,709044004,N18,Chronic kidney disease,7/1/2011
+FHIR-00014-cond1,FHIR-00014,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00014-cond2,FHIR-00014,Maya Dalton,709044004,N18,Chronic kidney disease,3/26/2023
+FHIR-00015-cond1,FHIR-00015,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00015-cond2,FHIR-00015,Yuna Flores,230572002,E11.4,Diabetic neuropathy,7/29/2025
+FHIR-00016-cond1,FHIR-00016,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00016-cond2,FHIR-00016,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",4/27/2023
+FHIR-00016-cond3,FHIR-00016,Nadia Chen,4855003,E11.3,Diabetic retinopathy,11/26/2019
+FHIR-00017-cond1,FHIR-00017,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00017-cond2,FHIR-00017,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",7/28/2023
+FHIR-00018-cond1,FHIR-00018,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00019-cond1,FHIR-00019,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00019-cond2,FHIR-00019,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",1/30/2019
+FHIR-00020-cond1,FHIR-00020,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00020-cond2,FHIR-00020,Maya Dalton,230572002,E11.4,Diabetic neuropathy,6/7/2018
+FHIR-00021-cond1,FHIR-00021,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00021-cond2,FHIR-00021,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",2/21/2025
+FHIR-00022-cond1,FHIR-00022,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00022-cond2,FHIR-00022,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",6/4/2025
+FHIR-00022-cond3,FHIR-00022,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,5/11/2023
+FHIR-00022-cond4,FHIR-00022,Cameron Rivera,371087003,E11.621,Diabetic foot ulcer,1/18/2024
+FHIR-00023-cond1,FHIR-00023,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00023-cond2,FHIR-00023,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/13/2025
+FHIR-00024-cond1,FHIR-00024,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00024-cond2,FHIR-00024,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",7/17/2017
+FHIR-00025-cond1,FHIR-00025,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00026-cond1,FHIR-00026,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00026-cond2,FHIR-00026,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",11/14/2025
+FHIR-00027-cond1,FHIR-00027,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00027-cond2,FHIR-00027,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",7/29/2025
+FHIR-00027-cond3,FHIR-00027,Nadia Chen,709044004,N18,Chronic kidney disease,6/17/2025
+FHIR-00028-cond1,FHIR-00028,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00028-cond2,FHIR-00028,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",7/12/2019
+FHIR-00028-cond3,FHIR-00028,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,10/6/2020
+FHIR-00029-cond1,FHIR-00029,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00030-cond1,FHIR-00030,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00031-cond1,FHIR-00031,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00031-cond2,FHIR-00031,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",6/5/2025
+FHIR-00031-cond3,FHIR-00031,Hannah Mehta,4855003,E11.3,Diabetic retinopathy,3/2/2022
+FHIR-00031-cond4,FHIR-00031,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,11/7/2024
+FHIR-00031-cond5,FHIR-00031,Hannah Mehta,709044004,N18,Chronic kidney disease,12/11/2025
+FHIR-00032-cond1,FHIR-00032,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00032-cond2,FHIR-00032,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",1/6/2023
+FHIR-00032-cond3,FHIR-00032,Cameron Rivera,709044004,N18,Chronic kidney disease,5/21/2024
+FHIR-00033-cond1,FHIR-00033,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00033-cond2,FHIR-00033,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",10/6/2025
+FHIR-00034-cond1,FHIR-00034,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00034-cond2,FHIR-00034,Jamal Adler,4855003,E11.3,Diabetic retinopathy,10/8/2023
+FHIR-00035-cond1,FHIR-00035,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/1998
+FHIR-00035-cond2,FHIR-00035,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,9/27/1998
+FHIR-00036-cond1,FHIR-00036,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00036-cond2,FHIR-00036,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",11/19/2022
+FHIR-00036-cond3,FHIR-00036,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,3/26/2026
+FHIR-00036-cond4,FHIR-00036,Cameron Rivera,709044004,N18,Chronic kidney disease,12/1/2018
+FHIR-00037-cond1,FHIR-00037,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00037-cond2,FHIR-00037,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",8/17/2024
+FHIR-00038-cond1,FHIR-00038,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00039-cond1,FHIR-00039,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00039-cond2,FHIR-00039,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",1/6/2019
+FHIR-00040-cond1,FHIR-00040,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00040-cond2,FHIR-00040,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",1/30/2021
+FHIR-00040-cond3,FHIR-00040,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,9/11/2024
+FHIR-00041-cond1,FHIR-00041,Nadia Chen,46635009,E10,Diabetes mellitus type 1,7/1/2023
+FHIR-00041-cond2,FHIR-00041,Nadia Chen,230572002,E10.4,Diabetic neuropathy,4/8/2025
+FHIR-00042-cond1,FHIR-00042,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00042-cond2,FHIR-00042,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",10/30/2025
+FHIR-00042-cond3,FHIR-00042,Gabriel Park,230572002,E11.4,Diabetic neuropathy,8/28/2020
+FHIR-00043-cond1,FHIR-00043,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00043-cond2,FHIR-00043,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",10/4/2023
+FHIR-00044-cond1,FHIR-00044,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00044-cond2,FHIR-00044,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",8/17/2024
+FHIR-00045-cond1,FHIR-00045,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00046-cond1,FHIR-00046,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00046-cond2,FHIR-00046,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",6/12/2021
+FHIR-00046-cond3,FHIR-00046,Maya Dalton,709044004,N18,Chronic kidney disease,1/20/2023
+FHIR-00047-cond1,FHIR-00047,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00047-cond2,FHIR-00047,Maya Dalton,4855003,E11.3,Diabetic retinopathy,5/6/2023
+FHIR-00048-cond1,FHIR-00048,Nadia Chen,46635009,E10,Diabetes mellitus type 1,7/1/2011
+FHIR-00048-cond2,FHIR-00048,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",6/24/2026
+FHIR-00049-cond1,FHIR-00049,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00049-cond2,FHIR-00049,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",1/17/2026
+FHIR-00049-cond3,FHIR-00049,Elena Hayes,4855003,E11.3,Diabetic retinopathy,12/25/2017
+FHIR-00049-cond4,FHIR-00049,Elena Hayes,709044004,N18,Chronic kidney disease,11/27/2018
+FHIR-00050-cond1,FHIR-00050,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00050-cond2,FHIR-00050,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",5/29/2022
+FHIR-00051-cond1,FHIR-00051,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00051-cond2,FHIR-00051,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",11/28/2025
+FHIR-00051-cond3,FHIR-00051,Hannah Mehta,709044004,N18,Chronic kidney disease,12/6/2022
+FHIR-00052-cond1,FHIR-00052,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00052-cond2,FHIR-00052,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,3/10/2022
+FHIR-00053-cond1,FHIR-00053,Hannah Mehta,46635009,E10,Diabetes mellitus type 1,6/30/2018
+FHIR-00054-cond1,FHIR-00054,Jamal Adler,46635009,E10,Diabetes mellitus type 1,6/30/2022
+FHIR-00054-cond2,FHIR-00054,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",7/5/2023
+FHIR-00055-cond1,FHIR-00055,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00055-cond2,FHIR-00055,Hannah Mehta,709044004,N18,Chronic kidney disease,3/22/2022
+FHIR-00056-cond1,FHIR-00056,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00056-cond2,FHIR-00056,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",5/1/2023
+FHIR-00056-cond3,FHIR-00056,Nadia Chen,230572002,E11.4,Diabetic neuropathy,11/6/2022
+FHIR-00056-cond4,FHIR-00056,Nadia Chen,709044004,N18,Chronic kidney disease,2/16/2026
+FHIR-00057-cond1,FHIR-00057,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00057-cond2,FHIR-00057,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",9/23/2024
+FHIR-00058-cond1,FHIR-00058,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00058-cond2,FHIR-00058,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",12/21/2023
+FHIR-00059-cond1,FHIR-00059,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00060-cond1,FHIR-00060,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00061-cond1,FHIR-00061,Rafael Wilson,46635009,E10,Diabetes mellitus type 1,6/30/2021
+FHIR-00062-cond1,FHIR-00062,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00063-cond1,FHIR-00063,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00063-cond2,FHIR-00063,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",5/24/2026
+FHIR-00064-cond1,FHIR-00064,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00064-cond2,FHIR-00064,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",6/8/2025
+FHIR-00065-cond1,FHIR-00065,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00065-cond2,FHIR-00065,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",3/7/2024
+FHIR-00066-cond1,FHIR-00066,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00066-cond2,FHIR-00066,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",7/16/2020
+FHIR-00066-cond3,FHIR-00066,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,1/9/2019
+FHIR-00067-cond1,FHIR-00067,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00067-cond2,FHIR-00067,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",1/24/2021
+FHIR-00068-cond1,FHIR-00068,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00069-cond1,FHIR-00069,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00069-cond2,FHIR-00069,Nadia Chen,709044004,N18,Chronic kidney disease,9/18/2023
+FHIR-00070-cond1,FHIR-00070,Gabriel Park,46635009,E10,Diabetes mellitus type 1,7/1/2023
+FHIR-00071-cond1,FHIR-00071,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00071-cond2,FHIR-00071,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",7/12/2025
+FHIR-00071-cond3,FHIR-00071,Gabriel Park,4855003,E11.3,Diabetic retinopathy,2/3/2024
+FHIR-00072-cond1,FHIR-00072,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00072-cond2,FHIR-00072,Maya Dalton,230572002,E11.4,Diabetic neuropathy,7/25/2025
+FHIR-00073-cond1,FHIR-00073,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00073-cond2,FHIR-00073,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",8/10/2023
+FHIR-00074-cond1,FHIR-00074,Nadia Chen,46635009,E10,Diabetes mellitus type 1,6/30/2021
+FHIR-00075-cond1,FHIR-00075,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00075-cond2,FHIR-00075,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",8/7/2024
+FHIR-00075-cond3,FHIR-00075,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,4/14/2026
+FHIR-00076-cond1,FHIR-00076,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00076-cond2,FHIR-00076,Maya Dalton,4855003,E11.3,Diabetic retinopathy,3/8/2024
+FHIR-00077-cond1,FHIR-00077,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00077-cond2,FHIR-00077,Gabriel Park,709044004,N18,Chronic kidney disease,1/10/2022
+FHIR-00078-cond1,FHIR-00078,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00078-cond2,FHIR-00078,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",2/13/2025
+FHIR-00079-cond1,FHIR-00079,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00079-cond2,FHIR-00079,Hannah Mehta,709044004,N18,Chronic kidney disease,11/2/2023
+FHIR-00080-cond1,FHIR-00080,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00080-cond2,FHIR-00080,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",2/4/2021
+FHIR-00081-cond1,FHIR-00081,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00082-cond1,FHIR-00082,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00082-cond2,FHIR-00082,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/13/2025
+FHIR-00083-cond1,FHIR-00083,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00083-cond2,FHIR-00083,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",7/22/2022
+FHIR-00084-cond1,FHIR-00084,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2008
+FHIR-00085-cond1,FHIR-00085,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00085-cond2,FHIR-00085,Gabriel Park,4855003,E11.3,Diabetic retinopathy,3/23/2021
+FHIR-00086-cond1,FHIR-00086,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2005
+FHIR-00086-cond2,FHIR-00086,Hannah Mehta,4855003,E11.3,Diabetic retinopathy,2/10/2018
+FHIR-00086-cond3,FHIR-00086,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,1/6/2012
+FHIR-00086-cond4,FHIR-00086,Hannah Mehta,709044004,N18,Chronic kidney disease,9/3/2023
+FHIR-00087-cond1,FHIR-00087,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00087-cond2,FHIR-00087,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",9/23/2023
+FHIR-00088-cond1,FHIR-00088,Maya Dalton,46635009,E10,Diabetes mellitus type 1,6/30/2000
+FHIR-00088-cond2,FHIR-00088,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",7/8/2022
+FHIR-00089-cond1,FHIR-00089,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00089-cond2,FHIR-00089,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",10/27/2025
+FHIR-00089-cond3,FHIR-00089,Gabriel Park,709044004,N18,Chronic kidney disease,4/25/2021
+FHIR-00090-cond1,FHIR-00090,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00090-cond2,FHIR-00090,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",6/27/2016
+FHIR-00091-cond1,FHIR-00091,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00091-cond2,FHIR-00091,Nadia Chen,230572002,E11.4,Diabetic neuropathy,5/29/2023
+FHIR-00092-cond1,FHIR-00092,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00093-cond1,FHIR-00093,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00093-cond2,FHIR-00093,Yuna Flores,230572002,E11.4,Diabetic neuropathy,8/28/2023
+FHIR-00094-cond1,FHIR-00094,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00094-cond2,FHIR-00094,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",11/16/2025
+FHIR-00094-cond3,FHIR-00094,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,9/5/2025
+FHIR-00095-cond1,FHIR-00095,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00095-cond2,FHIR-00095,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",4/7/2023
+FHIR-00096-cond1,FHIR-00096,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00096-cond2,FHIR-00096,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",3/10/2020
+FHIR-00096-cond3,FHIR-00096,Yuna Flores,230572002,E11.4,Diabetic neuropathy,11/22/2017
+FHIR-00097-cond1,FHIR-00097,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2026
+FHIR-00097-cond2,FHIR-00097,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",11/25/2025
+FHIR-00098-cond1,FHIR-00098,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00098-cond2,FHIR-00098,Gabriel Park,230572002,E11.4,Diabetic neuropathy,1/17/2024
+FHIR-00099-cond1,FHIR-00099,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00099-cond2,FHIR-00099,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",5/14/2019
+FHIR-00100-cond1,FHIR-00100,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00100-cond2,FHIR-00100,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",7/25/2019
+FHIR-00101-cond1,FHIR-00101,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00102-cond1,FHIR-00102,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00103-cond1,FHIR-00103,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00103-cond2,FHIR-00103,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",4/23/2026
+FHIR-00104-cond1,FHIR-00104,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00104-cond2,FHIR-00104,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",10/10/2022
+FHIR-00104-cond3,FHIR-00104,Maya Dalton,709044004,N18,Chronic kidney disease,4/17/2021
+FHIR-00105-cond1,FHIR-00105,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00105-cond2,FHIR-00105,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",5/30/2023
+FHIR-00105-cond3,FHIR-00105,Yuna Flores,230572002,E11.4,Diabetic neuropathy,6/12/2024
+FHIR-00106-cond1,FHIR-00106,Yuna Flores,46635009,E10,Diabetes mellitus type 1,6/30/2001
+FHIR-00106-cond2,FHIR-00106,Yuna Flores,230572002,E10.4,Diabetic neuropathy,3/3/2017
+FHIR-00107-cond1,FHIR-00107,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2006
+FHIR-00108-cond1,FHIR-00108,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00108-cond2,FHIR-00108,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",9/20/2023
+FHIR-00109-cond1,FHIR-00109,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00110-cond1,FHIR-00110,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/1989
+FHIR-00110-cond2,FHIR-00110,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",12/23/2002
+FHIR-00110-cond3,FHIR-00110,Nadia Chen,4855003,E11.3,Diabetic retinopathy,1/18/2005
+FHIR-00110-cond4,FHIR-00110,Nadia Chen,709044004,N18,Chronic kidney disease,11/9/2000
+FHIR-00111-cond1,FHIR-00111,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00111-cond2,FHIR-00111,Gabriel Park,230572002,E11.4,Diabetic neuropathy,6/23/2025
+FHIR-00112-cond1,FHIR-00112,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00112-cond2,FHIR-00112,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",1/17/2022
+FHIR-00112-cond3,FHIR-00112,Jamal Adler,709044004,N18,Chronic kidney disease,3/9/2026
+FHIR-00113-cond1,FHIR-00113,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00113-cond2,FHIR-00113,Yuna Flores,230572002,E11.4,Diabetic neuropathy,11/28/2023
+FHIR-00114-cond1,FHIR-00114,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00114-cond2,FHIR-00114,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",11/25/2022
+FHIR-00114-cond3,FHIR-00114,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,12/16/2024
+FHIR-00114-cond4,FHIR-00114,Hannah Mehta,709044004,N18,Chronic kidney disease,7/26/2025
+FHIR-00115-cond1,FHIR-00115,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00115-cond2,FHIR-00115,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",6/17/2021
+FHIR-00116-cond1,FHIR-00116,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00116-cond2,FHIR-00116,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",12/15/2024
+FHIR-00117-cond1,FHIR-00117,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00117-cond2,FHIR-00117,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",5/24/2024
+FHIR-00118-cond1,FHIR-00118,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00118-cond2,FHIR-00118,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",12/28/2019
+FHIR-00119-cond1,FHIR-00119,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00119-cond2,FHIR-00119,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",5/9/2017
+FHIR-00119-cond3,FHIR-00119,Gabriel Park,230572002,E11.4,Diabetic neuropathy,3/9/2025
+FHIR-00119-cond4,FHIR-00119,Gabriel Park,709044004,N18,Chronic kidney disease,4/9/2022
+FHIR-00120-cond1,FHIR-00120,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00120-cond2,FHIR-00120,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",12/17/2015
+FHIR-00120-cond3,FHIR-00120,Gabriel Park,4855003,E11.3,Diabetic retinopathy,11/12/2020
+FHIR-00121-cond1,FHIR-00121,Jamal Adler,46635009,E10,Diabetes mellitus type 1,6/30/2005
+FHIR-00122-cond1,FHIR-00122,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/1998
+FHIR-00122-cond2,FHIR-00122,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",10/14/2021
+FHIR-00122-cond3,FHIR-00122,Amelia Gupta,4855003,E11.3,Diabetic retinopathy,11/9/2015
+FHIR-00122-cond4,FHIR-00122,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,4/19/2015
+FHIR-00123-cond1,FHIR-00123,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00123-cond2,FHIR-00123,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",4/5/2018
+FHIR-00124-cond1,FHIR-00124,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00125-cond1,FHIR-00125,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00125-cond2,FHIR-00125,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",7/3/2023
+FHIR-00125-cond3,FHIR-00125,Maya Dalton,230572002,E11.4,Diabetic neuropathy,12/10/2013
+FHIR-00126-cond1,FHIR-00126,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00126-cond2,FHIR-00126,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",2/4/2026
+FHIR-00126-cond3,FHIR-00126,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,3/7/2024
+FHIR-00127-cond1,FHIR-00127,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00127-cond2,FHIR-00127,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",10/6/2024
+FHIR-00128-cond1,FHIR-00128,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00128-cond2,FHIR-00128,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",8/14/2024
+FHIR-00129-cond1,FHIR-00129,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00129-cond2,FHIR-00129,Elena Hayes,4855003,E11.3,Diabetic retinopathy,11/27/2025
+FHIR-00130-cond1,FHIR-00130,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00130-cond2,FHIR-00130,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",1/10/2023
+FHIR-00130-cond3,FHIR-00130,Jamal Adler,230572002,E11.4,Diabetic neuropathy,1/23/2025
+FHIR-00131-cond1,FHIR-00131,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00132-cond1,FHIR-00132,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00132-cond2,FHIR-00132,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",8/17/2025
+FHIR-00133-cond1,FHIR-00133,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00133-cond2,FHIR-00133,Yuna Flores,230572002,E11.4,Diabetic neuropathy,9/29/2021
+FHIR-00134-cond1,FHIR-00134,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00134-cond2,FHIR-00134,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,11/21/2023
+FHIR-00135-cond1,FHIR-00135,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00135-cond2,FHIR-00135,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",4/19/2020
+FHIR-00136-cond1,FHIR-00136,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,7/1/2011
+FHIR-00136-cond2,FHIR-00136,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",5/26/2024
+FHIR-00136-cond3,FHIR-00136,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,1/2/2014
+FHIR-00136-cond4,FHIR-00136,Amelia Gupta,371087003,E11.621,Diabetic foot ulcer,2/2/2019
+FHIR-00136-cond5,FHIR-00136,Amelia Gupta,709044004,N18,Chronic kidney disease,12/12/2014
+FHIR-00137-cond1,FHIR-00137,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00137-cond2,FHIR-00137,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/27/2021
+FHIR-00138-cond1,FHIR-00138,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2011
+FHIR-00139-cond1,FHIR-00139,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00139-cond2,FHIR-00139,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",9/5/2021
+FHIR-00140-cond1,FHIR-00140,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00140-cond2,FHIR-00140,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",11/26/2019
+FHIR-00141-cond1,FHIR-00141,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00141-cond2,FHIR-00141,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",6/4/2024
+FHIR-00141-cond3,FHIR-00141,Jamal Adler,4855003,E11.3,Diabetic retinopathy,12/26/2025
+FHIR-00141-cond4,FHIR-00141,Jamal Adler,709044004,N18,Chronic kidney disease,7/28/2024
+FHIR-00142-cond1,FHIR-00142,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00142-cond2,FHIR-00142,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",11/15/2019
+FHIR-00143-cond1,FHIR-00143,Gabriel Park,46635009,E10,Diabetes mellitus type 1,6/30/2022
+FHIR-00144-cond1,FHIR-00144,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00144-cond2,FHIR-00144,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",7/3/2019
+FHIR-00144-cond3,FHIR-00144,Nadia Chen,4855003,E11.3,Diabetic retinopathy,1/22/2023
+FHIR-00145-cond1,FHIR-00145,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00146-cond1,FHIR-00146,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00147-cond1,FHIR-00147,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00147-cond2,FHIR-00147,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",10/27/2017
+FHIR-00148-cond1,FHIR-00148,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2007
+FHIR-00148-cond2,FHIR-00148,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",6/26/2025
+FHIR-00149-cond1,FHIR-00149,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00149-cond2,FHIR-00149,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",6/15/2024
+FHIR-00149-cond3,FHIR-00149,Jamal Adler,230572002,E11.4,Diabetic neuropathy,11/9/2022
+FHIR-00150-cond1,FHIR-00150,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00150-cond2,FHIR-00150,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",8/13/2016
+FHIR-00150-cond3,FHIR-00150,Rafael Wilson,4855003,E11.3,Diabetic retinopathy,4/22/2014
+FHIR-00151-cond1,FHIR-00151,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00151-cond2,FHIR-00151,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",2/17/2020
+FHIR-00151-cond3,FHIR-00151,Jamal Adler,230572002,E11.4,Diabetic neuropathy,8/19/2018
+FHIR-00151-cond4,FHIR-00151,Jamal Adler,709044004,N18,Chronic kidney disease,9/17/2017
+FHIR-00152-cond1,FHIR-00152,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00153-cond1,FHIR-00153,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00153-cond2,FHIR-00153,Elena Hayes,230572002,E11.4,Diabetic neuropathy,7/1/2024
+FHIR-00154-cond1,FHIR-00154,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00154-cond2,FHIR-00154,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",1/4/2025
+FHIR-00155-cond1,FHIR-00155,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00156-cond1,FHIR-00156,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00156-cond2,FHIR-00156,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",7/3/2025
+FHIR-00156-cond3,FHIR-00156,Amelia Gupta,709044004,N18,Chronic kidney disease,7/6/2022
+FHIR-00157-cond1,FHIR-00157,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00157-cond2,FHIR-00157,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",12/31/2024
+FHIR-00157-cond3,FHIR-00157,Gabriel Park,230572002,E11.4,Diabetic neuropathy,8/8/2025
+FHIR-00158-cond1,FHIR-00158,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00158-cond2,FHIR-00158,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",9/16/2024
+FHIR-00158-cond3,FHIR-00158,Elena Hayes,230572002,E11.4,Diabetic neuropathy,5/30/2022
+FHIR-00159-cond1,FHIR-00159,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00159-cond2,FHIR-00159,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/13/2017
+FHIR-00159-cond3,FHIR-00159,Elena Hayes,709044004,N18,Chronic kidney disease,3/12/2022
+FHIR-00160-cond1,FHIR-00160,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00161-cond1,FHIR-00161,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00161-cond2,FHIR-00161,Jamal Adler,230572002,E11.4,Diabetic neuropathy,11/22/2025
+FHIR-00162-cond1,FHIR-00162,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00162-cond2,FHIR-00162,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",8/24/2025
+FHIR-00163-cond1,FHIR-00163,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00164-cond1,FHIR-00164,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00165-cond1,FHIR-00165,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00166-cond1,FHIR-00166,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00166-cond2,FHIR-00166,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",5/30/2024
+FHIR-00167-cond1,FHIR-00167,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00167-cond2,FHIR-00167,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",8/8/2021
+FHIR-00168-cond1,FHIR-00168,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00168-cond2,FHIR-00168,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",6/3/2024
+FHIR-00168-cond3,FHIR-00168,Nadia Chen,4855003,E11.3,Diabetic retinopathy,2/16/2026
+FHIR-00169-cond1,FHIR-00169,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2026
+FHIR-00169-cond2,FHIR-00169,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",9/29/2025
+FHIR-00170-cond1,FHIR-00170,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00171-cond1,FHIR-00171,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00171-cond2,FHIR-00171,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",4/28/2016
+FHIR-00171-cond3,FHIR-00171,Yuna Flores,230572002,E11.4,Diabetic neuropathy,7/3/2022
+FHIR-00171-cond4,FHIR-00171,Yuna Flores,709044004,N18,Chronic kidney disease,1/28/2013
+FHIR-00172-cond1,FHIR-00172,Jamal Adler,46635009,E10,Diabetes mellitus type 1,6/30/2016
+FHIR-00172-cond2,FHIR-00172,Jamal Adler,230572002,E10.4,Diabetic neuropathy,12/23/2020
+FHIR-00173-cond1,FHIR-00173,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00173-cond2,FHIR-00173,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",2/4/2026
+FHIR-00173-cond3,FHIR-00173,Nadia Chen,230572002,E11.4,Diabetic neuropathy,12/20/2025
+FHIR-00174-cond1,FHIR-00174,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00174-cond2,FHIR-00174,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",12/10/2024
+FHIR-00175-cond1,FHIR-00175,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00176-cond1,FHIR-00176,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00176-cond2,FHIR-00176,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",11/15/2023
+FHIR-00176-cond3,FHIR-00176,Nadia Chen,4855003,E11.3,Diabetic retinopathy,5/21/2023
+FHIR-00177-cond1,FHIR-00177,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00178-cond1,FHIR-00178,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00178-cond2,FHIR-00178,Jamal Adler,4855003,E11.3,Diabetic retinopathy,9/12/2017
+FHIR-00179-cond1,FHIR-00179,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00179-cond2,FHIR-00179,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",10/19/2025
+FHIR-00180-cond1,FHIR-00180,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00180-cond2,FHIR-00180,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",6/5/2026
+FHIR-00181-cond1,FHIR-00181,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00181-cond2,FHIR-00181,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",9/15/2022
+FHIR-00182-cond1,FHIR-00182,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00182-cond2,FHIR-00182,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,7/30/2017
+FHIR-00183-cond1,FHIR-00183,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2008
+FHIR-00184-cond1,FHIR-00184,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/1989
+FHIR-00184-cond2,FHIR-00184,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",11/20/1995
+FHIR-00184-cond3,FHIR-00184,Maya Dalton,4855003,E11.3,Diabetic retinopathy,8/1/2021
+FHIR-00184-cond4,FHIR-00184,Maya Dalton,230572002,E11.4,Diabetic neuropathy,6/4/2002
+FHIR-00185-cond1,FHIR-00185,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00185-cond2,FHIR-00185,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",4/14/2025
+FHIR-00185-cond3,FHIR-00185,Rafael Wilson,709044004,N18,Chronic kidney disease,11/23/2023
+FHIR-00186-cond1,FHIR-00186,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/1997
+FHIR-00186-cond2,FHIR-00186,Elena Hayes,4855003,E11.3,Diabetic retinopathy,6/16/2008
+FHIR-00187-cond1,FHIR-00187,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00188-cond1,FHIR-00188,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2009
+FHIR-00188-cond2,FHIR-00188,Nadia Chen,4855003,E11.3,Diabetic retinopathy,10/10/2009
+FHIR-00188-cond3,FHIR-00188,Nadia Chen,230572002,E11.4,Diabetic neuropathy,6/23/2016
+FHIR-00188-cond4,FHIR-00188,Nadia Chen,371087003,E11.621,Diabetic foot ulcer,4/9/2020
+FHIR-00189-cond1,FHIR-00189,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00189-cond2,FHIR-00189,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",12/2/2021
+FHIR-00190-cond1,FHIR-00190,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00190-cond2,FHIR-00190,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",7/8/2014
+FHIR-00190-cond3,FHIR-00190,Cameron Rivera,4855003,E11.3,Diabetic retinopathy,3/24/2016
+FHIR-00191-cond1,FHIR-00191,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00191-cond2,FHIR-00191,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",5/27/2026
+FHIR-00192-cond1,FHIR-00192,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00193-cond1,FHIR-00193,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00193-cond2,FHIR-00193,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",9/14/2022
+FHIR-00193-cond3,FHIR-00193,Jamal Adler,230572002,E11.4,Diabetic neuropathy,3/11/2020
+FHIR-00193-cond4,FHIR-00193,Jamal Adler,709044004,N18,Chronic kidney disease,2/25/2011
+FHIR-00194-cond1,FHIR-00194,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00194-cond2,FHIR-00194,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",1/10/2019
+FHIR-00195-cond1,FHIR-00195,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00195-cond2,FHIR-00195,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",9/1/2017
+FHIR-00196-cond1,FHIR-00196,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00196-cond2,FHIR-00196,Gabriel Park,4855003,E11.3,Diabetic retinopathy,11/16/2025
+FHIR-00197-cond1,FHIR-00197,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00197-cond2,FHIR-00197,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",12/17/2017
+FHIR-00198-cond1,FHIR-00198,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2006
+FHIR-00199-cond1,FHIR-00199,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00199-cond2,FHIR-00199,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",6/16/2025
+FHIR-00199-cond3,FHIR-00199,Jamal Adler,709044004,N18,Chronic kidney disease,9/22/2022
+FHIR-00200-cond1,FHIR-00200,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00200-cond2,FHIR-00200,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",5/4/2024
+FHIR-00201-cond1,FHIR-00201,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00202-cond1,FHIR-00202,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00202-cond2,FHIR-00202,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",4/15/2026
+FHIR-00202-cond3,FHIR-00202,Nadia Chen,230572002,E11.4,Diabetic neuropathy,4/29/2023
+FHIR-00203-cond1,FHIR-00203,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00204-cond1,FHIR-00204,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00204-cond2,FHIR-00204,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",8/21/2020
+FHIR-00205-cond1,FHIR-00205,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00205-cond2,FHIR-00205,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",2/20/2026
+FHIR-00206-cond1,FHIR-00206,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00206-cond2,FHIR-00206,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",12/31/2025
+FHIR-00207-cond1,FHIR-00207,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00207-cond2,FHIR-00207,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",5/24/2026
+FHIR-00207-cond3,FHIR-00207,Jamal Adler,4855003,E11.3,Diabetic retinopathy,1/31/2026
+FHIR-00208-cond1,FHIR-00208,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00208-cond2,FHIR-00208,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",9/20/2024
+FHIR-00208-cond3,FHIR-00208,Maya Dalton,4855003,E11.3,Diabetic retinopathy,8/1/2020
+FHIR-00209-cond1,FHIR-00209,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00209-cond2,FHIR-00209,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",3/5/2019
+FHIR-00209-cond3,FHIR-00209,Elena Hayes,230572002,E11.4,Diabetic neuropathy,6/25/2020
+FHIR-00210-cond1,FHIR-00210,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00210-cond2,FHIR-00210,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",9/26/2016
+FHIR-00210-cond3,FHIR-00210,Yuna Flores,4855003,E11.3,Diabetic retinopathy,5/23/2016
+FHIR-00210-cond4,FHIR-00210,Yuna Flores,709044004,N18,Chronic kidney disease,11/1/2018
+FHIR-00211-cond1,FHIR-00211,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00211-cond2,FHIR-00211,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/4/2022
+FHIR-00212-cond1,FHIR-00212,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00212-cond2,FHIR-00212,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",6/23/2023
+FHIR-00213-cond1,FHIR-00213,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2007
+FHIR-00213-cond2,FHIR-00213,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",5/22/2011
+FHIR-00214-cond1,FHIR-00214,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00214-cond2,FHIR-00214,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/29/2011
+FHIR-00214-cond3,FHIR-00214,Rafael Wilson,709044004,N18,Chronic kidney disease,5/27/2016
+FHIR-00215-cond1,FHIR-00215,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00216-cond1,FHIR-00216,Elena Hayes,46635009,E10,Diabetes mellitus type 1,6/30/2012
+FHIR-00217-cond1,FHIR-00217,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00217-cond2,FHIR-00217,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",10/7/2020
+FHIR-00218-cond1,FHIR-00218,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00218-cond2,FHIR-00218,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",6/6/2021
+FHIR-00218-cond3,FHIR-00218,Gabriel Park,4855003,E11.3,Diabetic retinopathy,7/31/2021
+FHIR-00218-cond4,FHIR-00218,Gabriel Park,709044004,N18,Chronic kidney disease,3/28/2017
+FHIR-00219-cond1,FHIR-00219,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2005
+FHIR-00219-cond2,FHIR-00219,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",7/21/2021
+FHIR-00219-cond3,FHIR-00219,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,8/8/2023
+FHIR-00220-cond1,FHIR-00220,Jamal Adler,46635009,E10,Diabetes mellitus type 1,6/30/2021
+FHIR-00221-cond1,FHIR-00221,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00221-cond2,FHIR-00221,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",8/30/2024
+FHIR-00222-cond1,FHIR-00222,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00222-cond2,FHIR-00222,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",12/12/2021
+FHIR-00223-cond1,FHIR-00223,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00223-cond2,FHIR-00223,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",9/3/2024
+FHIR-00224-cond1,FHIR-00224,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00224-cond2,FHIR-00224,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",3/16/2024
+FHIR-00224-cond3,FHIR-00224,Nadia Chen,4855003,E11.3,Diabetic retinopathy,3/12/2026
+FHIR-00224-cond4,FHIR-00224,Nadia Chen,709044004,N18,Chronic kidney disease,10/4/2024
+FHIR-00225-cond1,FHIR-00225,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2000
+FHIR-00225-cond2,FHIR-00225,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",8/31/2025
+FHIR-00226-cond1,FHIR-00226,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2006
+FHIR-00226-cond2,FHIR-00226,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",5/23/2011
+FHIR-00226-cond3,FHIR-00226,Rafael Wilson,4855003,E11.3,Diabetic retinopathy,5/26/2017
+FHIR-00226-cond4,FHIR-00226,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,6/9/2015
+FHIR-00227-cond1,FHIR-00227,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00227-cond2,FHIR-00227,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/11/2020
+FHIR-00227-cond3,FHIR-00227,Elena Hayes,371087003,E11.621,Diabetic foot ulcer,10/9/2024
+FHIR-00228-cond1,FHIR-00228,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00228-cond2,FHIR-00228,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",6/3/2021
+FHIR-00228-cond3,FHIR-00228,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,5/26/2020
+FHIR-00229-cond1,FHIR-00229,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00229-cond2,FHIR-00229,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",1/10/2025
+FHIR-00229-cond3,FHIR-00229,Amelia Gupta,709044004,N18,Chronic kidney disease,8/28/2024
+FHIR-00230-cond1,FHIR-00230,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00230-cond2,FHIR-00230,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",1/16/2025
+FHIR-00230-cond3,FHIR-00230,Amelia Gupta,4855003,E11.3,Diabetic retinopathy,9/1/2024
+FHIR-00230-cond4,FHIR-00230,Amelia Gupta,709044004,N18,Chronic kidney disease,10/21/2024
+FHIR-00231-cond1,FHIR-00231,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00231-cond2,FHIR-00231,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",7/19/2024
+FHIR-00231-cond3,FHIR-00231,Elena Hayes,709044004,N18,Chronic kidney disease,11/27/2022
+FHIR-00232-cond1,FHIR-00232,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00233-cond1,FHIR-00233,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00233-cond2,FHIR-00233,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",8/7/2020
+FHIR-00234-cond1,FHIR-00234,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00234-cond2,FHIR-00234,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",8/2/2024
+FHIR-00234-cond3,FHIR-00234,Rafael Wilson,709044004,N18,Chronic kidney disease,10/1/2024
+FHIR-00235-cond1,FHIR-00235,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00235-cond2,FHIR-00235,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",11/16/2023
+FHIR-00236-cond1,FHIR-00236,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00237-cond1,FHIR-00237,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00237-cond2,FHIR-00237,Nadia Chen,230572002,E11.4,Diabetic neuropathy,3/31/2020
+FHIR-00238-cond1,FHIR-00238,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00238-cond2,FHIR-00238,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",9/12/2023
+FHIR-00239-cond1,FHIR-00239,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00239-cond2,FHIR-00239,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",9/26/2025
+FHIR-00240-cond1,FHIR-00240,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00241-cond1,FHIR-00241,Elena Hayes,46635009,E10,Diabetes mellitus type 1,6/30/2010
+FHIR-00241-cond2,FHIR-00241,Elena Hayes,4855003,E10.3,Diabetic retinopathy,5/19/2011
+FHIR-00241-cond3,FHIR-00241,Elena Hayes,230572002,E10.4,Diabetic neuropathy,4/24/2021
+FHIR-00242-cond1,FHIR-00242,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00243-cond1,FHIR-00243,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00243-cond2,FHIR-00243,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/29/2025
+FHIR-00243-cond3,FHIR-00243,Elena Hayes,709044004,N18,Chronic kidney disease,11/25/2024
+FHIR-00244-cond1,FHIR-00244,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00244-cond2,FHIR-00244,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",12/15/2017
+FHIR-00245-cond1,FHIR-00245,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00245-cond2,FHIR-00245,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/11/2022
+FHIR-00246-cond1,FHIR-00246,Amelia Gupta,46635009,E10,Diabetes mellitus type 1,7/1/2015
+FHIR-00247-cond1,FHIR-00247,Yuna Flores,46635009,E10,Diabetes mellitus type 1,6/30/2014
+FHIR-00248-cond1,FHIR-00248,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2007
+FHIR-00248-cond2,FHIR-00248,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",6/25/2014
+FHIR-00249-cond1,FHIR-00249,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00249-cond2,FHIR-00249,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",8/21/2024
+FHIR-00250-cond1,FHIR-00250,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00251-cond1,FHIR-00251,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00252-cond1,FHIR-00252,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00252-cond2,FHIR-00252,Jamal Adler,709044004,N18,Chronic kidney disease,11/21/2025
+FHIR-00253-cond1,FHIR-00253,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00253-cond2,FHIR-00253,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",5/17/2026
+FHIR-00254-cond1,FHIR-00254,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00255-cond1,FHIR-00255,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00255-cond2,FHIR-00255,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",9/1/2025
+FHIR-00255-cond3,FHIR-00255,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,8/29/2018
+FHIR-00255-cond4,FHIR-00255,Cameron Rivera,709044004,N18,Chronic kidney disease,6/12/2018
+FHIR-00256-cond1,FHIR-00256,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00257-cond1,FHIR-00257,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00257-cond2,FHIR-00257,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",4/8/2023
+FHIR-00258-cond1,FHIR-00258,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00258-cond2,FHIR-00258,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",3/20/2026
+FHIR-00258-cond3,FHIR-00258,Yuna Flores,709044004,N18,Chronic kidney disease,1/27/2022
+FHIR-00259-cond1,FHIR-00259,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00259-cond2,FHIR-00259,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",5/29/2025
+FHIR-00260-cond1,FHIR-00260,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00260-cond2,FHIR-00260,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",7/30/2020
+FHIR-00261-cond1,FHIR-00261,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00262-cond1,FHIR-00262,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00263-cond1,FHIR-00263,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00263-cond2,FHIR-00263,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",11/17/2016
+FHIR-00263-cond3,FHIR-00263,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,11/23/2014
+FHIR-00264-cond1,FHIR-00264,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00264-cond2,FHIR-00264,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",11/4/2014
+FHIR-00265-cond1,FHIR-00265,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00265-cond2,FHIR-00265,Jamal Adler,4855003,E11.3,Diabetic retinopathy,10/20/2014
+FHIR-00266-cond1,FHIR-00266,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00266-cond2,FHIR-00266,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",5/11/2025
+FHIR-00267-cond1,FHIR-00267,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00267-cond2,FHIR-00267,Maya Dalton,709044004,N18,Chronic kidney disease,10/16/2021
+FHIR-00268-cond1,FHIR-00268,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00268-cond2,FHIR-00268,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",12/27/2024
+FHIR-00268-cond3,FHIR-00268,Cameron Rivera,709044004,N18,Chronic kidney disease,7/24/2020
+FHIR-00269-cond1,FHIR-00269,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2011
+FHIR-00270-cond1,FHIR-00270,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00271-cond1,FHIR-00271,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00271-cond2,FHIR-00271,Jamal Adler,230572002,E11.4,Diabetic neuropathy,4/26/2026
+FHIR-00272-cond1,FHIR-00272,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00272-cond2,FHIR-00272,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",12/20/2021
+FHIR-00273-cond1,FHIR-00273,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/1996
+FHIR-00273-cond2,FHIR-00273,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,5/20/2021
+FHIR-00274-cond1,FHIR-00274,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00275-cond1,FHIR-00275,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00276-cond1,FHIR-00276,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00276-cond2,FHIR-00276,Yuna Flores,230572002,E11.4,Diabetic neuropathy,10/16/2023
+FHIR-00277-cond1,FHIR-00277,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00277-cond2,FHIR-00277,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",2/23/2024
+FHIR-00278-cond1,FHIR-00278,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/1997
+FHIR-00278-cond2,FHIR-00278,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",4/12/2007
+FHIR-00278-cond3,FHIR-00278,Nadia Chen,4855003,E11.3,Diabetic retinopathy,3/5/2016
+FHIR-00278-cond4,FHIR-00278,Nadia Chen,230572002,E11.4,Diabetic neuropathy,7/12/2011
+FHIR-00279-cond1,FHIR-00279,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00279-cond2,FHIR-00279,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",4/4/2024
+FHIR-00279-cond3,FHIR-00279,Yuna Flores,709044004,N18,Chronic kidney disease,1/7/2025
+FHIR-00280-cond1,FHIR-00280,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00281-cond1,FHIR-00281,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00281-cond2,FHIR-00281,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",7/11/2025
+FHIR-00282-cond1,FHIR-00282,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00282-cond2,FHIR-00282,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",12/23/2022
+FHIR-00283-cond1,FHIR-00283,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00284-cond1,FHIR-00284,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00285-cond1,FHIR-00285,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00286-cond1,FHIR-00286,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00287-cond1,FHIR-00287,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00287-cond2,FHIR-00287,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",3/1/2025
+FHIR-00287-cond3,FHIR-00287,Elena Hayes,709044004,N18,Chronic kidney disease,10/31/2024
+FHIR-00288-cond1,FHIR-00288,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00288-cond2,FHIR-00288,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",7/25/2020
+FHIR-00289-cond1,FHIR-00289,Elena Hayes,46635009,E10,Diabetes mellitus type 1,7/1/2007
+FHIR-00289-cond2,FHIR-00289,Elena Hayes,230572002,E10.4,Diabetic neuropathy,6/13/2016
+FHIR-00290-cond1,FHIR-00290,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00291-cond1,FHIR-00291,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00291-cond2,FHIR-00291,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",9/22/2018
+FHIR-00291-cond3,FHIR-00291,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,11/6/2024
+FHIR-00291-cond4,FHIR-00291,Cameron Rivera,709044004,N18,Chronic kidney disease,9/25/2018
+FHIR-00292-cond1,FHIR-00292,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00293-cond1,FHIR-00293,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00293-cond2,FHIR-00293,Yuna Flores,230572002,E11.4,Diabetic neuropathy,5/18/2023
+FHIR-00294-cond1,FHIR-00294,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00295-cond1,FHIR-00295,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00295-cond2,FHIR-00295,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",9/27/2022
+FHIR-00295-cond3,FHIR-00295,Hannah Mehta,709044004,N18,Chronic kidney disease,6/4/2020
+FHIR-00296-cond1,FHIR-00296,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00297-cond1,FHIR-00297,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00298-cond1,FHIR-00298,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00298-cond2,FHIR-00298,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,8/19/2023
+FHIR-00299-cond1,FHIR-00299,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00299-cond2,FHIR-00299,Amelia Gupta,709044004,N18,Chronic kidney disease,3/5/2025
+FHIR-00300-cond1,FHIR-00300,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00300-cond2,FHIR-00300,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",12/7/2021
+FHIR-00301-cond1,FHIR-00301,Nadia Chen,46635009,E10,Diabetes mellitus type 1,6/30/2021
+FHIR-00302-cond1,FHIR-00302,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00302-cond2,FHIR-00302,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",11/27/2023
+FHIR-00302-cond3,FHIR-00302,Maya Dalton,230572002,E11.4,Diabetic neuropathy,7/27/2018
+FHIR-00303-cond1,FHIR-00303,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00303-cond2,FHIR-00303,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",12/25/2023
+FHIR-00304-cond1,FHIR-00304,Yuna Flores,46635009,E10,Diabetes mellitus type 1,6/30/2013
+FHIR-00304-cond2,FHIR-00304,Yuna Flores,4855003,E10.3,Diabetic retinopathy,5/5/2014
+FHIR-00305-cond1,FHIR-00305,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00306-cond1,FHIR-00306,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00306-cond2,FHIR-00306,Elena Hayes,230572002,E11.4,Diabetic neuropathy,1/1/2023
+FHIR-00307-cond1,FHIR-00307,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00308-cond1,FHIR-00308,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00308-cond2,FHIR-00308,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",6/24/2025
+FHIR-00309-cond1,FHIR-00309,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00309-cond2,FHIR-00309,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",3/20/2026
+FHIR-00309-cond3,FHIR-00309,Maya Dalton,230572002,E11.4,Diabetic neuropathy,6/8/2022
+FHIR-00310-cond1,FHIR-00310,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2005
+FHIR-00310-cond2,FHIR-00310,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",3/21/2024
+FHIR-00310-cond3,FHIR-00310,Gabriel Park,230572002,E11.4,Diabetic neuropathy,7/21/2012
+FHIR-00311-cond1,FHIR-00311,Hannah Mehta,46635009,E10,Diabetes mellitus type 1,6/30/2026
+FHIR-00312-cond1,FHIR-00312,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2006
+FHIR-00313-cond1,FHIR-00313,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00313-cond2,FHIR-00313,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",9/10/2024
+FHIR-00313-cond3,FHIR-00313,Hannah Mehta,4855003,E11.3,Diabetic retinopathy,2/19/2023
+FHIR-00314-cond1,FHIR-00314,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00314-cond2,FHIR-00314,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",10/13/2022
+FHIR-00314-cond3,FHIR-00314,Jamal Adler,709044004,N18,Chronic kidney disease,11/21/2023
+FHIR-00315-cond1,FHIR-00315,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00315-cond2,FHIR-00315,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",10/22/2024
+FHIR-00315-cond3,FHIR-00315,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,4/30/2026
+FHIR-00316-cond1,FHIR-00316,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00316-cond2,FHIR-00316,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",1/22/2026
+FHIR-00317-cond1,FHIR-00317,Elena Hayes,46635009,E10,Diabetes mellitus type 1,6/30/2025
+FHIR-00317-cond2,FHIR-00317,Elena Hayes,230572002,E10.4,Diabetic neuropathy,9/14/2025
+FHIR-00318-cond1,FHIR-00318,Yuna Flores,46635009,E10,Diabetes mellitus type 1,6/30/2012
+FHIR-00318-cond2,FHIR-00318,Yuna Flores,230572002,E10.4,Diabetic neuropathy,4/19/2023
+FHIR-00319-cond1,FHIR-00319,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00319-cond2,FHIR-00319,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",4/26/2020
+FHIR-00319-cond3,FHIR-00319,Elena Hayes,709044004,N18,Chronic kidney disease,8/13/2025
+FHIR-00320-cond1,FHIR-00320,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2010
+FHIR-00320-cond2,FHIR-00320,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",11/4/2019
+FHIR-00320-cond3,FHIR-00320,Gabriel Park,371087003,E11.621,Diabetic foot ulcer,1/8/2019
+FHIR-00321-cond1,FHIR-00321,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00322-cond1,FHIR-00322,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00323-cond1,FHIR-00323,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00323-cond2,FHIR-00323,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",12/6/2024
+FHIR-00323-cond3,FHIR-00323,Elena Hayes,230572002,E11.4,Diabetic neuropathy,6/18/2020
+FHIR-00323-cond4,FHIR-00323,Elena Hayes,709044004,N18,Chronic kidney disease,10/14/2018
+FHIR-00324-cond1,FHIR-00324,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00325-cond1,FHIR-00325,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00325-cond2,FHIR-00325,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",12/10/2025
+FHIR-00326-cond1,FHIR-00326,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2008
+FHIR-00326-cond2,FHIR-00326,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",11/12/2014
+FHIR-00326-cond3,FHIR-00326,Gabriel Park,4855003,E11.3,Diabetic retinopathy,5/7/2023
+FHIR-00326-cond4,FHIR-00326,Gabriel Park,230572002,E11.4,Diabetic neuropathy,6/6/2012
+FHIR-00327-cond1,FHIR-00327,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00328-cond1,FHIR-00328,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2003
+FHIR-00328-cond2,FHIR-00328,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",1/26/2005
+FHIR-00328-cond3,FHIR-00328,Rafael Wilson,4855003,E11.3,Diabetic retinopathy,7/19/2015
+FHIR-00328-cond4,FHIR-00328,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,6/16/2021
+FHIR-00328-cond5,FHIR-00328,Rafael Wilson,709044004,N18,Chronic kidney disease,12/31/2006
+FHIR-00329-cond1,FHIR-00329,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00330-cond1,FHIR-00330,Gabriel Park,46635009,E10,Diabetes mellitus type 1,6/30/2024
+FHIR-00331-cond1,FHIR-00331,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2004
+FHIR-00331-cond2,FHIR-00331,Gabriel Park,4855003,E11.3,Diabetic retinopathy,3/15/2013
+FHIR-00331-cond3,FHIR-00331,Gabriel Park,230572002,E11.4,Diabetic neuropathy,3/2/2012
+FHIR-00331-cond4,FHIR-00331,Gabriel Park,709044004,N18,Chronic kidney disease,4/13/2025
+FHIR-00332-cond1,FHIR-00332,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2011
+FHIR-00332-cond2,FHIR-00332,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",6/2/2026
+FHIR-00333-cond1,FHIR-00333,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00334-cond1,FHIR-00334,Yuna Flores,46635009,E10,Diabetes mellitus type 1,6/30/2005
+FHIR-00335-cond1,FHIR-00335,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00336-cond1,FHIR-00336,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2002
+FHIR-00336-cond2,FHIR-00336,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,8/29/2005
+FHIR-00336-cond3,FHIR-00336,Hannah Mehta,709044004,N18,Chronic kidney disease,9/17/2003
+FHIR-00337-cond1,FHIR-00337,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00337-cond2,FHIR-00337,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,10/18/2018
+FHIR-00338-cond1,FHIR-00338,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00338-cond2,FHIR-00338,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",8/4/2021
+FHIR-00339-cond1,FHIR-00339,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00339-cond2,FHIR-00339,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",7/29/2025
+FHIR-00340-cond1,FHIR-00340,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00340-cond2,FHIR-00340,Nadia Chen,230572002,E11.4,Diabetic neuropathy,8/29/2022
+FHIR-00341-cond1,FHIR-00341,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00342-cond1,FHIR-00342,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00342-cond2,FHIR-00342,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",9/8/2023
+FHIR-00343-cond1,FHIR-00343,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00344-cond1,FHIR-00344,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00344-cond2,FHIR-00344,Maya Dalton,230572002,E11.4,Diabetic neuropathy,2/22/2025
+FHIR-00344-cond3,FHIR-00344,Maya Dalton,371087003,E11.621,Diabetic foot ulcer,5/10/2025
+FHIR-00345-cond1,FHIR-00345,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00345-cond2,FHIR-00345,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",2/2/2026
+FHIR-00345-cond3,FHIR-00345,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,6/20/2015
+FHIR-00346-cond1,FHIR-00346,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00346-cond2,FHIR-00346,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",8/21/2023
+FHIR-00347-cond1,FHIR-00347,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00348-cond1,FHIR-00348,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/1996
+FHIR-00348-cond2,FHIR-00348,Jamal Adler,709044004,N18,Chronic kidney disease,1/25/2023
+FHIR-00349-cond1,FHIR-00349,Cameron Rivera,46635009,E10,Diabetes mellitus type 1,6/30/2016
+FHIR-00350-cond1,FHIR-00350,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00350-cond2,FHIR-00350,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",11/20/2022
+FHIR-00350-cond3,FHIR-00350,Amelia Gupta,709044004,N18,Chronic kidney disease,12/10/2022
+FHIR-00351-cond1,FHIR-00351,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00352-cond1,FHIR-00352,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00353-cond1,FHIR-00353,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00353-cond2,FHIR-00353,Rafael Wilson,709044004,N18,Chronic kidney disease,4/16/2025
+FHIR-00354-cond1,FHIR-00354,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00354-cond2,FHIR-00354,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",11/29/2020
+FHIR-00355-cond1,FHIR-00355,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00355-cond2,FHIR-00355,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",5/25/2023
+FHIR-00355-cond3,FHIR-00355,Elena Hayes,4855003,E11.3,Diabetic retinopathy,10/13/2025
+FHIR-00355-cond4,FHIR-00355,Elena Hayes,230572002,E11.4,Diabetic neuropathy,6/14/2023
+FHIR-00356-cond1,FHIR-00356,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00356-cond2,FHIR-00356,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",12/6/2019
+FHIR-00356-cond3,FHIR-00356,Jamal Adler,4855003,E11.3,Diabetic retinopathy,12/21/2023
+FHIR-00357-cond1,FHIR-00357,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00358-cond1,FHIR-00358,Maya Dalton,46635009,E10,Diabetes mellitus type 1,6/30/2016
+FHIR-00359-cond1,FHIR-00359,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00360-cond1,FHIR-00360,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00360-cond2,FHIR-00360,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",3/29/2022
+FHIR-00361-cond1,FHIR-00361,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00361-cond2,FHIR-00361,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",7/28/2018
+FHIR-00362-cond1,FHIR-00362,Nadia Chen,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00362-cond2,FHIR-00362,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",7/12/2024
+FHIR-00362-cond3,FHIR-00362,Nadia Chen,709044004,N18,Chronic kidney disease,2/14/2021
+FHIR-00363-cond1,FHIR-00363,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00363-cond2,FHIR-00363,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",4/12/2026
+FHIR-00364-cond1,FHIR-00364,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00364-cond2,FHIR-00364,Maya Dalton,230572002,E11.4,Diabetic neuropathy,5/2/2026
+FHIR-00365-cond1,FHIR-00365,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00365-cond2,FHIR-00365,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",11/10/2024
+FHIR-00366-cond1,FHIR-00366,Maya Dalton,46635009,E10,Diabetes mellitus type 1,6/30/2012
+FHIR-00367-cond1,FHIR-00367,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2012
+FHIR-00368-cond1,FHIR-00368,Amelia Gupta,46635009,E10,Diabetes mellitus type 1,7/1/2019
+FHIR-00369-cond1,FHIR-00369,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00370-cond1,FHIR-00370,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00371-cond1,FHIR-00371,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00372-cond1,FHIR-00372,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00372-cond2,FHIR-00372,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/13/2025
+FHIR-00373-cond1,FHIR-00373,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00374-cond1,FHIR-00374,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00375-cond1,FHIR-00375,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2004
+FHIR-00376-cond1,FHIR-00376,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00377-cond1,FHIR-00377,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2003
+FHIR-00377-cond2,FHIR-00377,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",2/23/2004
+FHIR-00377-cond3,FHIR-00377,Elena Hayes,4855003,E11.3,Diabetic retinopathy,11/15/2016
+FHIR-00377-cond4,FHIR-00377,Elena Hayes,230572002,E11.4,Diabetic neuropathy,4/6/2020
+FHIR-00378-cond1,FHIR-00378,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00379-cond1,FHIR-00379,Maya Dalton,46635009,E10,Diabetes mellitus type 1,6/30/2012
+FHIR-00380-cond1,FHIR-00380,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00380-cond2,FHIR-00380,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/9/2021
+FHIR-00381-cond1,FHIR-00381,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00381-cond2,FHIR-00381,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",9/29/2024
+FHIR-00382-cond1,FHIR-00382,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00383-cond1,FHIR-00383,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00383-cond2,FHIR-00383,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",10/3/2019
+FHIR-00384-cond1,FHIR-00384,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00384-cond2,FHIR-00384,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,12/31/2023
+FHIR-00385-cond1,FHIR-00385,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00386-cond1,FHIR-00386,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00386-cond2,FHIR-00386,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",5/11/2019
+FHIR-00387-cond1,FHIR-00387,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00387-cond2,FHIR-00387,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",3/24/2017
+FHIR-00388-cond1,FHIR-00388,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00388-cond2,FHIR-00388,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",12/5/2025
+FHIR-00389-cond1,FHIR-00389,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00390-cond1,FHIR-00390,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00390-cond2,FHIR-00390,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",1/22/2026
+FHIR-00390-cond3,FHIR-00390,Cameron Rivera,709044004,N18,Chronic kidney disease,10/19/2023
+FHIR-00391-cond1,FHIR-00391,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00391-cond2,FHIR-00391,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",9/23/2024
+FHIR-00391-cond3,FHIR-00391,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,1/28/2024
+FHIR-00392-cond1,FHIR-00392,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00392-cond2,FHIR-00392,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",3/8/2021
+FHIR-00393-cond1,FHIR-00393,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00393-cond2,FHIR-00393,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",6/4/2022
+FHIR-00393-cond3,FHIR-00393,Yuna Flores,230572002,E11.4,Diabetic neuropathy,11/19/2021
+FHIR-00393-cond4,FHIR-00393,Yuna Flores,709044004,N18,Chronic kidney disease,9/30/2024
+FHIR-00394-cond1,FHIR-00394,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00394-cond2,FHIR-00394,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",11/9/2018
+FHIR-00394-cond3,FHIR-00394,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,3/17/2024
+FHIR-00395-cond1,FHIR-00395,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2006
+FHIR-00395-cond2,FHIR-00395,Nadia Chen,4855003,E11.3,Diabetic retinopathy,11/20/2019
+FHIR-00396-cond1,FHIR-00396,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00397-cond1,FHIR-00397,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00398-cond1,FHIR-00398,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2001
+FHIR-00398-cond2,FHIR-00398,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",4/19/2008
+FHIR-00398-cond3,FHIR-00398,Jamal Adler,230572002,E11.4,Diabetic neuropathy,3/2/2004
+FHIR-00399-cond1,FHIR-00399,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2009
+FHIR-00399-cond2,FHIR-00399,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",10/9/2014
+FHIR-00399-cond3,FHIR-00399,Hannah Mehta,230572002,E11.4,Diabetic neuropathy,4/28/2026
+FHIR-00400-cond1,FHIR-00400,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00400-cond2,FHIR-00400,Nadia Chen,709044004,N18,Chronic kidney disease,5/27/2018
+FHIR-00401-cond1,FHIR-00401,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00401-cond2,FHIR-00401,Gabriel Park,230572002,E11.4,Diabetic neuropathy,6/18/2023
+FHIR-00402-cond1,FHIR-00402,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00402-cond2,FHIR-00402,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",3/5/2026
+FHIR-00402-cond3,FHIR-00402,Gabriel Park,709044004,N18,Chronic kidney disease,3/10/2026
+FHIR-00403-cond1,FHIR-00403,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2011
+FHIR-00404-cond1,FHIR-00404,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00404-cond2,FHIR-00404,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",9/8/2024
+FHIR-00405-cond1,FHIR-00405,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00406-cond1,FHIR-00406,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00406-cond2,FHIR-00406,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",8/13/2025
+FHIR-00407-cond1,FHIR-00407,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00408-cond1,FHIR-00408,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00409-cond1,FHIR-00409,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00409-cond2,FHIR-00409,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",3/13/2026
+FHIR-00409-cond3,FHIR-00409,Elena Hayes,709044004,N18,Chronic kidney disease,8/19/2025
+FHIR-00410-cond1,FHIR-00410,Jamal Adler,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00410-cond2,FHIR-00410,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",3/8/2023
+FHIR-00410-cond3,FHIR-00410,Jamal Adler,4855003,E11.3,Diabetic retinopathy,12/22/2020
+FHIR-00411-cond1,FHIR-00411,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00411-cond2,FHIR-00411,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",10/19/2021
+FHIR-00412-cond1,FHIR-00412,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2007
+FHIR-00412-cond2,FHIR-00412,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",11/1/2020
+FHIR-00413-cond1,FHIR-00413,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00413-cond2,FHIR-00413,Yuna Flores,4855003,E11.3,Diabetic retinopathy,7/1/2020
+FHIR-00414-cond1,FHIR-00414,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00414-cond2,FHIR-00414,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",5/21/2025
+FHIR-00414-cond3,FHIR-00414,Maya Dalton,230572002,E11.4,Diabetic neuropathy,11/18/2024
+FHIR-00415-cond1,FHIR-00415,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00415-cond2,FHIR-00415,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",8/8/2022
+FHIR-00415-cond3,FHIR-00415,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,1/30/2026
+FHIR-00416-cond1,FHIR-00416,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00417-cond1,FHIR-00417,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00417-cond2,FHIR-00417,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,5/12/2023
+FHIR-00418-cond1,FHIR-00418,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00419-cond1,FHIR-00419,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00419-cond2,FHIR-00419,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",6/3/2025
+FHIR-00419-cond3,FHIR-00419,Hannah Mehta,709044004,N18,Chronic kidney disease,10/16/2017
+FHIR-00420-cond1,FHIR-00420,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00420-cond2,FHIR-00420,Yuna Flores,230572002,E11.4,Diabetic neuropathy,11/2/2017
+FHIR-00421-cond1,FHIR-00421,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00421-cond2,FHIR-00421,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",2/22/2024
+FHIR-00421-cond3,FHIR-00421,Nadia Chen,709044004,N18,Chronic kidney disease,5/4/2021
+FHIR-00422-cond1,FHIR-00422,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00422-cond2,FHIR-00422,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",2/22/2026
+FHIR-00423-cond1,FHIR-00423,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00424-cond1,FHIR-00424,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00424-cond2,FHIR-00424,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",6/9/2019
+FHIR-00424-cond3,FHIR-00424,Yuna Flores,4855003,E11.3,Diabetic retinopathy,3/15/2026
+FHIR-00425-cond1,FHIR-00425,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00425-cond2,FHIR-00425,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",7/26/2025
+FHIR-00426-cond1,FHIR-00426,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00427-cond1,FHIR-00427,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00427-cond2,FHIR-00427,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,1/7/2023
+FHIR-00428-cond1,FHIR-00428,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2002
+FHIR-00428-cond2,FHIR-00428,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",2/20/2023
+FHIR-00428-cond3,FHIR-00428,Amelia Gupta,4855003,E11.3,Diabetic retinopathy,2/10/2026
+FHIR-00428-cond4,FHIR-00428,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,11/28/2008
+FHIR-00429-cond1,FHIR-00429,Yuna Flores,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00429-cond2,FHIR-00429,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",3/28/2020
+FHIR-00429-cond3,FHIR-00429,Yuna Flores,4855003,E11.3,Diabetic retinopathy,3/31/2026
+FHIR-00430-cond1,FHIR-00430,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00430-cond2,FHIR-00430,Amelia Gupta,371087003,E11.621,Diabetic foot ulcer,9/18/2020
+FHIR-00431-cond1,FHIR-00431,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00432-cond1,FHIR-00432,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00433-cond1,FHIR-00433,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00433-cond2,FHIR-00433,Elena Hayes,4855003,E11.3,Diabetic retinopathy,12/6/2021
+FHIR-00434-cond1,FHIR-00434,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00434-cond2,FHIR-00434,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",12/19/2024
+FHIR-00434-cond3,FHIR-00434,Maya Dalton,230572002,E11.4,Diabetic neuropathy,2/24/2026
+FHIR-00435-cond1,FHIR-00435,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2007
+FHIR-00435-cond2,FHIR-00435,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",8/11/2021
+FHIR-00436-cond1,FHIR-00436,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00437-cond1,FHIR-00437,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00437-cond2,FHIR-00437,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",10/3/2023
+FHIR-00437-cond3,FHIR-00437,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,5/1/2020
+FHIR-00437-cond4,FHIR-00437,Rafael Wilson,709044004,N18,Chronic kidney disease,5/5/2026
+FHIR-00438-cond1,FHIR-00438,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00438-cond2,FHIR-00438,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",5/10/2024
+FHIR-00439-cond1,FHIR-00439,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2015
+FHIR-00439-cond2,FHIR-00439,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",11/19/2023
+FHIR-00440-cond1,FHIR-00440,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00441-cond1,FHIR-00441,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00441-cond2,FHIR-00441,Nadia Chen,230572002,E11.4,Diabetic neuropathy,12/8/2022
+FHIR-00442-cond1,FHIR-00442,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00442-cond2,FHIR-00442,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",3/23/2023
+FHIR-00443-cond1,FHIR-00443,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00443-cond2,FHIR-00443,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",3/17/2020
+FHIR-00444-cond1,FHIR-00444,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2026
+FHIR-00445-cond1,FHIR-00445,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2009
+FHIR-00445-cond2,FHIR-00445,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",9/29/2021
+FHIR-00445-cond3,FHIR-00445,Gabriel Park,230572002,E11.4,Diabetic neuropathy,3/10/2013
+FHIR-00446-cond1,FHIR-00446,Elena Hayes,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00446-cond2,FHIR-00446,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",12/30/2024
+FHIR-00446-cond3,FHIR-00446,Elena Hayes,371087003,E11.621,Diabetic foot ulcer,10/7/2019
+FHIR-00446-cond4,FHIR-00446,Elena Hayes,709044004,N18,Chronic kidney disease,11/17/2019
+FHIR-00447-cond1,FHIR-00447,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00447-cond2,FHIR-00447,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,2/28/2025
+FHIR-00448-cond1,FHIR-00448,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00448-cond2,FHIR-00448,Hannah Mehta,371087003,E11.621,Diabetic foot ulcer,7/9/2025
+FHIR-00449-cond1,FHIR-00449,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00450-cond1,FHIR-00450,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00450-cond2,FHIR-00450,Gabriel Park,4855003,E11.3,Diabetic retinopathy,11/4/2025
+FHIR-00451-cond1,FHIR-00451,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00452-cond1,FHIR-00452,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00452-cond2,FHIR-00452,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",10/3/2024
+FHIR-00452-cond3,FHIR-00452,Gabriel Park,709044004,N18,Chronic kidney disease,5/5/2025
+FHIR-00453-cond1,FHIR-00453,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00453-cond2,FHIR-00453,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",5/30/2022
+FHIR-00453-cond3,FHIR-00453,Nadia Chen,4855003,E11.3,Diabetic retinopathy,9/4/2021
+FHIR-00453-cond4,FHIR-00453,Nadia Chen,230572002,E11.4,Diabetic neuropathy,10/11/2022
+FHIR-00454-cond1,FHIR-00454,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00455-cond1,FHIR-00455,Hannah Mehta,46635009,E10,Diabetes mellitus type 1,6/30/1998
+FHIR-00455-cond2,FHIR-00455,Hannah Mehta,4855003,E10.3,Diabetic retinopathy,9/21/2012
+FHIR-00456-cond1,FHIR-00456,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00456-cond2,FHIR-00456,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",5/18/2026
+FHIR-00457-cond1,FHIR-00457,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00458-cond1,FHIR-00458,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00459-cond1,FHIR-00459,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00459-cond2,FHIR-00459,Maya Dalton,4855003,E11.3,Diabetic retinopathy,10/17/2024
+FHIR-00460-cond1,FHIR-00460,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00461-cond1,FHIR-00461,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00461-cond2,FHIR-00461,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",6/20/2021
+FHIR-00461-cond3,FHIR-00461,Hannah Mehta,709044004,N18,Chronic kidney disease,4/30/2025
+FHIR-00462-cond1,FHIR-00462,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00463-cond1,FHIR-00463,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00463-cond2,FHIR-00463,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",10/30/2024
+FHIR-00463-cond3,FHIR-00463,Hannah Mehta,709044004,N18,Chronic kidney disease,4/27/2026
+FHIR-00464-cond1,FHIR-00464,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00464-cond2,FHIR-00464,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",4/8/2017
+FHIR-00464-cond3,FHIR-00464,Rafael Wilson,4855003,E11.3,Diabetic retinopathy,11/30/2024
+FHIR-00464-cond4,FHIR-00464,Rafael Wilson,230572002,E11.4,Diabetic neuropathy,5/11/2023
+FHIR-00465-cond1,FHIR-00465,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00465-cond2,FHIR-00465,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",6/18/2021
+FHIR-00466-cond1,FHIR-00466,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00466-cond2,FHIR-00466,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",1/30/2025
+FHIR-00467-cond1,FHIR-00467,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00467-cond2,FHIR-00467,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",10/24/2024
+FHIR-00468-cond1,FHIR-00468,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2009
+FHIR-00468-cond2,FHIR-00468,Elena Hayes,38341003,I10,"Hypertensive disorder, systemic arterial",9/3/2012
+FHIR-00468-cond3,FHIR-00468,Elena Hayes,4855003,E11.3,Diabetic retinopathy,11/22/2012
+FHIR-00469-cond1,FHIR-00469,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2014
+FHIR-00469-cond2,FHIR-00469,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",7/6/2017
+FHIR-00470-cond1,FHIR-00470,Rafael Wilson,46635009,E10,Diabetes mellitus type 1,6/30/2024
+FHIR-00471-cond1,FHIR-00471,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00471-cond2,FHIR-00471,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",3/18/2023
+FHIR-00472-cond1,FHIR-00472,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00472-cond2,FHIR-00472,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/13/2021
+FHIR-00473-cond1,FHIR-00473,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00474-cond1,FHIR-00474,Maya Dalton,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00474-cond2,FHIR-00474,Maya Dalton,38341003,I10,"Hypertensive disorder, systemic arterial",3/15/2026
+FHIR-00475-cond1,FHIR-00475,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2013
+FHIR-00475-cond2,FHIR-00475,Amelia Gupta,230572002,E11.4,Diabetic neuropathy,12/9/2014
+FHIR-00476-cond1,FHIR-00476,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2025
+FHIR-00477-cond1,FHIR-00477,Jamal Adler,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00478-cond1,FHIR-00478,Gabriel Park,44054006,E11,Diabetes mellitus type 2,7/1/2023
+FHIR-00478-cond2,FHIR-00478,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",10/30/2025
+FHIR-00478-cond3,FHIR-00478,Gabriel Park,4855003,E11.3,Diabetic retinopathy,9/23/2024
+FHIR-00479-cond1,FHIR-00479,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00479-cond2,FHIR-00479,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",4/16/2023
+FHIR-00480-cond1,FHIR-00480,Amelia Gupta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00480-cond2,FHIR-00480,Amelia Gupta,38341003,I10,"Hypertensive disorder, systemic arterial",1/15/2025
+FHIR-00481-cond1,FHIR-00481,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2020
+FHIR-00482-cond1,FHIR-00482,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00482-cond2,FHIR-00482,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",6/6/2023
+FHIR-00483-cond1,FHIR-00483,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2000
+FHIR-00483-cond2,FHIR-00483,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",11/2/2022
+FHIR-00483-cond3,FHIR-00483,Nadia Chen,4855003,E11.3,Diabetic retinopathy,6/4/2003
+FHIR-00483-cond4,FHIR-00483,Nadia Chen,230572002,E11.4,Diabetic neuropathy,10/28/2005
+FHIR-00484-cond1,FHIR-00484,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2005
+FHIR-00484-cond2,FHIR-00484,Gabriel Park,4855003,E11.3,Diabetic retinopathy,6/8/2022
+FHIR-00485-cond1,FHIR-00485,Cameron Rivera,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00485-cond2,FHIR-00485,Cameron Rivera,38341003,I10,"Hypertensive disorder, systemic arterial",10/28/2019
+FHIR-00485-cond3,FHIR-00485,Cameron Rivera,230572002,E11.4,Diabetic neuropathy,11/28/2021
+FHIR-00486-cond1,FHIR-00486,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2016
+FHIR-00486-cond2,FHIR-00486,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",5/15/2019
+FHIR-00486-cond3,FHIR-00486,Hannah Mehta,709044004,N18,Chronic kidney disease,1/31/2018
+FHIR-00487-cond1,FHIR-00487,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00488-cond1,FHIR-00488,Cameron Rivera,46635009,E10,Diabetes mellitus type 1,7/1/2023
+FHIR-00489-cond1,FHIR-00489,Amelia Gupta,46635009,E10,Diabetes mellitus type 1,6/30/2024
+FHIR-00490-cond1,FHIR-00490,Jamal Adler,46635009,E10,Diabetes mellitus type 1,6/30/2000
+FHIR-00490-cond2,FHIR-00490,Jamal Adler,38341003,I10,"Hypertensive disorder, systemic arterial",9/18/2000
+FHIR-00490-cond3,FHIR-00490,Jamal Adler,4855003,E10.3,Diabetic retinopathy,10/26/2017
+FHIR-00490-cond4,FHIR-00490,Jamal Adler,230572002,E10.4,Diabetic neuropathy,3/27/2015
+FHIR-00491-cond1,FHIR-00491,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00491-cond2,FHIR-00491,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",12/27/2022
+FHIR-00492-cond1,FHIR-00492,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00492-cond2,FHIR-00492,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",8/31/2024
+FHIR-00493-cond1,FHIR-00493,Hannah Mehta,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00493-cond2,FHIR-00493,Hannah Mehta,38341003,I10,"Hypertensive disorder, systemic arterial",9/14/2023
+FHIR-00494-cond1,FHIR-00494,Rafael Wilson,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00494-cond2,FHIR-00494,Rafael Wilson,38341003,I10,"Hypertensive disorder, systemic arterial",5/15/2020
+FHIR-00495-cond1,FHIR-00495,Yuna Flores,44054006,E11,Diabetes mellitus type 2,6/30/2018
+FHIR-00495-cond2,FHIR-00495,Yuna Flores,38341003,I10,"Hypertensive disorder, systemic arterial",8/27/2019
+FHIR-00495-cond3,FHIR-00495,Yuna Flores,4855003,E11.3,Diabetic retinopathy,11/19/2020
+FHIR-00496-cond1,FHIR-00496,Maya Dalton,44054006,E11,Diabetes mellitus type 2,7/1/2019
+FHIR-00497-cond1,FHIR-00497,Nadia Chen,44054006,E11,Diabetes mellitus type 2,6/30/2017
+FHIR-00497-cond2,FHIR-00497,Nadia Chen,38341003,I10,"Hypertensive disorder, systemic arterial",3/13/2026
+FHIR-00497-cond3,FHIR-00497,Nadia Chen,4855003,E11.3,Diabetic retinopathy,11/24/2018
+FHIR-00498-cond1,FHIR-00498,Elena Hayes,44054006,E11,Diabetes mellitus type 2,6/30/2022
+FHIR-00498-cond2,FHIR-00498,Elena Hayes,709044004,N18,Chronic kidney disease,1/17/2026
+FHIR-00499-cond1,FHIR-00499,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2024
+FHIR-00499-cond2,FHIR-00499,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",12/9/2025
+FHIR-00500-cond1,FHIR-00500,Gabriel Park,44054006,E11,Diabetes mellitus type 2,6/30/2021
+FHIR-00500-cond2,FHIR-00500,Gabriel Park,38341003,I10,"Hypertensive disorder, systemic arterial",7/13/2023
