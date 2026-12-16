@@ -144,15 +144,12 @@ Also add a Checklist for User Step-by-Step Tests. Example:
 ```
 ## User test
 
-On `http://localhost:8085/#/register-study` (ToDo 3), then on fairlyz.com (ToDo 6). Each step names
-the issue it checks.
-
 - [ ] 1. `npm run build` in WSL at the repo root; `public.com/main.*.js` gets the current time.
          Restart nothing; reload the page
 - [ ] 2. Open DevTools (F12): Console, and Network filtered on `TEMP`
 - [ ] 3. Fill in step 1, Next, fill in step 2's required fields
 - [ ] 4. Select Featured Image, choose Blur, choose your image.
-         While "Uploading…" shows, Save and Register are disabled (issue 5)
+         While "Uploading…" shows, Save and Register are disabled 
 ```
 
 Also add a Checklist for Q&A containing Questions and Answers by the Agent and User . Example:   
