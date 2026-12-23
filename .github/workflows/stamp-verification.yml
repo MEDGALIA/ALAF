@@ -1,8 +1,9 @@
 name: Stamp verification on approval
 
 # After a PR merges, if it carried an APPROVED review, writes that reviewer
-# and the approval date into Verified By/Last Verified for whichever rows
-# actually changed in the PR and are still blank. Markdown files under
+# and the approval date into Verified By/Last Verified for every row whose
+# content changed in the PR, replacing older stamps. With the no-verify label
+# those rows are cleared instead. Markdown files under
 # data/summaries and data/alaf changed by the PR get the same treatment on
 # their `reviewed_by` front matter field. (#36, #40)
 #
@@ -71,17 +72,17 @@ jobs:
             exit 0
           fi
 
+          # no-verify: approving was not a row-by-row check, so changed rows are cleared, not stamped.
+          MODE=stamp
           if echo ",${LABELS}," | grep -q ",no-verify,"; then
-            echo "DECISION: do nothing -- the 'no-verify' label is set, so approving this PR was not a row-by-row verification."
-            echo "### Stamp verification: skipped by label" >> "$GITHUB_STEP_SUMMARY"
-            echo "PR #${PR_NUMBER} carries the \`no-verify\` label." >> "$GITHUB_STEP_SUMMARY"
-            echo "proceed=false" >> "$GITHUB_OUTPUT"
-            exit 0
+            MODE=clear
+            echo "DECISION: clear -- the 'no-verify' label is set, so changed rows become unverified."
+          else
+            echo "DECISION: stamp -- PR is merged and carries no 'no-verify' label."
           fi
-
-          echo "DECISION: proceed -- PR is merged and carries no 'no-verify' label."
           {
             echo "proceed=true"
+            echo "mode=${MODE}"
             echo "pr_number=${PR_NUMBER}"
             echo "merge_sha=${MERGE_SHA}"
           } >> "$GITHUB_OUTPUT"
@@ -109,7 +110,7 @@ jobs:
       - uses: actions/setup-python@v5
         if: steps.decide.outputs.proceed == 'true'
         with:
-          python-version: "3.12"
+          python-version-file: main/.python-version
 
       - name: Install dependencies
         if: steps.decide.outputs.proceed == 'true'
@@ -136,9 +137,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBER: ${{ steps.decide.outputs.pr_number }}
           REPO: ${{ github.repository }}
+          MODE: ${{ steps.decide.outputs.mode }}
         run: |
           set -euo pipefail
-          python src/scripts/stamp_verification.py \
+          CLEAR_FLAG=""
+          if [ "$MODE" = "clear" ]; then CLEAR_FLAG="--clear"; fi
+          python src/scripts/stamp_verification.py ${CLEAR_FLAG} \
             --base-dir "${GITHUB_WORKSPACE}/base/data/json" \
             --write-dir data/json \
             --xlsx data/VANTAGE-Technology-Radar.xlsx \
@@ -163,7 +167,11 @@ jobs:
           if git diff --cached --quiet; then
             echo "No file changes to push."
           else
-            git commit -m "Stamp verification: PR #${PR_NUMBER}"
+            if [ "${{ steps.decide.outputs.mode }}" = "clear" ]; then
+              git commit -m "Clear verification (no-verify): PR #${PR_NUMBER}"
+            else
+              git commit -m "Stamp verification: PR #${PR_NUMBER}"
+            fi
             # No remote set-url: the checkout already carries the App token.
             git push origin HEAD:main
             echo "Pushed the stamp commit to main."

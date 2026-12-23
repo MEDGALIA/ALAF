@@ -34,8 +34,25 @@ next to the Write tab.
 Write the body in plain Markdown. Say what the resource covers and why it is compliance-relevant;
 skip sections unrelated to that.
 
+## Describe the source
+
+Three fields say where the resource comes from. The drawer shows them under Classification.
+
+- **Source Class:** who wrote the page. Pick the closest of Standards Body or Regulator, Vendor or Open-Source Project, Independent Research, Institution, or Consortium or Working Group. News and blog coverage is not added as a row.
+- **Trust Rating:** answer four yes/no questions about the page.
+  1. **Primary:** did the author make or measure the thing themselves?
+  2. **Independent:** does the author have no commercial or institutional stake in the conclusion?
+  3. **Verifiable:** does it state its method, versions and dates, and link its evidence?
+  4. **Current:** was it published or reviewed in the last 12 months, or is it tied to a current version?
+
+  **High** needs a yes on Independent and 3 or 4 yes in total. **Medium** is 2 yes, or 3 yes without Independent. **Low** is 0 or 1 yes. The scale follows the confidence scales in [STIX 2.1, Appendix A](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html#confidence-scales). A curator confirms the rating when approving.
+- **Regional Applicability:** which law or data-residency regime the content applies to, not where it was written. Use **Global** when it is not tied to one.
+
+When several pages report the same finding, add one row for the highest-rated primary source and cite the others in its summary.
+
 ## Before you submit
 
 - [ ] Checked the table for an existing resource on the same topic.
 - [ ] Confirmed it passes the scope test above.
 - [ ] Confirmed it does not heavily overlap with an existing entry.
+- [ ] Picked a Source Class and Regional Applicability, and answered the four trust questions.

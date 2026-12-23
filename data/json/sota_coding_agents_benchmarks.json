@@ -16,7 +16,10 @@
     "alaf_checklist_mapping",
     "maturity_level",
     "notes_key_takeaways",
-    "discovery_date"
+    "discovery_date",
+    "source_class",
+    "trust_rating",
+    "regional_applicability"
   ],
   "records": [
     {
@@ -38,7 +41,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Evaluates State-Of-The-Art agent performance on multi-million line codebases to assess real-world software engineering capabilities.",
       "discovery_date": "2026-07-13",
-      "_content_hash": "5f3e68e33fc80285e76d5ef95363b77823291b218bb3cc359b480e7caa0d3895"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "4f39c3cce14bf954173d5f6520b44f72baa93c5414fcb3ae253ead880fadaf73"
     },
     {
       "id": "4c170f7e",
@@ -59,7 +67,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "Papers with Code with State-Of-The-Art (SOTA) Codng Agent Benchmarks",
       "discovery_date": "2026-07-13",
-      "_content_hash": "a4a3a417954c1cb522113748f95ef02d8346ed5f5f5005f674bfa84afce4ea5c"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "a80daa8df10d7439a2056adcafd719a59d0782444e4bf764a59a59cd3663daff"
     },
     {
       "id": "b9ed03e7",
@@ -80,7 +93,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Addresses limitations of original SWE-bench by focusing on long-horizon, complex, multi-file software engineering tasks.",
       "discovery_date": "2026-07-13",
-      "_content_hash": "cb3bd3c51a3807ff47db3d83849773cb7ec648b0c7c34428d2b1ea32906709d6"
+      "source_class": "Independent Research",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "9259405dea8d7430080633f1e48fc4e911df6af8fe4ba65e761dea1658e2649d"
     },
     {
       "id": "f487cdc5",
@@ -101,7 +119,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "Scalable framework that generates repository-level tasks from live GitHub PRs across 11 programming languages.",
       "discovery_date": "2026-07-13",
-      "_content_hash": "f05412854441e85d1ffe0f18c0c6df1f95538b6b0934fa1635f8768f05a4e237"
+      "source_class": "Independent Research",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "c0a64eca7b32e1414301bef259811e2b8e093edbcc8aa5ffafc4fe258597d6e9"
     },
     {
       "id": "f37d4051",
@@ -122,7 +145,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Benchmarks agents on hard, realistic tasks within terminal/CLI environments.",
       "discovery_date": "2026-07-13",
-      "_content_hash": "66dcefa1a9444db32fc6c709f01aa39f3d401a63f44ed8009775dca06954c3ba"
+      "source_class": "Independent Research",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "c4e7f75f0d760da601b3256f6cc63511602807efd2415951f7524b1c5191fa29"
     },
     {
       "id": "acbc7354",
@@ -143,7 +171,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "Benchmark specifically for evaluating the code review capabilities of AI agents.",
       "discovery_date": "2026-07-13",
-      "_content_hash": "c3ab5d607e121719fd7c708e2c4966caa9dbb1f461350ec508fba3d54edb15ce"
+      "source_class": "Independent Research",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "a19bc69664fcf19546459bf8d990d1b8b661f74f19c6a4a722802afa462b5992"
     },
     {
       "id": "edd19b89",
@@ -164,7 +197,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "Isolates the evaluation of repository exploration, context retrieval, and code localization capabilities.",
       "discovery_date": "2026-07-13",
-      "_content_hash": "2f491fe9b5d61d6dfbac534dfbf590b3543c36996e14e5618dd229d38d0cdcf9"
+      "source_class": "Independent Research",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "ff8aa16e249fafaad6baeee779eaa806857598a256d08d2be9192f1356417e97"
     }
   ]
 }

@@ -34,6 +34,27 @@
       "version": "0.2",
       "url": "https://github.com/MEDGALIA/ALAF/blob/main/data/alaf/ALAF_CHECKLIST.md",
       "notes": "Internal id namespace for data/alaf/ALAF_CHECKLIST.md items (ALAF-01..ALAF-09). Not a public ontology, defined here only so the Ontology/Ontology ID columns can carry a stable id, so a heading's wording can change without breaking the link to tagged Radar rows."
+    },
+    {
+      "id": "STIX-2.1",
+      "name": "STIX Version 2.1, Appendix A Confidence Scales",
+      "version": "2.1 Errata 01",
+      "url": "https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html#confidence-scales",
+      "notes": "Source of the None/Low/Med/High scale behind Trust Rating. Its Admiralty table covers information credibility 1 to 6 only, not source reliability A to F."
+    },
+    {
+      "id": "UN-M49",
+      "name": "UN M49 standard country or area codes and geographic regions",
+      "version": "current",
+      "url": "https://unstats.un.org/unsd/methodology/m49/",
+      "notes": "Backs the continental regions of Regional Applicability."
+    },
+    {
+      "id": "ISO-3166-1",
+      "name": "ISO 3166-1 country codes",
+      "version": "current",
+      "url": "https://www.iso.org/iso-3166-country-codes.html",
+      "notes": "Backs the named countries of Regional Applicability."
     }
   ],
   "columns": [
@@ -1010,6 +1031,190 @@
       "description": "Date this resource first entered the VT Radar.",
       "colour": "",
       "terms": []
+    },
+    {
+      "position": 20,
+      "name": "Source Class",
+      "key": "source_class",
+      "applies_to": [
+        "Knowledgebase",
+        "Deprecated",
+        "SOTA Coding Agents Benchmarks"
+      ],
+      "value_type": "controlled_single",
+      "separator": null,
+      "description": "Who wrote the page, as a controlled category above the free-text Source Organization. Class does not decide trust, see Trust Rating.",
+      "colour": "",
+      "terms": [
+        {
+          "name": "Standards Body or Regulator",
+          "definition": "Issues a standard, framework or rule (NIST, OWASP, ISO, CISA).",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Vendor or Open-Source Project",
+          "definition": "Documents its own product or project.",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Independent Research",
+          "definition": "Studies a system it does not own: security firms, nonprofits, academics.",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Institution",
+          "definition": "A university, hospital or agency stating its own policy for its own use.",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Consortium or Working Group",
+          "definition": "A multi-party body that writes shared guidance (CoSAI, RDA).",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Trust Rating",
+      "key": "trust_rating",
+      "applies_to": [
+        "Knowledgebase",
+        "Deprecated",
+        "SOTA Coding Agents Benchmarks"
+      ],
+      "value_type": "controlled_single",
+      "separator": null,
+      "description": "Four yes/no tests: Primary (the author made or measured the thing), Independent (no stake in the conclusion), Verifiable (states method, versions, dates and links evidence), Current (published or reviewed within 12 months). High = Independent passes and 3 or 4 tests pass. Medium = 2 pass, or 3 pass but Independent does not. Low = 0 or 1 pass. Set by a curator on approval.",
+      "colour": "",
+      "terms": [
+        {
+          "name": "High",
+          "definition": "Independent passes and 3 or 4 of the four tests pass.",
+          "ontology": "STIX-2.1",
+          "ontology_id": "Confidence scale: High",
+          "ontology_url": "https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html#confidence-scales",
+          "colour": "FFB7E1CD"
+        },
+        {
+          "name": "Medium",
+          "definition": "2 of the four tests pass, or 3 pass but Independent does not.",
+          "ontology": "STIX-2.1",
+          "ontology_id": "Confidence scale: Med",
+          "ontology_url": "https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html#confidence-scales",
+          "colour": "FFFFE599"
+        },
+        {
+          "name": "Low",
+          "definition": "0 or 1 of the four tests pass.",
+          "ontology": "STIX-2.1",
+          "ontology_id": "Confidence scale: Low",
+          "ontology_url": "https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html#confidence-scales",
+          "colour": "FFF4CCCC"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Regional Applicability",
+      "key": "regional_applicability",
+      "applies_to": [
+        "Knowledgebase",
+        "Deprecated",
+        "SOTA Coding Agents Benchmarks"
+      ],
+      "value_type": "controlled_multi",
+      "separator": ";",
+      "description": "Which law or data-residency regime the content applies to, not where it was written. Global is for content not tied to any such regime and is not combined with other terms.",
+      "colour": "",
+      "terms": [
+        {
+          "name": "Global",
+          "definition": "Not tied to a law, regulator or data-residency regime. Not combined with other terms.",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "United States",
+          "definition": "US federal or state law, or US-only practice (HIPAA, NIST).",
+          "ontology": "ISO-3166-1",
+          "ontology_id": "US",
+          "ontology_url": "https://www.iso.org/iso-3166-country-codes.html",
+          "colour": ""
+        },
+        {
+          "name": "Canada",
+          "definition": "Canadian federal or provincial law.",
+          "ontology": "ISO-3166-1",
+          "ontology_id": "CA",
+          "ontology_url": "https://www.iso.org/iso-3166-country-codes.html",
+          "colour": ""
+        },
+        {
+          "name": "United Kingdom",
+          "definition": "UK law, including UK GDPR.",
+          "ontology": "ISO-3166-1",
+          "ontology_id": "GB",
+          "ontology_url": "https://www.iso.org/iso-3166-country-codes.html",
+          "colour": ""
+        },
+        {
+          "name": "EU/EEA",
+          "definition": "EU and EEA law (GDPR, EU AI Act) or EU-hosted processing. A bloc, in neither M49 nor ISO 3166-1.",
+          "ontology": "",
+          "ontology_id": "",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Africa",
+          "definition": "African national or African Union instruments.",
+          "ontology": "UN-M49",
+          "ontology_id": "002",
+          "ontology_url": "https://unstats.un.org/unsd/methodology/m49/",
+          "colour": ""
+        },
+        {
+          "name": "Asia",
+          "definition": "Asian national or regional instruments.",
+          "ontology": "UN-M49",
+          "ontology_id": "142",
+          "ontology_url": "https://unstats.un.org/unsd/methodology/m49/",
+          "colour": ""
+        },
+        {
+          "name": "Latin America and the Caribbean",
+          "definition": "National or regional instruments in that region.",
+          "ontology": "UN-M49",
+          "ontology_id": "419",
+          "ontology_url": "https://unstats.un.org/unsd/methodology/m49/",
+          "colour": ""
+        },
+        {
+          "name": "Oceania",
+          "definition": "Australian, New Zealand or Pacific instruments.",
+          "ontology": "UN-M49",
+          "ontology_id": "009",
+          "ontology_url": "https://unstats.un.org/unsd/methodology/m49/",
+          "colour": ""
+        }
+      ]
     }
   ]
 }

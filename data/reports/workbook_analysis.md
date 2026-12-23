@@ -38,9 +38,9 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Resource Type (`controlled_single`)
 
-- Vocabulary size: 14; distinct values in use: 14
+- Vocabulary size: 14; distinct values in use: 10
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: none
+- In `Vocabulary` but **never used**: `Enterprise Control Interface`, `Github Code Repository`, `Inference Framework`, `Local Application Sandbox`
 
 ### Agentic Features Covered (`controlled_multi`)
 
@@ -50,9 +50,9 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Topic Focus (`controlled_multi`)
 
-- Vocabulary size: 29; distinct values in use: 15
+- Vocabulary size: 29; distinct values in use: 16
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Data Protection`, `Data architecture, analysis and design`, `Data curation and archival`, `Data identity and mapping`, `Data integration and warehousing`, `Data quality management`, `Data rescue`, `Evaluation`, `Explainable and Interpretable`, `FAIR data`, `Fair (harmful bias managed)`, `Model selection`, `Privacy-Enhanced`, `Safe`
+- In `Vocabulary` but **never used**: `Data architecture, analysis and design`, `Data curation and archival`, `Data identity and mapping`, `Data integration and warehousing`, `Data quality management`, `Data rescue`, `Evaluation`, `Explainable and Interpretable`, `FAIR data`, `Fair (harmful bias managed)`, `Model selection`, `Privacy-Enhanced`, `Safe`
 
 ### ALAF Checklist Mapping (`controlled_multi`)
 
@@ -66,6 +66,24 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 - Used but **not in `Vocabulary`**: none
 - In `Vocabulary` but **never used**: none
 
+### Source Class (`controlled_single`)
+
+- Vocabulary size: 5; distinct values in use: 5
+- Used but **not in `Vocabulary`**: none
+- In `Vocabulary` but **never used**: none
+
+### Trust Rating (`controlled_single`)
+
+- Vocabulary size: 3; distinct values in use: 2
+- Used but **not in `Vocabulary`**: none
+- In `Vocabulary` but **never used**: `Low`
+
+### Regional Applicability (`controlled_multi`)
+
+- Vocabulary size: 9; distinct values in use: 3
+- Used but **not in `Vocabulary`**: none
+- In `Vocabulary` but **never used**: `Africa`, `Asia`, `Canada`, `Latin America and the Caribbean`, `Oceania`, `United Kingdom`
+
 ## Missing controlled values
 
 Populated rows with an empty controlled-vocabulary cell.
@@ -77,11 +95,7 @@ Populated rows with an empty controlled-vocabulary cell.
 - row 11: `f51ea180` is missing `ALAF Checklist Mapping`
 - row 12: `4ccfda21` is missing `ALAF Checklist Mapping`
 - row 13: `2e24be4d` is missing `ALAF Checklist Mapping`
-- row 16: `3758624e` is missing `ALAF Checklist Mapping`
-- row 17: `8a50b5eb` is missing `ALAF Checklist Mapping`
-- row 18: `763797cd` is missing `ALAF Checklist Mapping`
-- row 19: `2d2470f7` is missing `ALAF Checklist Mapping`
-- row 24: `5f3954c2` is missing `ALAF Checklist Mapping`
+- row 23: `5f3954c2` is missing `ALAF Checklist Mapping`
 
 **Deprecated**
 - row 2: `805047b4` is missing `ALAF Checklist Mapping`
@@ -98,7 +112,7 @@ Populated rows with an empty controlled-vocabulary cell.
 
 ## Ontology coverage
 
-Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), `ACM-CCS` (https://dl.acm.org/ccs), `Schema.org` (https://schema.org/CreativeWork), `ALAF-CHECKLIST` (https://github.com/MEDGALIA/ALAF/blob/main/data/alaf/ALAF_CHECKLIST.md)
+Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), `ACM-CCS` (https://dl.acm.org/ccs), `Schema.org` (https://schema.org/CreativeWork), `ALAF-CHECKLIST` (https://github.com/MEDGALIA/ALAF/blob/main/data/alaf/ALAF_CHECKLIST.md), `STIX-2.1` (https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html#confidence-scales), `UN-M49` (https://unstats.un.org/unsd/methodology/m49/), `ISO-3166-1` (https://www.iso.org/iso-3166-country-codes.html)
 
 ### Resource Type
 
@@ -124,6 +138,21 @@ Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (
 
 - Standards-backed terms (0): none
 - **Not backed by any standard** (4): `Deprecated`, `Emerging`, `Mature`, `Research`
+
+### Source Class
+
+- Standards-backed terms (0): none
+- **Not backed by any standard** (5): `Consortium or Working Group`, `Independent Research`, `Institution`, `Standards Body or Regulator`, `Vendor or Open-Source Project`
+
+### Trust Rating
+
+- Standards-backed terms (3): `High → STIX-2.1`, `Low → STIX-2.1`, `Medium → STIX-2.1`
+- **Not backed by any standard** (0): none
+
+### Regional Applicability
+
+- Standards-backed terms (7): `Africa → UN-M49`, `Asia → UN-M49`, `Canada → ISO-3166-1`, `Latin America and the Caribbean → UN-M49`, `Oceania → UN-M49`, `United Kingdom → ISO-3166-1`, `United States → ISO-3166-1`
+- **Not backed by any standard** (2): `EU/EEA`, `Global`
 
 ## Review candidates (near-duplicates, deliberately not auto-merged)
 

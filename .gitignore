@@ -230,3 +230,6 @@ user_guides_html/
 
 # Local UI harness built by src/scripts/serve_ui_locally.py (#40)
 .local-ui/
+
+# macOS Finder metadata, in any folder.
+.DS_Store

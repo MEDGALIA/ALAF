@@ -18,7 +18,10 @@
     "relevance_to_research_cyberinfrastructure",
     "maturity_level",
     "notes_key_takeaways",
-    "discovery_date"
+    "discovery_date",
+    "source_class",
+    "trust_rating",
+    "regional_applicability"
   ],
   "records": [
     {
@@ -54,7 +57,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Describes layered controls on what a VS Code agent can do and what it can reach: OS-level sandboxing, separate approval for tool use and sensitive-file edits, and independent trust decisions for workspaces, extensions, MCP servers, and network destinations.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "9915d589e43e070372c9f4189df0b5114686308589bd2e7ca3b6a8903124673f"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "0d62df5088bb26520138754e8182b625cc11915f31d069e4e6725dab5250b318"
     },
     {
       "id": "2e9b6b2d",
@@ -87,7 +95,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Blueprint P4 and C13 support requiring human approval before consequential actions proceed. C14 supports ALAF-06’s requirement that reviewers understand an agent’s proposal and can challenge it.",
       "discovery_date": "2026-05-26",
-      "_content_hash": "d1846a9ddb2f50756f8a06cfb239dd7334cb3838be45a1207d465485f7c49d58"
+      "source_class": "Consortium or Working Group",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "fc9efeaa522aa91ba02688f951876c746db55bdf83c33b0c2e3d57c6ae2e04ca"
     },
     {
       "id": "161f1860",
@@ -116,7 +129,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Strong alignment with developer workflows.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "a59aa0a8c0ae3352763875c959f54dc217744b793f87d1f3eae300ed54656aff"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "1d7e2e1c4006ab5d59cfe88d9948188f28e1f32cadb36438fc9441ab0864b414"
     },
     {
       "id": "abbd844c",
@@ -148,7 +166,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Documents MCP's known attack vectors and required mitigations: confused deputy and token-passthrough attacks, SSRF during OAuth discovery, and consent/sandboxing requirements before running a local MCP server.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "a816122bc8b6d6ab60ed36e116fdcaba07866a511e50de10e5c4fa59e2401674"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "055c351e8d2d7f33d58cd23364af1f1f71aea3cfed9bb136b2aeb8c9c70657fb"
     },
     {
       "id": "d6d28dfa",
@@ -176,7 +199,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Technical guide to the operational life cycle of AI agents, focusing on deployment & security",
       "discovery_date": "2025-11-14",
-      "_content_hash": "96fd8cdc18d34ca30cb60bc6c751c025a3809aa1e6124bcd394dba05e9a2a4ef"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "d38bb41918d48785536c65a1ad7c0d611c66d1a8eaef47ca58c892362079edb5"
     },
     {
       "id": "f488464f",
@@ -203,7 +231,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Covers Hub-wide account and repo security: access tokens, 2FA, SSO, resource-group access control, and automated malware/pickle/secrets scanning on uploaded files. Pickle-format checkpoints can execute arbitrary code on load, before any of an agent's own safeguards apply, so this scanning is a pre-deployment gate during implementation, not a runtime agent control. Contains a guide for cases when the implementation allows an agent to autonomously choose and download \"the best available checkpoint\" as part of handling a live task. Not yet mapped to its own ALAF checklist item; access-control features map to Service Identity and Delegated Access, but artifact vetting itself has no matching item yet.",
       "discovery_date": "2026-03-01",
-      "_content_hash": "8c95a8edb0566421cf5c8372c2b1fb41a9bcd7b5e8e8b008d0f07925656d0dbf"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "f4a0bb9f80928dfcc94e34c62bd9b19d9306060701c3a46080a709cec10d5f63"
     },
     {
       "id": "dbe3741e",
@@ -231,7 +264,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "Kept as the one resource defining and describing how to implement agents, needed as a baseline reference even without its own compliance content. Core framing: \"Agent = Model + Harness\", LangChain's create_agent is a minimal, configurable harness over a unified model interface (OpenAI, Anthropic, Google, etc.).",
       "discovery_date": "2026-04-01",
-      "_content_hash": "e84ff0f53e282cd9247c631909dcdfa99aa3a8781c54f9626608a45bbe0757f1"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "5567d0ed52cd2d6421db9c48f94b554f1f7c9d8130ed0f0b3992a310f8f4f435"
     },
     {
       "id": "c7e95f61",
@@ -259,7 +297,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Every asset materialization can carry a code_version (the version of the code that computed it) and a data_version (the version of the resulting data). Dagster compares these against the previous materialization to predict whether re-running would change the output, avoiding redundant computation. DataProvenance returns the code_version and the input_data_versions behind an asset's most recent materialization, so what produced a given result can be traced and checked for reproducibility.",
       "discovery_date": "2026-03-01",
-      "_content_hash": "73a901de3bd3570b32cabc96b9b12b8ea1bdf6845dfc9fd2f2e9167111099f76"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "8e51c64f1ed97953eba868b6c07100bae425784d06e7abfbec11e8afd50575e1"
     },
     {
       "id": "5693fd9a",
@@ -287,7 +330,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Data is replicated across multiple EU zones. Standard API use retains input and output for 30 rolling days for abuse monitoring, unless Zero Data Retention (ZDR) applies. ZDR is available only for pay-as-you-go accounts, only on stateless endpoints (chat completions, FIM completions, embeddings, moderations and classifications, OCR, audio speech and transcription), and only after an approved request stating a legitimate reason. ZDR does not apply to stateful products, explicitly including the Agents API, batch files, conversations, libraries, and Chat.",
       "discovery_date": "2026-12-10",
-      "_content_hash": "df15310af3583190079a88b523a91e3214f4df9d3cf5cc73bc790eb6fa8d4bf9"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "EU/EEA"
+      ],
+      "_content_hash": "92ad757e55c4d2d127c4f30a59836655f1a2ee960e5766b800865a64a5a0ed15"
     },
     {
       "id": "f51ea180",
@@ -314,7 +362,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "We may need to confirm the level of maturity, but is more than emerging. Separates client tools, which run in the user’s own environment, from server tools that Anthropic runs. Strict mode enforces the tool schema. The client/server split matters for deciding where research data is processed.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "853855dc0ddf65146b5667383f5d13770faf11705f24a8f877bd1eab39b09ce8"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "58578ec3e77fec1a2b4a8b6549e4598b9c9165c38f4771500505c06254a63717"
     },
     {
       "id": "4ccfda21",
@@ -341,7 +394,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Good for reproducibility.",
       "discovery_date": "2026-03-01",
-      "_content_hash": "6cf8a32408afafec8f5085de874c5da04ecd8d3ad7a064820c8b6b50e323d5e2"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "29bf8039b36cb6ae4802c62ab27227db063ecf273f8ad50c4eb0ae9dc9d49f43"
     },
     {
       "id": "2e24be4d",
@@ -368,7 +426,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "Useful for risk assessment.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "f494fd1960ddf145824a5e5a152322f9b4b8be288a1a5bfc647cd8fca5a5861b"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "a31a4c9e5638dcbc3158342449a88346ce2c9ea87c06ea31f6bf52ed0c306d84"
     },
     {
       "id": "6b9e7398",
@@ -398,7 +461,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Strong alignment with institutional risk controls.",
       "discovery_date": "2026-04-01",
-      "_content_hash": "90d18b869021506d6290b52d38fcd467cc0b4e5cf126d3b277f8d3acd7956dba"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "61a4f8d03ff7f7413237ecc548503e03bf44cc89501bd7c9247c57d3eaf57049"
     },
     {
       "id": "69804f39",
@@ -429,118 +497,120 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Widely adopted governance framework.",
       "discovery_date": "2025-12-01",
-      "_content_hash": "5e999b7b6d5b69923e5a18398661e4086452e1ca32e3fa104c98def511f73c16"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "dfffd7c45d0627f4df5cdf98d95af75be78658de9aefd24ed489b8b57a0ed74a"
     },
     {
-      "id": "3758624e",
-      "resource_name": "vLLM Documentation",
-      "url": "https://docs.vllm.ai",
-      "source_organization": "vLLM Project Team",
-      "last_verified": "2026-12-02",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Claude",
-      "last_updated": "",
+      "id": "b99a855c",
+      "resource_name": "vLLM Security Guide",
+      "url": "https://docs.vllm.ai/en/latest/usage/security/",
+      "source_organization": "vLLM Project",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-22",
       "version": "",
       "publication_version_date": "",
-      "resource_type": "Inference Framework",
+      "resource_type": "Security Guidance & Resources",
+      "agentic_features_covered": [
+        "Risk Controls",
+        "Deployment patterns"
+      ],
+      "topic_focus": [
+        "Security",
+        "Self-hosted AI",
+        "Network Isolation"
+      ],
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access",
+        "Outbound Data Controls"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for securing a shared, team-level vLLM server so prompts stay inside the institution",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "Inter-node traffic is unencrypted, the API key covers only the /v1 style endpoints, and client-supplied media URLs and Ray credential propagation can send data out. Detail in the summary.",
+      "discovery_date": "2026-12-22",
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "1e6a13eb4fcf473b1a3ca51cfddf13bbbabb48b982328fdd56b7dd22b999664c"
+    },
+    {
+      "id": "61289c89",
+      "resource_name": "Ollama FAQ",
+      "url": "https://docs.ollama.com/faq",
+      "source_organization": "Ollama",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-22",
+      "version": "",
+      "publication_version_date": "",
+      "resource_type": "Documentation",
       "agentic_features_covered": [
         "Deployment patterns",
-        "Tools"
+        "Risk Controls"
       ],
       "topic_focus": [
         "Self-hosted AI",
-        "Architecture",
-        "Implementation",
-        "Deployment"
+        "Deployment",
+        "Security"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "High (Industry-standard VPC runtime engine)",
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention",
+        "Service Identity and Delegated Access"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for the settings that decide whether a single-workstation Ollama stays local",
       "maturity_level": "Mature",
-      "notes_key_takeaways": "Essential for secure TLAs via PagedAttention and FP8/AWQ optimization. Capabilities: Parallel sampling & tool-calling.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "cbacb2e88e2d71272567204f060fe946752749041773ab583cb407e84feb93c2"
+      "notes_key_takeaways": "Ollama binds 127.0.0.1:11434 by default and OLLAMA_HOST changes that. Cloud models and web search leave the machine unless OLLAMA_NO_CLOUD=1. The local API needs no authentication. Detail in the summary.",
+      "discovery_date": "2026-12-22",
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "987f677f2842e8b77f0bf9e165d673c99b48506e0c55035e7c20d74b1bcc95c6"
     },
     {
-      "id": "8a50b5eb",
-      "resource_name": "Ollama Documentation",
-      "url": "https://github.com/ollama/ollama",
-      "source_organization": "Ollama Community",
-      "last_verified": "2026-12-02",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Claude",
-      "last_updated": "",
+      "id": "7d74fbfe",
+      "resource_name": "Open WebUI Chat Data Privacy and Encryption",
+      "url": "https://docs.openwebui.com/security/chat-data-privacy-and-encryption",
+      "source_organization": "Open WebUI",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-22",
       "version": "",
       "publication_version_date": "",
-      "resource_type": "Local Application Sandbox",
+      "resource_type": "Security Guidance & Resources",
       "agentic_features_covered": [
+        "Risk Controls",
         "Deployment patterns"
       ],
       "topic_focus": [
+        "Security",
         "Self-hosted AI",
-        "Implementation",
-        "Deployment"
+        "Data Protection"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Medium-High (Local workstation co-pilot)",
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention",
+        "Service Identity and Delegated Access"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for keeping the chat front end of a self-hosted stack from sending or exposing data",
       "maturity_level": "Mature",
-      "notes_key_takeaways": "Eliminates network dependency errors by cleanly bundling open model weights. Capabilities: Local embedding & zero-config tools.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "a3f1fe4cf4779e06bf9ee36322385647b327c663a56cead3d8ff4147bab7f466"
-    },
-    {
-      "id": "763797cd",
-      "resource_name": "Llama.cpp ",
-      "url": "https://github.com/ggerganov/llama.cpp",
-      "source_organization": "Georgi Gerganov",
-      "last_verified": "2026-12-02",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Claude",
-      "last_updated": "",
-      "version": "b9253",
-      "publication_version_date": "",
-      "resource_type": "Github Code Repository",
-      "agentic_features_covered": [
-        "Deployment patterns"
+      "notes_key_takeaways": "Chats are stored unencrypted and every admin can read them. A connected cloud provider receives prompts, so approve providers by data class. Detail in the summary.",
+      "discovery_date": "2026-12-22",
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
       ],
-      "topic_focus": [
-        "Self-hosted AI",
-        "Architecture",
-        "Implementation",
-        "Deployment"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "High (Enables reasoning on variable local hardware)",
-      "maturity_level": "Mature",
-      "notes_key_takeaways": "Grammar constraints ensure localized agentic pipelines always return valid JSON/code. Capabilities: Grammar-based constrained sampling.",
-      "discovery_date": "2026-05-20",
-      "_content_hash": "97a1010a456e353882bac08e407ccd6b69a2ad5bc7dac6eeb0290afef58d89cc"
-    },
-    {
-      "id": "2d2470f7",
-      "resource_name": "Open WebUI Documentation",
-      "url": "https://docs.openwebui.com",
-      "source_organization": "Open WebUI Core Team",
-      "last_verified": "2026-12-02",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Claude",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "Enterprise Control Interface",
-      "agentic_features_covered": [
-        "Retrieval"
-      ],
-      "topic_focus": [
-        "Self-hosted AI",
-        "Implementation",
-        "Deployment"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "High (Enterprise-grade firewall interface)",
-      "maturity_level": "Mature",
-      "notes_key_takeaways": "Solves local file parsing/RAG bottlenecks entirely within secure client networks. Capabilities: Local RAG pipelines & offline functions.",
-      "discovery_date": "2026-04-01",
-      "_content_hash": "74f51ef01fac93817c6ace4e71a960514202c073614bcdfb5932d9f7913a2060"
+      "_content_hash": "2646347ca3d72c8120a046a9026f47684984d928a2b899fc3283731cff7baa79"
     },
     {
       "id": "eb79015c",
@@ -571,7 +641,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Outlines the exact connected-to-disconnected asset transfer workflow for enterprise GPUs. Capabilities: Tensor-parallel caching & optimized tool-calling.",
       "discovery_date": "2026-05-08",
-      "_content_hash": "a975df99634c253c0a1999067bcd81a8f36ab55346f7cd94d8fbed1a9066995a"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "2d1bb5a5acc3b25c3974a149809680144d63c3d75e0954478a9951c888bbc967"
     },
     {
       "id": "80527de7",
@@ -602,7 +677,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Built-in vulnerability scanning ensures agent images remain clean behind the firewall. Capabilities: Artifact version-locking & immutable tags.",
       "discovery_date": "2026-05-08",
-      "_content_hash": "75f4442fa3a940358c63a4fa7a95a323f9f4fdc995328527d629d6d5287fab2a"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "3d8409b6e4047ab0fd1952a4209b3b062878ab7bcc7e58f5fb8d3b9017d69f98"
     },
     {
       "id": "b4b5a468",
@@ -631,7 +711,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Moves past simple how-to guides into formal data isolation and local compliance frameworks. Capabilities: End-to-end local reference applications.",
       "discovery_date": "2026-05-08",
-      "_content_hash": "8fc8bf790cdd0cc29cd530e9701df600936a74aeedfb6669c3e46b1c32de2932"
+      "source_class": "Independent Research",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "6172bd9944bd5fa9ccead8077413971856b235f1840512ca79d937659ef09016"
     },
     {
       "id": "359b5ac8",
@@ -660,7 +745,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "The Coalition for Secure AI (CoSAI) is an open ecosystem of AI and security experts. See https://github.com/cosai-oasis/ws2-defenders",
       "discovery_date": "2026-06-01",
-      "_content_hash": "a36465c1dfc51f18393e1ceb9750ebb571eb14a2aa5159e5d4bd3ccae26ac8af"
+      "source_class": "Consortium or Working Group",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "2dd95b19e0d35caa238c54b9766a50fc0044ad343302625bd88d2c4c9ba81639"
     },
     {
       "id": "5f3954c2",
@@ -686,7 +776,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "See Claude Mythos Preview",
       "discovery_date": "2026-04-07",
-      "_content_hash": "441a500da117c43929504c71b6530d45e5a92509fad70677df2d6618abeeb294"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "114e60ed6a416bae90e75f2cc7c98a808d8e129fc32938af5b7ba34b27aabe3c"
     },
     {
       "id": "1c277820",
@@ -715,7 +810,12 @@
       "maturity_level": "Research",
       "notes_key_takeaways": "See blog article: https://www.docker.com/blog/the-3cs-a-framework-for-ai-agent-security/",
       "discovery_date": "2026-07-10",
-      "_content_hash": "26c7a8aa1ee94af3c147c53adfdc37874c048cb78340c41152fb986d6adc5d8e"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "77cd7063f6774b2b82d8401afe852eae023b9d5d8a0e0178388708e524048849"
     },
     {
       "id": "b39dc1d1",
@@ -745,7 +845,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "The Responses API adds built-in tools (web search, file search, code interpreter, computer use, MCP) and supports either stateful interactions (store: true) or stateless, zero-retention operation (store: false). In zero-retention mode, encrypted reasoning data is temporarily processed in memory and then discarded.",
       "discovery_date": "2026-07-09",
-      "_content_hash": "a1a6fdec1eedb6d0193a15ba129e5dd20d49ac3260f5438371f136f89c999179"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "192def4c0fa1eea598e8aaf89c902810f369efe372eb54e4ba3a8cb65b35a4f2"
     },
     {
       "id": "9717f0f1",
@@ -780,7 +885,12 @@
       "maturity_level": "Emerging",
       "notes_key_takeaways": "Ten risk categories (ASI01-ASI10) for agents that plan, hold memory, and call tools, with threats and mitigations for each. Released December 2025, globally peer-reviewed. CC BY-SA 4.0, so it can be adapted with attribution. Initiative: https://github.com/genai-security-project/",
       "discovery_date": "2026-08-31",
-      "_content_hash": "2b309328ef7671961dbbfa382434d3b72e4d2dda980dc6d75757a502f8b2496b"
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "441a43ebc6326507fc6cb9816bb852d8292b6db0cea77734cd6dfa5951ad321a"
     },
     {
       "id": "c580e5f8",
@@ -814,7 +924,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Companion to NIST AI RMF 1.0. Voluntary, free, and organised around Govern, Map, Measure and Manage, with suggested actions and references per outcome. Organisations take as many or as few suggestions as apply.",
       "discovery_date": "2026-08-31",
-      "_content_hash": "5cfbe39afefb87f8f320433f687b70917bcb758c1c34ba768e5663972ef4e23a"
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "United States"
+      ],
+      "_content_hash": "6bdc9722e6abb248a585e5e83ad7013a6381cc888d1ad680f3efbd6e9def9ed3"
     },
     {
       "id": "419f37d3",
@@ -842,7 +957,12 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "API default: data retained up to 30 days. Zero data retention (ZDR) available for eligible endpoints with a qualifying use case, subject to OpenAI approval. For ChatGPT Enterprise, Edu or Healthcare, workspace admins set retention length.",
       "discovery_date": "2026-11-30",
-      "_content_hash": "b93dab726d775296242ed7766bbb81876fbc13a80d646bfe395bad49141813df"
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "4cac0dc81d9fb94e0138fa2f68ff4a20f96c1e3c80fcca82961c803fcb0d640b"
     },
     {
       "id": "55d8a289",
@@ -873,7 +993,48 @@
       "maturity_level": "Mature",
       "notes_key_takeaways": "Published AI Tools x Data Classification matrix naming which approved tools (Columbia ChatGPT Education, Microsoft Copilot, CU AI Toolkit/OpenAI, AWS Bedrock) may take Sensitive Data including PHI. Excludes the OpenAI API's live web search feature from Sensitive Data use. Research use on sensitive data is routed through IRB to CUIMC's AI governance committee. Flags that Claude Fable 5 and Mythos 5 on Bedrock are not HIPAA compliant.",
       "discovery_date": "2026-12-01",
-      "_content_hash": "20b0e3a7c0795f82dbe106d5460db5e2610774aa12614c38b5702afc3c1d8329"
+      "source_class": "Institution",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "United States"
+      ],
+      "_content_hash": "d06ac305746204c981de1021af482c66370724c7f5aa90f6526d403c137737c5"
+    },
+    {
+      "id": "aa9078b9",
+      "resource_name": "Ollama Vulnerability Advisories",
+      "url": "https://kb.cert.org/vuls/id/518910",
+      "source_organization": "CERT Coordination Center (CERT/CC)",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-22",
+      "version": "",
+      "publication_version_date": "2026-04-22",
+      "resource_type": "Security Guidance & Resources",
+      "agentic_features_covered": [
+        "Risk Controls",
+        "Deployment patterns"
+      ],
+      "topic_focus": [
+        "Security",
+        "Self-hosted AI",
+        "Infrastructure Security"
+      ],
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access",
+        "Outbound Data Controls"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for how an exposed Ollama server leaks memory and data, since Ollama publishes no advisories of its own",
+      "maturity_level": "Emerging",
+      "notes_key_takeaways": "CVE-2026-5757: a crafted model file leaks server memory, and the leak can be pushed to an outside registry. No patch at publication. Further Ollama CVEs are listed in the summary. Detail in the summary.",
+      "discovery_date": "2026-12-22",
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "1b520c91ca9aaf00f06f6f6ec79927b06d52e626ee1b5d4bb3ae6dd236b40d00"
     }
   ]
 }

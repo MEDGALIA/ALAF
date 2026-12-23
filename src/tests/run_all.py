@@ -16,6 +16,7 @@ TESTS = Path(__file__).resolve().parent
 SUITES = [
     ([sys.executable, str(TESTS / "test_front_matter_yaml.py")], "front matter yaml"),
     ([sys.executable, str(TESTS / "test_stamp_markdown.py")], "stamp_markdown"),
+    ([sys.executable, str(TESTS / "test_stamp_rows.py")], "stamp_rows"),
     (["node", str(TESTS / "test_markdown_render.mjs")], "markdown render"),
     (["node", str(TESTS / "test_summary_render.mjs")], "summary render"),
 ]
