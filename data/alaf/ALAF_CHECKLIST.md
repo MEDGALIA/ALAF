@@ -10,6 +10,8 @@ reviewed_by: "@pbuendia"
 
 A self-assessment for an organization preparing to give AI agents access to its data.
 
+The resources linked under each item are listed in the [VT Radar](https://medgalia.github.io/ALAF/).
+
 **How to use it**: one person answers on behalf of the organization, before any agent is granted data access. Applies to third-party API, self-hosted/private-cloud, and air-gapped deployments.
 
 Use the items below to record readiness for the proposed deployment and data classes: 
