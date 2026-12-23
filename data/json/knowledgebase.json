@@ -406,38 +406,6 @@
       "_content_hash": "29bf8039b36cb6ae4802c62ab27227db063ecf273f8ad50c4eb0ae9dc9d49f43"
     },
     {
-      "id": "2e24be4d",
-      "resource_name": "OpenAI Evaluations (Evals)",
-      "url": "https://platform.openai.com/docs/guides/evals",
-      "source_organization": "OpenAI",
-      "last_verified": "",
-      "verified_by": "",
-      "added_edited_by": "Claude",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "Documentation",
-      "agentic_features_covered": [
-        "Evaluation / testing",
-        "Safety / guardrails"
-      ],
-      "topic_focus": [
-        "Security",
-        "Governance"
-      ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Relevant for agent safety in research platforms",
-      "maturity_level": "Research",
-      "notes_key_takeaways": "Useful for risk assessment.",
-      "discovery_date": "2026-04-01",
-      "source_class": "Vendor or Open-Source Project",
-      "trust_rating": "Medium",
-      "regional_applicability": [
-        "Global"
-      ],
-      "_content_hash": "a31a4c9e5638dcbc3158342449a88346ce2c9ea87c06ea31f6bf52ed0c306d84"
-    },
-    {
       "id": "6b9e7398",
       "resource_name": "Claude Code Security",
       "url": "https://code.claude.com/docs/en/security",
