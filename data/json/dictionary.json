@@ -31,9 +31,9 @@
     {
       "id": "ALAF-CHECKLIST",
       "name": "ALAF Readiness Checklist",
-      "version": "0.2",
+      "version": "0.3",
       "url": "https://github.com/MEDGALIA/ALAF/blob/main/data/alaf/ALAF_CHECKLIST.md",
-      "notes": "Internal id namespace for data/alaf/ALAF_CHECKLIST.md items (ALAF-01..ALAF-09). Not a public ontology, defined here only so the Ontology/Ontology ID columns can carry a stable id, so a heading's wording can change without breaking the link to tagged Radar rows."
+      "notes": "Internal id namespace for data/alaf/ALAF_CHECKLIST.md items (ALAF-01..ALAF-10). Not a public ontology, defined here only so the Ontology/Ontology ID columns can carry a stable id, so a heading's wording can change without breaking the link to tagged Radar rows."
     },
     {
       "id": "STIX-2.1",
@@ -935,6 +935,14 @@
           "definition": "Defines validation tests that confirm outbound data controls operate as intended by examining what content is transmitted to external endpoints and checking for policy violations.",
           "ontology": "ALAF-CHECKLIST",
           "ontology_id": "ALAF-09",
+          "ontology_url": "",
+          "colour": ""
+        },
+        {
+          "name": "Model Behaviour Checks",
+          "definition": "Defines tests that detect misaligned behaviour in the model each agent uses, before adoption and during use, and the trigger that pauses or replaces the model.",
+          "ontology": "ALAF-CHECKLIST",
+          "ontology_id": "ALAF-10",
           "ontology_url": "",
           "colour": ""
         }

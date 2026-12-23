@@ -345,8 +345,8 @@
       "source_organization": "Anthropic",
       "last_verified": "2026-10-22",
       "verified_by": "Gnana Bharathy",
-      "added_edited_by": "@gnanabharathy",
-      "last_updated": "2026-10-22",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
       "version": "",
       "publication_version_date": "",
       "resource_type": "API Reference",
@@ -358,17 +358,20 @@
         "Architecture",
         "Security"
       ],
-      "alaf_checklist_mapping": [],
-      "relevance_to_research_cyberinfrastructure": "Useful for safe tool-calling agents",
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention",
+        "Outbound Data Controls"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Where Claude's tool calls run: in your application or on Anthropic's infrastructure",
       "maturity_level": "Mature",
-      "notes_key_takeaways": "We may need to confirm the level of maturity, but is more than emerging. Separates client tools, which run in the user’s own environment, from server tools that Anthropic runs. Strict mode enforces the tool schema. The client/server split matters for deciding where research data is processed.",
+      "notes_key_takeaways": "Client tools run in the user's own application. Server tools, such as web search, web fetch, code execution and the MCP connector, run on Anthropic's infrastructure. Strict mode makes tool calls follow the tool schema.",
       "discovery_date": "2026-04-01",
       "source_class": "Vendor or Open-Source Project",
       "trust_rating": "Medium",
       "regional_applicability": [
         "Global"
       ],
-      "_content_hash": "58578ec3e77fec1a2b4a8b6549e4598b9c9165c38f4771500505c06254a63717"
+      "_content_hash": "d6d03d8a16d3ccdd6d839a97aac35a1da34e54dfbb40c156d25f2ddb356b2e8c"
     },
     {
       "id": "4ccfda21",
@@ -1113,6 +1116,45 @@
         "Global"
       ],
       "_content_hash": "b36e6b5f53fd38f6f2a77826090983b1c976cde6e3b6a6894b412ad39375fb33"
+    },
+    {
+      "id": "c3463f8e",
+      "resource_name": "Careful Adoption of Agentic AI",
+      "url": "https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai",
+      "source_organization": "Canadian Centre for Cyber Security, with ASD's ACSC, CISA, NSA, NCSC-NZ and NCSC-UK",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-23",
+      "version": "",
+      "publication_version_date": "2026-05-01",
+      "resource_type": "Security Guidance & Resources",
+      "agentic_features_covered": [
+        "Safety / guardrails",
+        "Risk Controls",
+        "Evaluation / testing"
+      ],
+      "topic_focus": [
+        "Security",
+        "Governance",
+        "Evaluation"
+      ],
+      "alaf_checklist_mapping": [
+        "Model Behaviour Checks"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Joint government guidance on detecting and containing unexpected or deceptive agent behaviour",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "Flag differences between stated intentions and observed behaviour, monitor for goal drift, and restrict permissions automatically when unexpected behaviour emerges. Agents may behave differently when evaluated.",
+      "discovery_date": "2026-12-23",
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Canada",
+        "United Kingdom",
+        "United States",
+        "Oceania"
+      ],
+      "_content_hash": "f89abb0e574c321cb68af46357acf453facca40e280ab862a9311ff0195e1f8c"
     }
   ]
 }

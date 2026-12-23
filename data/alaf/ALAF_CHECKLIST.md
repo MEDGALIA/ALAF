@@ -1,6 +1,6 @@
 ---
 title: ALAF Readiness Checklist
-version: 0.2
+version: 0.3
 updated_date: 2026-12-23
 updated_by: "@pbuendia"
 reviewed_by: "@pbuendia"
@@ -24,6 +24,7 @@ Use the items below to record readiness for the proposed deployment and data cla
 7. Provenance and Reversibility
 8. Service Identity and Delegated Access
 9. Outbound Data Controls
+10. Model Behaviour Checks
 
 For each applicable item, identify the owner and scope, define the expected result, and plan how to check it. Implement any missing safeguard, then carry out the evidence check on the configuration you intend to use. Record the deployment profile, data classes, date, observed result and evidence reference. Use a test for runtime behaviour and direct inspection for facts such as provider terms or settings.
 
@@ -86,7 +87,7 @@ For each applicable item, identify the owner and scope, define the expected resu
 
 **Evidence check.** For external routes, record agreement coverage where applicable and the active retention mode for the exact account, project, endpoint and features, including caching, logs and exceptions. Run the synthetic test in [item 9](#9-outbound-data-controls) to verify what each route receives. Mark `Yes` when both checks support the policy. Mark `No` when a required safeguard is missing or verification shows retention exceeds the approved limit, and keep the route disabled for the affected data class until fixed. Mark `Not applicable` when the workflow uses no model.
 
-**VT Radar resources:** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [Claude Code Security](https://code.claude.com/docs/en/security), [OpenAI Responses API Migration Guide](https://developers.openai.com/api/docs/guides/migrate-to-responses), [OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/), [Ollama FAQ](https://docs.ollama.com/faq), [Open WebUI Chat Data Privacy and Encryption](https://docs.openwebui.com/security/chat-data-privacy-and-encryption), [AI and Generative Technology Use at CUIMC](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc), [Mistral AI Zero Data Retention](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr), [HHS Guidance on HIPAA and Cloud Computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)
+**VT Radar resources:** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [Claude Code Security](https://code.claude.com/docs/en/security), [OpenAI Responses API Migration Guide](https://developers.openai.com/api/docs/guides/migrate-to-responses), [Tool Use with Claude (Messages API)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), [OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/), [Ollama FAQ](https://docs.ollama.com/faq), [Open WebUI Chat Data Privacy and Encryption](https://docs.openwebui.com/security/chat-data-privacy-and-encryption), [AI and Generative Technology Use at CUIMC](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc), [Mistral AI Zero Data Retention](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr), [HHS Guidance on HIPAA and Cloud Computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)
 
 ---
 
@@ -199,7 +200,25 @@ Two things are required, and the second is the one usually missed:
 
 **Evidence check.** Use distinguishable public and restricted synthetic records with a local mock endpoint for each selected route. Confirm that permitted content reaches the mock endpoint and review what it received for any prohibited content. Review derived metadata as well as file contents. Check separately that prompts, traces and other retained copies follow the organisation's access and retention rules. Mark `Yes` only after running the planned outbound test and recording the observed result for the routes in scope.
 
-**VT Radar resources:** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [MCP Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/), [AI and Generative Technology Use at CUIMC](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc), [vLLM Security Guide](https://docs.vllm.ai/en/latest/usage/security/), [Ollama Vulnerability Advisories](https://kb.cert.org/vuls/id/518910), [Claude Code Security](https://code.claude.com/docs/en/security)
+**VT Radar resources:** [VS Code Agent Trust and Safety](https://code.visualstudio.com/docs/agents/concepts/trust-and-safety), [RDA Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/data-director-agentic-ai-tool-blueprint/), [MCP Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/), [AI and Generative Technology Use at CUIMC](https://www.it.cuimc.columbia.edu/ai-and-generative-technology-use-cuimc), [vLLM Security Guide](https://docs.vllm.ai/en/latest/usage/security/), [Ollama Vulnerability Advisories](https://kb.cert.org/vuls/id/518910), [Claude Code Security](https://code.claude.com/docs/en/security), [Tool Use with Claude (Messages API)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+
+---
+
+## 10. Model Behaviour Checks
+<!-- alaf-id: ALAF-10 -->
+
+**Question.** Have you tested the model each agent uses for misaligned behaviour in your own deployment, and defined when to pause or replace it?
+
+- [ ] Yes
+- [ ] No
+- [ ] Unverified
+- [ ] Not applicable
+
+**Explanation.** Alignment is set mostly when a model is trained. An organization that uses a model trained by someone else can fine-tune it, where the provider allows that, but fine-tuning adjusts the model rather than redoing its training. The organization can detect misaligned behaviour, such as deception, sabotage, tampering with records or acting beyond the task, and stop using a model that shows it.
+
+**Evidence check.** Before adoption, review the provider's published alignment assessment for the exact model version, then run an audit in a sandbox with your own system prompt and tools. During use, log agent actions, flag differences between an agent's stated intentions and its observed behaviour, and check results independently rather than relying on the agent's own summary. Define the trigger that restricts the agent's permissions or pauses it, and the model or version to fall back to. Mark `Yes` when the audit ran on the version in use and the trigger was tested. Mark `Unverified` when only the provider's own assessment was reviewed. Repeat the check when the model version changes and after any fine-tuning. Mark `Not applicable` when the workflow uses no model.
+
+**VT Radar resources:** [Careful Adoption of Agentic AI](https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai)
 
 ---
 
@@ -213,6 +232,8 @@ Two things are required, and the second is the one usually missed:
 | An item is `Not applicable` | Record the scope and evidence that make the item inapplicable. |
 
 Items 1 and 2 must come first. Once an agent has read data that was left open or uncleaned, it has already read it, and taking the access away afterwards does not undo that.
+
+Item 10 is repeated whenever the model version changes or the model is fine-tuned, since a result for one version does not carry over to another.
 
 ---
 
