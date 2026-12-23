@@ -27,8 +27,6 @@ memory to generate the next response, then securely discarded.
 
 ## Why this is in scope
 
-A team migrating from the legacy API inherits a different default: `store: true` is not the old
-API's stateless-per-call behavior, so the migration itself needs the ALAF Model Routing and Data
-Retention item re-verified rather than assumed carried over. The new tools (computer use, remote
-MCP) also expand what the API can reach, so an access-control review written for the legacy API
-does not automatically cover them.
+A team migrating from the legacy API gets a different default: `store: true`, where the old API
+was stateless per call. This maps to the ALAF Model Routing and Data Retention item. The new tools
+(computer use, remote MCP) also expand what the API can reach.

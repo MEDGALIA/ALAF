@@ -19,7 +19,6 @@ deterministic and agentic steps.
 
 ## Why this is in scope
 
-This is the baseline reference for what defining and implementing an agent looks like in practice;
-the ALAF checklist items assume a reader already has this background. It carries no compliance
+It carries no compliance
 content and no checklist mapping of its own; it is included here as reference material for readers
 who need the underlying concept explained.

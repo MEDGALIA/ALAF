@@ -25,8 +25,4 @@ The access-control features (tokens, SSO, resource groups) map to the checklist'
 and Delegated Access item. The artifact-vetting feature, scanning a third-party model or dataset
 file before it is ever loaded, does not yet map to any ALAF checklist item. Every existing item
 covers an agent that is already running safely. No item covers agent model ingestion at runtime
-and whether the model data is safe to load. This is most relevant for an implementation that lets
-an agent autonomously choose and download a model checkpoint as part of handling a live task, a
-pattern seen more in research and benchmark-harness pipelines than in deployed consumer apps that
-simply call a fixed model's API.
-Treat it as a pre-deployment, implementation-time gate rather than a runtime agent control.
+and whether the model data is safe to load.

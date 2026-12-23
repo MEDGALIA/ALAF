@@ -8,9 +8,9 @@ Read-only scan. No cell in the workbook was modified. Findings are flagged, not 
 
 ### Knowledgebase
 
-- Total data rows: 29
+- Total data rows: 31
 - Empty rows: 0 (rows none)
-- Populated rows: 29
+- Populated rows: 31
 - Anomalous cells: 0
 
 ### Deprecated
@@ -38,9 +38,9 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Resource Type (`controlled_single`)
 
-- Vocabulary size: 14; distinct values in use: 10
+- Vocabulary size: 14; distinct values in use: 9
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Enterprise Control Interface`, `Github Code Repository`, `Inference Framework`, `Local Application Sandbox`
+- In `Vocabulary` but **never used**: `Enterprise Control Interface`, `Github Code Repository`, `Inference Framework`, `Local Application Sandbox`, `Scientific Literature`
 
 ### Agentic Features Covered (`controlled_multi`)
 
@@ -50,15 +50,15 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Topic Focus (`controlled_multi`)
 
-- Vocabulary size: 29; distinct values in use: 16
+- Vocabulary size: 29; distinct values in use: 17
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Data architecture, analysis and design`, `Data curation and archival`, `Data identity and mapping`, `Data integration and warehousing`, `Data quality management`, `Data rescue`, `Evaluation`, `Explainable and Interpretable`, `FAIR data`, `Fair (harmful bias managed)`, `Model selection`, `Privacy-Enhanced`, `Safe`
+- In `Vocabulary` but **never used**: `Data architecture, analysis and design`, `Data curation and archival`, `Data identity and mapping`, `Data integration and warehousing`, `Data quality management`, `Data rescue`, `Evaluation`, `Explainable and Interpretable`, `FAIR data`, `Fair (harmful bias managed)`, `Model selection`, `Safe`
 
 ### ALAF Checklist Mapping (`controlled_multi`)
 
-- Vocabulary size: 9; distinct values in use: 8
+- Vocabulary size: 9; distinct values in use: 9
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Deidentify Data`
+- In `Vocabulary` but **never used**: none
 
 ### Maturity Level (`controlled_single`)
 
@@ -95,7 +95,6 @@ Populated rows with an empty controlled-vocabulary cell.
 - row 11: `f51ea180` is missing `ALAF Checklist Mapping`
 - row 12: `4ccfda21` is missing `ALAF Checklist Mapping`
 - row 13: `2e24be4d` is missing `ALAF Checklist Mapping`
-- row 23: `5f3954c2` is missing `ALAF Checklist Mapping`
 
 **Deprecated**
 - row 2: `805047b4` is missing `ALAF Checklist Mapping`
@@ -172,3 +171,5 @@ Term pairs where one term's words are a subset of the other's. These were left a
 Source: `data/alaf/ALAF_CHECKLIST.md` (9 items, 9 vocabulary terms)
 
 In sync: every checklist item has a term and every term has an item.
+
+Every mapped row is linked back from its checklist item.

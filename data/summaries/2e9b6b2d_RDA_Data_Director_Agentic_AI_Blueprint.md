@@ -7,7 +7,7 @@ summarized_by: Claude Sonnet 5; Patricia Buendia
 reviewed_by: "@pbuendia"
 ---
 
-This RDA-Microsoft community specification (v1.0, dated August 2026, with the endorsed edition published on 3 September 2026) defines the Data Director, an agentic AI tool that helps researchers prepare and deposit FAIR-aligned research data. This summary covers only what is relevant to ALAF's scope: evaluating agentic system architecture and implementations used on scientific research data. It does not write policy, so the FAIR/CARE substantive content, RDA governance mechanics, and operational/business guidance are skipped. The architecture principles, non-functional requirements, and evaluation framework are the parts directly reusable as evaluation criteria.
+This RDA-Microsoft community specification (v1.0, dated August 2026, with the endorsed edition published on 3 September 2026) defines the Data Director, an agentic AI tool that helps researchers prepare and deposit FAIR-aligned research data. This summary covers only what is relevant to ALAF's scope: evaluating agentic system architecture and implementations used on scientific research data. It does not write policy, so the FAIR/CARE substantive content, RDA governance mechanics, and operational/business guidance are skipped.
 
 ## Architecture principles relevant to evaluating an agentic system
 
@@ -22,7 +22,7 @@ Of the Blueprint's 14 principles, these map directly onto system-architecture ev
 
 ## Non-functional requirements usable as evaluation criteria
 
-Section 7.2 defines measurable quality standards, several of which are directly applicable to assessing any agentic system touching research data, not just this one:
+Section 7.2 defines measurable quality standards, including:
 
 - **C1 Security / C4 Sovereignty**: requires encryption, role-based audit access, and jurisdiction-constrained storage and processing.
 - **C2 Privacy**: the agent's role is to detect and flag potential identifiers and pause the workflow, not to anonymize or deidentify autonomously. Anonymization remains a human, context-specific decision.
@@ -32,7 +32,7 @@ Section 7.2 defines measurable quality standards, several of which are directly 
 
 ## Reference architecture
 
-Section 9 lays out a layered architecture (presentation, application, AI, data, platform/integration) with named agent roles: Planning, Linking, Metadata, Repository, Provenance, and Validation agents, each with a defined scope. The platform layer names a dedicated Identity Management component, the authentication/authorization backbone for users, services and agents, a concrete architectural answer to C13's agent-identity requirement. This is a worked example of decomposing an agentic system into auditable components, useful when assessing other VT Radar entries' architecture diagrams.
+Section 9 lays out a layered architecture (presentation, application, AI, data, platform/integration) with named agent roles: Planning, Linking, Metadata, Repository, Provenance, and Validation agents, each with a defined scope. The platform layer names a dedicated Identity Management component, the authentication/authorization backbone for users, services and agents.
 
 ## Why this resource carries its three checklist tags
 
@@ -42,10 +42,10 @@ Section 9 lays out a layered architecture (presentation, application, AI, data, 
 
 ## Evaluation framework and its caveats
 
-Section 10 is the most directly reusable part for ALAF's own evaluation practice. Two points carry over directly:
+Section 10 makes two points about evaluation:
 
 1. **Schema compliance does not confirm semantic correctness.** A metadata record can validate against a schema while still being factually wrong. The Blueprint has no benchmark yet for catching this beyond cross-source consistency checks (flagging when a generated field contradicts its source record).
-2. Each requirement is explicitly marked as either measurable now (testable through automated checks, audits, or load testing) or not yet measurable, with the gap attributed either to missing tooling/benchmarks or to needing direct human/stakeholder input. This measurable/not-yet-measurable split is a reusable pattern for writing evaluation criteria into other VT Radar entries describing agentic tools.
+2. Each requirement is explicitly marked as either measurable now (testable through automated checks, audits, or load testing) or not yet measurable, with the gap attributed either to missing tooling/benchmarks or to needing direct human/stakeholder input.
 
 ## What this resource does not do
 

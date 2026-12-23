@@ -56,3 +56,4 @@ When several pages report the same finding, add one row for the highest-rated pr
 - [ ] Confirmed it passes the scope test above.
 - [ ] Confirmed it does not heavily overlap with an existing entry.
 - [ ] Picked a Source Class and Regional Applicability, and answered the four trust questions.
+- [ ] For each ALAF Checklist item you mapped, added the resource's link to that item's VT Radar resources line in `data/alaf/ALAF_CHECKLIST.md`. Otherwise the `checklist-drift` check turns red on the pull request.
