@@ -4,7 +4,7 @@ resource_name: HHS Guidance on HIPAA and Cloud Computing
 url: https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html
 summarized_date: 2026-12-23
 summarized_by: Claude Opus 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## A cloud service that holds PHI is a HIPAA business associate

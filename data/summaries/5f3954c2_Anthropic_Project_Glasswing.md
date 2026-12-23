@@ -4,7 +4,7 @@ resource_name: Anthropic Project Glasswing
 url: https://www.anthropic.com/glasswing
 summarized_date: 2026-12-23
 summarized_by: Claude Opus 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## An AI model that finds vulnerabilities faster than they can be patched

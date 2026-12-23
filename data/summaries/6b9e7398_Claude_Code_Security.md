@@ -4,7 +4,7 @@ resource_name: Claude Code Security
 url: https://code.claude.com/docs/en/security
 summarized_date: 2026-12-23
 summarized_by: Claude Opus 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Auto mode is the default starting mode

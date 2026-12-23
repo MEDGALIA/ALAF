@@ -4,7 +4,7 @@ resource_name: OWASP LLM09:2026 Vector and Embedding Weaknesses
 url: https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/
 summarized_date: 2026-12-23
 summarized_by: Claude Opus 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## The embedding layer is part of the trust boundary
