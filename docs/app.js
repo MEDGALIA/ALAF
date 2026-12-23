@@ -48,7 +48,7 @@ const state = {
   canWrite: false,
   // Knowledgebase is the sheet curators work in, so it is the default scope
   // rather than an unfiltered mix of all three. (#36)
-  filters: { search: "", sheet: DEFAULT_SHEET, type: "", sourceClass: "", trust: "", maturity: "", needsVerification: false, hasSummary: false },
+  filters: { search: "", sheet: DEFAULT_SHEET, type: "", sourceClass: "", trust: "", region: "", maturity: "", needsVerification: false },
   sort: { key: "resource_name", dir: "asc" },
 };
 
@@ -221,16 +221,17 @@ function allRows() {
 }
 
 function visibleRows() {
-  const { search, sheet, type, sourceClass, trust, maturity, needsVerification, hasSummary: summaryOnly } = state.filters;
+  const { search, sheet, type, sourceClass, trust, region, maturity, needsVerification } = state.filters;
   const needle = search.trim().toLowerCase();
   let rows = allRows().filter(({ sheetName, record }) => {
     if (sheet && sheetName !== sheet) return false;
     if (type && record.resource_type !== type) return false;
     if (sourceClass && record.source_class !== sourceClass) return false;
     if (trust && record.trust_rating !== trust) return false;
+    // A row can name several regions, so match any of them.
+    if (region && !termList(record.regional_applicability, regionField().separator || ";").includes(region)) return false;
     if (maturity && record.maturity_level !== maturity) return false;
     if (needsVerification && verificationStatus(record).level === "verified") return false;
-    if (summaryOnly && !hasSummary(record.id)) return false;
     if (!needle) return true;
     return `${record.resource_name ?? ""} ${record.url ?? ""} ${record.source_organization ?? ""}`
       .toLowerCase()
@@ -256,15 +257,22 @@ function trustRank() {
   };
 }
 
+function regionField() {
+  return state.dictionary?.columns.find((c) => c.key === "regional_applicability") ?? { terms: [] };
+}
+
 function buildFilterOptions() {
   const types = new Set();
   const maturities = new Set();
   const classes = new Set();
   const trusts = new Set();
+  const regions = new Set();
+  const sep = regionField().separator || ";";
   for (const { record } of allRows()) {
     if (record.resource_type) types.add(record.resource_type);
     if (record.source_class) classes.add(record.source_class);
     if (record.trust_rating) trusts.add(record.trust_rating);
+    for (const r of termList(record.regional_applicability, sep)) regions.add(r);
     if (record.maturity_level) maturities.add(record.maturity_level);
   }
   fillSelect($("#filter-sheet"), Object.keys(SHEETS).map((s) => [s, SHEET_LABELS[s]]), "All sheets");
@@ -273,7 +281,11 @@ function buildFilterOptions() {
   fillSelect($("#filter-source-class"), [...classes].sort().map((c) => [c, c]), "All source classes");
   const rank = trustRank();
   fillSelect($("#filter-trust"), [...trusts].sort((a, b) => rank(a) - rank(b)).map((t) => [t, t]), "All ratings");
-  fillSelect($("#filter-maturity"), [...maturities].sort().map((m) => [m, m]), "All maturity levels");
+  // Dictionary order, so Global comes first.
+  const order = regionField().terms.map((t) => t.name);
+  const regionRank = (r) => (order.includes(r) ? order.indexOf(r) : order.length);
+  fillSelect($("#filter-region"), [...regions].sort((a, b) => regionRank(a) - regionRank(b)).map((r) => [r, r]), "All regions");
+  fillSelect($("#filter-maturity"), [...maturities].sort().map((m) => [m, m]), "All levels");
 }
 
 function fillSelect(el, pairs, allLabel) {
@@ -651,8 +663,11 @@ function stageSummary(record, sheetName, body) {
 
 function renderField(field, value) {
   const id = `f-${field.key}`;
+  // Definitions sit behind an info toggle so the form reads short. <details>, not
+  // <button>, because the read-only drawer disables its fieldset's buttons.
   const hint = field.description
-    ? `<p class="field__hint" id="${id}-hint">${escapeHtml(field.description)}</p>`
+    ? `<details class="field__info"><summary aria-label="What is ${escapeHtml(field.name)}?">i</summary>
+         <p class="field__tip" id="${id}-hint">${escapeHtml(field.description)}</p></details>`
     : "";
   const describedBy = field.description ? ` aria-describedby="${id}-hint"` : "";
 
@@ -1077,6 +1092,10 @@ function wireControls() {
     state.filters.trust = e.target.value;
     renderTable();
   });
+  $("#filter-region").addEventListener("change", (e) => {
+    state.filters.region = e.target.value;
+    renderTable();
+  });
   $("#filter-maturity").addEventListener("change", (e) => {
     state.filters.maturity = e.target.value;
     renderTable();
@@ -1085,20 +1104,16 @@ function wireControls() {
     state.filters.needsVerification = e.target.checked;
     renderTable();
   });
-  $("#filter-has-summary").addEventListener("change", (e) => {
-    state.filters.hasSummary = e.target.checked;
-    renderTable();
-  });
   $("#filters-reset").addEventListener("click", () => {
-    state.filters = { search: "", sheet: DEFAULT_SHEET, type: "", sourceClass: "", trust: "", maturity: "", needsVerification: false, hasSummary: false };
+    state.filters = { search: "", sheet: DEFAULT_SHEET, type: "", sourceClass: "", trust: "", region: "", maturity: "", needsVerification: false };
     $("#search").value = "";
     $("#filter-sheet").value = DEFAULT_SHEET;
     $("#filter-type").value = "";
     $("#filter-source-class").value = "";
     $("#filter-trust").value = "";
+    $("#filter-region").value = "";
     $("#filter-maturity").value = "";
     $("#filter-needs-verification").checked = false;
-    $("#filter-has-summary").checked = false;
     renderTable();
   });
   $("#overlay").addEventListener("click", closeDrawer);

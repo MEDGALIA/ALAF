@@ -19,7 +19,7 @@ Before editing, see [VT_RADAR_Contributing.md](VT_RADAR_Contributing.md) for sco
 Open https://medgalia.github.io/ALAF/. The table opens on the `Knowledgebase` sheet.
 
 - **Search** matches resource name, URL and organization.
-- **Filters** narrow by sheet, type and maturity. `Needs verification` shows rows that are unverified or over a year old. `Has summary` shows rows that have a written summary.
+- **Filters** narrow by sheet, type, source class, trust rating, regional applicability and maturity. `Needs verification` shows rows that are unverified or over a year old.
 - Each row shows **Verified**, **Stale** or **Unverified**, with who verified it and when.
 - Click a resource name to see all its fields. Click the blue **Summary** badge to open its summary directly.
 - **ALAF Checklist** in the header opens the readiness checklist. The boxes are a template to copy, not a form to fill in here.
@@ -106,14 +106,14 @@ Work in the `Pending review` panel on the site, or on github.com.
 
 Within about a minute a commit from `vt-radar-verification-bot` lands on `main` and writes:
 
-- `Verified By` and `Last Verified` on rows that changed and had no verification, using your handle and the date you approved.
+- `Verified By` and `Last Verified` on every row that changed, using your handle and the date you approved. An older stamp is replaced, since it does not cover the new content. A column added by the pull request does not count as a change.
 - `reviewed_by` in the front matter of any summary file the pull request changed.
 
 The bot also comments on the pull request saying what it stamped.
 
 **You cannot approve your own pull request.** GitHub blocks this for everyone, including admins. Another curator has to review it.
 
-**Bulk or mechanical edits:** if you did not check the resources row by row, add the **`no-verify`** label before merging and nothing will be stamped.
+**Bulk or mechanical edits:** if you did not check the resources row by row, add the **`no-verify`** label before merging. The changed rows are then cleared to Unverified instead of stamped.
 
 ## Alternative route: upload the spreadsheet
 

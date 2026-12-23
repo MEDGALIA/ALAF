@@ -189,7 +189,7 @@ Target Sheet is `gdrive_file_id` in `.github/RADAR-CONFIG`, not a secret; access
 .\.venv\Scripts\python src\scripts\serve_ui_locally.py --build --serve --port 8123
 ```
 
-Serves the curator UI against the working tree instead of GitHub, so a data file can be exercised before it exists on `main`. Copies `docs/` to `.local-ui/` (gitignored), rewrites `RAW_BASE` in the copy's `config.js` to the local server, and places `data/json`, `data/summaries` and `data/alaf` under a `main/` folder so the raw URL shape still matches.
+Serves the curator UI against the working tree instead of GitHub, so a data file can be exercised before it exists on `main`. Copies `docs/` to `.local-ui/` (gitignored), rewrites `RAW_BASE` in the copy's `config.js` to the local server, and places `data/json`, `data/summaries` and `data/alaf` under a `main/` folder so the raw URL shape still matches. It also replaces the copy's GitHub directory listing with a local one, so a summary added in the branch shows its badge.
 
 **Arguments**
 
@@ -207,12 +207,13 @@ Writes still target the real `api.github.com`, so use it for read and render che
 .\.venv\Scripts\python src\tests\run_all.py
 ```
 
-Three suites, no dependencies beyond Python and Node, no network and no browser. Run them after changing `docs/markdown.js`, `stamp_verification.py`, or anything under `data/summaries/` and `data/alaf/`.
+Five suites, no dependencies beyond Python and Node, no network and no browser. Run them after changing `docs/markdown.js`, `stamp_verification.py`, or anything under `data/summaries/` and `data/alaf/`.
 
 | Suite | Covers |
 |---|---|
 | `test_front_matter_yaml.py` | Front matter in `data/summaries/` and `data/alaf/` parses as YAML. GitHub renders it as a table and shows a parse error instead of the file when it does not, and `@` cannot start a plain YAML scalar, so handles are quoted |
 | `test_stamp_markdown.py` | `stamp_markdown` stamps a changed file with a blank `reviewed_by`, skips an unchanged one, never overwrites an existing reviewer, and leaves the body alone |
+| `test_stamp_rows.py` | Row stamping replaces an older stamp on a changed row, leaves unchanged rows and rows with only an added column alone, and `--clear` blanks changed rows in the JSON and xlsx |
 | `test_markdown_render.mjs` | The checklist renders through `markdown.js` with its task boxes, tables, rules, heading ids, anchors and escapes intact, and no script tags or `javascript:` URLs |
 | `test_summary_render.mjs` | Every file in `data/summaries/` still renders, so a change made for the checklist cannot break summaries |
 

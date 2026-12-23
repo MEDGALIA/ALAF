@@ -82,7 +82,7 @@ Reads come from `raw.githubusercontent.com` and writes go to `api.github.com`, s
 
 `DEFAULT_BRANCH` in `config.js` is `main`, so the UI reads `main` no matter which branch you are on or which branch Pages serves. A file added on a branch is invisible until it merges, and the request 404s.
 
-`src/scripts/serve_ui_locally.py` copies `docs/` to `.local-ui/` (gitignored), repoints `RAW_BASE` at localhost, and stages `data/json`, `data/summaries` and `data/alaf` from the working tree under a `main/` folder so the raw URL shape still matches.
+`src/scripts/serve_ui_locally.py` copies `docs/` to `.local-ui/` (gitignored), repoints `RAW_BASE` at localhost, and stages `data/json`, `data/summaries` and `data/alaf` from the working tree under a `main/` folder so the raw URL shape still matches. It also replaces the copy's GitHub directory listing with a local one, so a summary added in the branch shows its badge.
 
 1. From the repository root, build and serve:
 

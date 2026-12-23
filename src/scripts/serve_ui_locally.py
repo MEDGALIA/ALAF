@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import functools
 import http.server
+import json
 import os
 import re
 import shutil
@@ -47,6 +48,33 @@ def build(port: int) -> Path:
         src = REPO / rel
         if src.is_dir():
             shutil.copytree(src, OUT / REF / rel)
+
+    # listDirectory asks the GitHub API, which only knows main, so files added
+    # in this branch (e.g. new summaries) would not show. Serve a local listing
+    # in the API's shape instead.
+    api = OUT / "github-api.js"
+    text = api.read_text(encoding="utf-8")
+    patched, count = re.subn(
+        r"(export async function listDirectory\(path, ref\) \{\n).*?\n\}",
+        r"\1  const res = await fetch(`${RAW_BASE}/_listings/${ref}/${path}.json`);\n"
+        r'  if (!res.ok) throw new ApiError(describe(res.status, "", path), res.status, path);\n'
+        r"  return res.json();\n}",
+        text,
+        flags=re.S,
+    )
+    if count != 1:
+        raise SystemExit("listDirectory not found in docs/github-api.js, update this script")
+    api.write_text(patched, encoding="utf-8", newline="\n")
+    for rel in DATA_PATHS:
+        src = REPO / rel
+        if src.is_dir():
+            listing = OUT / "_listings" / REF / f"{rel}.json"
+            listing.parent.mkdir(parents=True, exist_ok=True)
+            entries = [
+                {"name": p.name, "type": "file" if p.is_file() else "dir"}
+                for p in sorted(src.iterdir())
+            ]
+            listing.write_text(json.dumps(entries), encoding="utf-8", newline="\n")
     return OUT
 
 

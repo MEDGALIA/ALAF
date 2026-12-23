@@ -7,12 +7,15 @@ Writes directly into a checkout of `main`. The caller authenticates as the
 `bypass_pull_request_allowances`. The built-in Actions app cannot be granted
 that, only a self-created GitHub App can. (PR #20)
 
-Only rows whose content actually changed in this PR, and whose verification
-is currently blank, get stamped.
+Every row that is new or whose existing fields changed in this PR gets
+stamped, replacing any older stamp, because an earlier verification does not
+cover the new content. A column added by the PR is not an edit. With
+--clear (the PR carries the `no-verify` label) those rows are cleared to
+unverified instead.
 
 Usage:
     python stamp_verification.py --base-dir DIR --write-dir DIR --xlsx PATH
-        --repo owner/repo --pr-number N
+        --repo owner/repo --pr-number N [--clear]
 """
 
 from __future__ import annotations
@@ -46,14 +49,20 @@ def find_changed_row_ids(base_dir: Path, head_dir: Path) -> set[str]:
     """IDs whose substantive content differs between base and head.
 
     New rows count as changed. Verification-only edits do not, because
-    content_hash() excludes verified_by/last_verified.
+    content_hash() excludes verified_by/last_verified. Neither do columns the
+    PR adds: only fields the row already had are compared, so a schema change
+    does not restamp every row.
     """
     base = _load_records(base_dir)
     head = _load_records(head_dir)
     changed = set()
     for row_id, (_sheet, rec) in head.items():
         base_entry = base.get(row_id)
-        if base_entry is None or content_hash(base_entry[1]) != content_hash(rec):
+        if base_entry is None:
+            changed.add(row_id)
+            continue
+        old = base_entry[1]
+        if content_hash(old) != content_hash({k: rec.get(k) for k in old}):
             changed.add(row_id)
     return changed
 
@@ -73,7 +82,7 @@ def approving_review(repo: str, pr_number: int) -> tuple[str, str] | None:
 
 
 def apply_json_stamps(write_dir: Path, row_ids: set[str], approver: str, approved_date: str) -> set[str]:
-    """Stamp qualifying rows in data/json/*.json; return the IDs actually stamped."""
+    """Write the stamp on these rows in data/json/*.json, blank to clear; return the IDs whose stamp changed."""
     stamped = set()
     for path in write_dir.glob("*.json"):
         if path.stem == "dictionary":
@@ -83,7 +92,9 @@ def apply_json_stamps(write_dir: Path, row_ids: set[str], approver: str, approve
             continue
         changed = False
         for r in data.get("records", []):
-            if r.get("id") in row_ids and not r.get("verified_by") and not r.get("last_verified"):
+            if r.get("id") not in row_ids:
+                continue
+            if (r.get("verified_by", ""), r.get("last_verified", "")) != (approver, approved_date):
                 r["verified_by"] = approver
                 r["last_verified"] = approved_date
                 stamped.add(r["id"])
@@ -99,7 +110,8 @@ def apply_xlsx_stamps(xlsx_path: Path, row_ids: set[str], approver: str, approve
     import openpyxl
 
     wb = openpyxl.load_workbook(xlsx_path)  # formulas preserved
-    approved_date_cell = datetime.date.fromisoformat(approved_date)
+    approved_date_cell = datetime.date.fromisoformat(approved_date) if approved_date else None
+    approver = approver or None
     for sheet_name in wb.sheetnames:
         ws = wb[sheet_name]
         headers = {c.value: c.column_letter for c in ws[1]}
@@ -150,7 +162,15 @@ def main() -> None:
     parser.add_argument("--base-summaries-dir", type=Path, help="data/summaries in the base worktree")
     parser.add_argument("--alaf-dir", type=Path, help="data/alaf inside the main checkout")
     parser.add_argument("--base-alaf-dir", type=Path, help="data/alaf in the base worktree")
+    parser.add_argument("--clear", action="store_true", help="no-verify label: clear changed rows instead of stamping")
     args = parser.parse_args()
+
+    if args.clear:
+        changed_ids = find_changed_row_ids(args.base_dir, args.write_dir)
+        cleared = apply_json_stamps(args.write_dir, changed_ids, "", "")
+        apply_xlsx_stamps(args.xlsx, cleared, "", "")
+        print(f"no-verify: cleared verification on {len(cleared)} changed row(s): {sorted(cleared)}")
+        return
 
     approval = approving_review(args.repo, args.pr_number)
     if approval is None:
@@ -175,7 +195,7 @@ def main() -> None:
 
     stamped = apply_json_stamps(args.write_dir, changed_ids, approver, approved_date)
     if not stamped:
-        print("Changed rows already had verification -- nothing to stamp.")
+        print("Changed rows already carry this approval -- nothing to stamp.")
         return
 
     apply_xlsx_stamps(args.xlsx, stamped, approver, approved_date)

@@ -7,7 +7,7 @@ summarized_by: Claude Sonnet 5.5
 reviewed_by:
 ---
 
-## Insecure between nodes, authenticated on only part of the API
+## Network isolation and API protection are left to the deployment
 
 The vLLM project's own security guide states that traffic between nodes (PyTorch Distributed, KV cache transfer, and tensor, pipeline and data parallel communication) is sent unencrypted and accepts connections from anywhere. Any multi-node deployment must therefore sit on an isolated network behind firewall rules, with only the API server's port reachable from outside. The guide also lists ports that bind more widely than expected: the PyTorch TCPStore listens on all interfaces by default, and the optional gRPC interface has no authentication, authorization or encryption.
 

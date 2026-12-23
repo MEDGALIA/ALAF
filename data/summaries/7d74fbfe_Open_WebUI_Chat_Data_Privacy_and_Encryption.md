@@ -7,7 +7,7 @@ summarized_by: Claude Sonnet 5.5
 reviewed_by:
 ---
 
-## The front end stores chats in plain text and trusts its admins
+## Encryption at rest and admin access are left to the deployment
 
 Open WebUI is a self-hosted chat front end that runs entirely offline and connects to Ollama, vLLM and other OpenAI-compatible servers, but also to cloud providers such as OpenAI and Anthropic. Its own privacy page states that chat titles are stored as plain text and chat content as plain JSON in the database, uploaded files are unencrypted, and document chunks are plain text in the vector store. Protection at rest has to come from the database or volume (PostgreSQL with encrypted volumes, TLS and encrypted backups). `WEBUI_SECRET_KEY` protects sessions, not chat data.
 

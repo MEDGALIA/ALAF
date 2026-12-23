@@ -27,12 +27,17 @@
   --s6: 32px;
   --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 4px 12px rgb(16 24 40 / 8%);
   --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* Tooltips invert the surface so they read as an overlay, not part of the form. */
+  --tip-bg: #2b3038;
+  --tip-text: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f1216;
     --surface: #171b21;
+    --tip-bg: #e7eaee;
+    --tip-text: #16191d;
     --surface-2: #1f242c;
     --border: #2d343e;
     --text: #e7eaee;
@@ -572,7 +577,7 @@ button.badge--summary:hover { filter: brightness(1.1); }
 
 body.drawer-open { overflow: hidden; }
 
-.group { border: 0; padding: 0; margin: 0 0 var(--s5); }
+.group { border: 0; padding: 0; margin: 0; }
 
 .group legend {
   padding: 0;
@@ -584,13 +589,31 @@ body.drawer-open { overflow: hidden; }
   color: var(--text-muted);
 }
 
-.field { margin-bottom: var(--s3); }
+.field { margin-bottom: var(--s3); position: relative; }
 
 .field__row { display: flex; gap: var(--s2); align-items: center; }
 .field__open { flex: none; text-decoration: none; }
 
-.field__label { display: block; font-weight: 600; margin-bottom: var(--s1); }
+.field__label { display: inline-block; font-weight: 600; margin-bottom: var(--s1); }
+/* Centred on the label text: top-aligned, nudged up 1px (measured in Chrome). */
+.field__info { display: inline-block; margin-left: var(--s1); vertical-align: top; margin-top: -1px; }
+.field__info summary {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; list-style: none;
+  border: 1px solid var(--border); border-radius: 50%;
+  background: var(--surface-2); color: var(--text-muted);
+  font: 700 0.72rem/1 var(--font); cursor: pointer;
+}
+.field__info summary::-webkit-details-marker { display: none; }
+.field__info summary:hover { color: var(--accent); border-color: var(--accent); }
+.field__info[open] summary { background: var(--tip-bg); color: var(--tip-text); border-color: var(--tip-bg); }
 .field__hint { margin: 0 0 var(--s1); font-size: 0.8rem; color: var(--text-muted); }
+.field__tip {
+  position: absolute; z-index: 5; left: 0; right: 0; top: 1.75rem;
+  margin: 0; padding: var(--s2) var(--s3);
+  background: var(--tip-bg); border-radius: var(--radius-sm);
+  box-shadow: var(--shadow); font-size: 0.8rem; color: var(--tip-text); font-style: normal;
+}
 .field__error { margin: var(--s1) 0 0; color: var(--danger); font-size: 0.85rem; }
 
 .chips {
