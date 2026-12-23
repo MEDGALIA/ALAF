@@ -4,7 +4,7 @@ resource_name: Tool Use with Claude (Messages API)
 url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
 summarized_date: 2026-12-23
 summarized_by: Claude Opus 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Where a tool call runs

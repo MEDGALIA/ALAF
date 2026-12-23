@@ -4,7 +4,7 @@ resource_name: Careful Adoption of Agentic AI
 url: https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai
 summarized_date: 2026-12-23
 summarized_by: Claude Opus 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Joint guidance from six cyber security agencies
