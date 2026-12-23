@@ -8,16 +8,16 @@ Read-only scan. No cell in the workbook was modified. Findings are flagged, not 
 
 ### Knowledgebase
 
-- Total data rows: 32
+- Total data rows: 31
 - Empty rows: 0 (rows none)
-- Populated rows: 32
+- Populated rows: 31
 - Anomalous cells: 0
 
 ### Deprecated
 
-- Total data rows: 2
+- Total data rows: 3
 - Empty rows: 0 (rows none)
-- Populated rows: 2
+- Populated rows: 3
 - Anomalous cells: 0
 
 ### SOTA Coding Agents Benchmarks
@@ -93,11 +93,11 @@ Populated rows with an empty controlled-vocabulary cell.
 - row 6: `d6d28dfa` is missing `ALAF Checklist Mapping`
 - row 8: `dbe3741e` is missing `ALAF Checklist Mapping`
 - row 12: `4ccfda21` is missing `ALAF Checklist Mapping`
-- row 13: `2e24be4d` is missing `ALAF Checklist Mapping`
 
 **Deprecated**
 - row 2: `805047b4` is missing `ALAF Checklist Mapping`
 - row 3: `bfda8877` is missing `ALAF Checklist Mapping`
+- row 4: `2e24be4d` is missing `ALAF Checklist Mapping`
 
 **SOTA Coding Agents Benchmarks**
 - row 2: `ba114fad` is missing `ALAF Checklist Mapping`

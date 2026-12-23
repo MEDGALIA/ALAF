@@ -91,6 +91,39 @@
         "Global"
       ],
       "_content_hash": "1813ad6d08fd0f06fdf1acdeacf0756541a8ca91e7fed4d234bea378b191b7f6"
+    },
+    {
+      "id": "2e24be4d",
+      "resource_name": "OpenAI Evaluations (Evals)",
+      "url": "https://developers.openai.com/api/docs/guides/evals",
+      "source_organization": "OpenAI",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
+      "version": "",
+      "publication_version_date": "",
+      "deprecation_date": "2026-11-30",
+      "resource_type": "Documentation",
+      "agentic_features_covered": [
+        "Evaluation / testing",
+        "Safety / guardrails"
+      ],
+      "topic_focus": [
+        "Security",
+        "Governance"
+      ],
+      "alaf_checklist_mapping": [],
+      "relevance_to_research_cyberinfrastructure": "Relevant for agent safety in research platforms",
+      "maturity_level": "Deprecated",
+      "notes_key_takeaways": "The OpenAI Evals API and dashboard shut down on November 30, 2026. OpenAI's migration guide recreates evaluations in Promptfoo.",
+      "discovery_date": "2026-04-01",
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "4156cd8818834c87aa44ca22112f1bc908bcbe98b52766594ea5a6d1a3651216"
     }
   ]
 }
