@@ -2,6 +2,7 @@ name: Checklist drift
 
 # The "ALAF Checklist Mapping" vocabulary terms are named after the checklist's
 # own headings, so renaming either side silently breaks the tagging. (#40)
+# It also fails when a row's mapped checklist item does not link back to the row.
 #
 # Not a required status check: reports red on the PR without blocking the merge.
 
@@ -10,7 +11,7 @@ on:
     paths:
       - "data/alaf/**"
       - "data/VANTAGE-Technology-Radar.xlsx"
-      - "data/json/dictionary.json"
+      - "data/json/**"
 
 permissions:
   contents: read

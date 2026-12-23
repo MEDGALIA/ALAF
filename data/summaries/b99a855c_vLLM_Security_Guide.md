@@ -22,4 +22,4 @@ The `--api-key` option protects only the `/v1`, `/v2`, `/inference` and `/cohere
 
 ## Why this is in scope
 
-vLLM is the shared-server tier of a self-hosted stack, serving a team or institution from a VPC or an on-premises cluster. Keeping prompts off third-party services only holds if the server itself cannot be reached or abused, and this guide is the primary source for how it can be. The API-key limits map to Service Identity and Delegated Access, and the media fetching, credential propagation and network-exposure findings map to Outbound Data Controls. It complements the Ollama and Open WebUI resources, see `7d74fbfe` for how the three fit together.
+vLLM is the shared-server tier of a self-hosted stack, serving a team or institution from a VPC or an on-premises cluster. The guide is the vLLM project's own account of how the server can be reached or abused. The API-key limits map to Service Identity and Delegated Access, and the media fetching, credential propagation and network-exposure findings map to Outbound Data Controls. It complements the Ollama and Open WebUI resources, see `7d74fbfe` for how the three fit together.

@@ -9,7 +9,8 @@ Never opens the xlsx in write mode and never modifies any cell. Reports:
     documented terms never used
   - ontology coverage: vocabulary terms not backed by a declared standard
   - review candidates: near-duplicate terms, reported rather than auto-merged
-  - checklist drift: mapping terms against the checklist's own headings
+  - checklist drift: mapping terms against the checklist's own headings, and
+    mapped rows that their checklist item does not link back to
 
 Nothing is corrected. Which columns get vocabulary checks is driven by the
 Dictionary tab's Value Type, so free-text columns are not reported as having
@@ -32,6 +33,7 @@ from radar_sync_common import (
     CONTROLLED_TYPES,
     METADATA_SHEETS,
     iter_header,
+    load_sheet_json,
     load_workbook_schema,
     row_is_empty,
     split_multi_value,
@@ -44,6 +46,9 @@ DEFAULT_OUT = Path("data/reports/workbook_analysis.md")
 # two drift apart silently when either side is edited. See find_checklist_drift.
 CHECKLIST_COLUMN = "ALAF Checklist Mapping"
 DEFAULT_CHECKLIST = Path("data/alaf/ALAF_CHECKLIST.md")
+# Rows are read from JSON, the source of truth: the PR's regenerated xlsx is
+# committed by a bot, which does not re-trigger this check.
+DEFAULT_JSON_DIR = Path("data/json")
 ONTOLOGY_STANDARD = "ALAF-CHECKLIST"
 
 NAME_LIKE_HEADERS = {"verified by", "source organization", "resource name"}
@@ -182,7 +187,28 @@ def find_missing_controlled(wb, schema: dict, data_sheets: list[str]) -> dict[st
     return missing
 
 
-def find_checklist_drift(schema: dict, checklist_path: Path) -> dict | None:
+def _norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+
+
+def find_missing_backlinks(checklist_text: str, json_dir: Path) -> list[tuple[str, str]]:
+    """(resource, item) pairs where a row maps to an item whose section never links the row's URL."""
+    sections = {}
+    for part in re.split(r"^##\s+", checklist_text, flags=re.MULTILINE)[1:]:
+        title, _, body = part.partition("\n")
+        sections[_norm(re.sub(r"^(?:\(\d+\)|\d+\.)\s*", "", title))] = body
+    missing = []
+    for path in sorted(json_dir.glob("*.json")):
+        for rec in (load_sheet_json(path) or {}).get("records", []):
+            for term in rec.get("alaf_checklist_mapping") or []:
+                # A term may be a shortened form of its heading, as in find_checklist_drift.
+                body = next((b for t, b in sections.items() if t.startswith(_norm(term))), None)
+                if body is not None and rec.get("url") and rec["url"] not in body:
+                    missing.append((rec["resource_name"].strip(), term))
+    return missing
+
+
+def find_checklist_drift(schema: dict, checklist_path: Path, json_dir: Path = DEFAULT_JSON_DIR) -> dict | None:
     """Compare ALAF Checklist Mapping terms against the checklist's own headings.
 
     The vocabulary terms are named after the checklist items, so the two
@@ -204,15 +230,10 @@ def find_checklist_drift(schema: dict, checklist_path: Path) -> dict | None:
         r"(?:\r?\n<!--\s*alaf-id:\s*(?P<id>[A-Za-z0-9_-]+)\s*-->)?",
         flags=re.MULTILINE,
     )
-    items = [
-        (m.group("title"), m.group("id"))
-        for m in heading_re.finditer(checklist_path.read_text(encoding="utf-8"))
-    ]
+    checklist_text = checklist_path.read_text(encoding="utf-8")
+    items = [(m.group("title"), m.group("id")) for m in heading_re.finditer(checklist_text)]
     headings = [title for title, _id in items]
     terms = [t["name"] for t in col["terms"]]
-
-    def norm(s: str) -> str:
-        return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
     unmatched_items = list(items)
     unmatched_terms = list(col["terms"])
@@ -240,12 +261,12 @@ def find_checklist_drift(schema: dict, checklist_path: Path) -> dict | None:
     # as drift; only a term that matches no heading at all has rotted.
     unmapped_items, shortened = [], []
     for title, _item_id in unmatched_items:
-        h = norm(title)
-        exact = next((t for t in unmatched_terms if norm(t["name"]) == h), None)
+        h = _norm(title)
+        exact = next((t for t in unmatched_terms if _norm(t["name"]) == h), None)
         if exact:
             unmatched_terms.remove(exact)
             continue
-        prefix = next((t for t in unmatched_terms if h.startswith(norm(t["name"]))), None)
+        prefix = next((t for t in unmatched_terms if h.startswith(_norm(t["name"]))), None)
         if prefix:
             unmatched_terms.remove(prefix)
             shortened.append((prefix["name"], title))
@@ -259,6 +280,7 @@ def find_checklist_drift(schema: dict, checklist_path: Path) -> dict | None:
         "unmapped_items": unmapped_items,            # checklist item with no term
         "orphan_terms": [t["name"] for t in unmatched_terms],  # term with no item
         "shortened": shortened,                      # (term, heading) deliberate short forms
+        "missing_backlinks": find_missing_backlinks(checklist_text, json_dir),  # (resource, item)
     }
 
 
@@ -446,6 +468,11 @@ def render_report(
                     "",
                 ]
                 L += [f"- {h}" for h in sorted(d["unmapped_items"])] + [""]
+        if d["missing_backlinks"]:
+            L += ["**Mapped rows the checklist item does not link back to** (add to its VT Radar resources line):", ""]
+            L += [f"- {r} -> {i}" for r, i in sorted(d["missing_backlinks"])] + [""]
+        else:
+            L += ["Every mapped row is linked back from its checklist item.", ""]
 
     return "\n".join(L).rstrip() + "\n"
 
@@ -487,14 +514,14 @@ def main() -> None:
 
 def report_drift_failure(drift: dict, checklist_path: Path) -> None:
     """Exit 1 naming each term and item that disagree, and how to fix it. (#40)"""
-    orphans, unmapped = drift["orphan_terms"], drift["unmapped_items"]
-    if not orphans and not unmapped:
+    orphans, unmapped, backlinks = drift["orphan_terms"], drift["unmapped_items"], drift["missing_backlinks"]
+    if not orphans and not unmapped and not backlinks:
         return
 
     lines = [
         "",
-        "CHECKLIST DRIFT: the 'ALAF Checklist Mapping' vocabulary and the checklist",
-        f"headings in {checklist_path.as_posix()} no longer agree.",
+        "CHECKLIST DRIFT: the 'ALAF Checklist Mapping' column and the checklist",
+        f"in {checklist_path.as_posix()} no longer agree.",
         "",
     ]
     if orphans:
@@ -519,6 +546,14 @@ def report_drift_failure(drift: dict, checklist_path: Path) -> None:
             "",
             "  Fix: add the term to the workbook's Vocabulary tab under",
             "  'ALAF Checklist Mapping', then re-run xlsx_to_json.py.",
+            "",
+        ]
+    if backlinks:
+        lines += ["Rows mapped to a checklist item that does not link back to them:"]
+        lines += [f"  - {r} -> {i}" for r, i in sorted(backlinks)]
+        lines += [
+            "",
+            "  Fix: add the row's link to that item's VT Radar resources line in the checklist.",
             "",
         ]
     lines.append(f"Full report: {DEFAULT_OUT.as_posix()}")

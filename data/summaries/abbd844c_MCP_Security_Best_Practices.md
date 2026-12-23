@@ -19,5 +19,4 @@ Clients must block private and reserved IP ranges and enforce HTTPS when followi
 
 This single page maps onto three ALAF checklist items at once: service identity and delegated
 access (confused deputy, token passthrough), outbound data controls (SSRF mitigations), and the
-human approval gate (local server consent before execution). It is the closest thing in the
-Knowledgebase to a dedicated MCP threat model, as opposed to a vendor's "what is MCP" overview.
+human approval gate (local server consent before execution).

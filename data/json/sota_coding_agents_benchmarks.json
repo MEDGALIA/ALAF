@@ -50,13 +50,13 @@
     },
     {
       "id": "4c170f7e",
-      "resource_name": "Papers with Code ",
+      "resource_name": "Papers with Code",
       "url": "https://paperswithcode.co/tasks/coding-agents",
       "source_organization": "Hugging Face",
       "last_verified": "2026-07-13",
       "verified_by": "Paty Buendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "2026-07-13",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Benchmark Collection",
@@ -72,7 +72,7 @@
       "regional_applicability": [
         "Global"
       ],
-      "_content_hash": "a80daa8df10d7439a2056adcafd719a59d0782444e4bf764a59a59cd3663daff"
+      "_content_hash": "704574f519601924006c34ccf20ef892af2aed0823122d45ccfb59547c853545"
     },
     {
       "id": "b9ed03e7",

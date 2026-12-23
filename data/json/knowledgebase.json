@@ -72,7 +72,7 @@
       "last_verified": "2026-12-08",
       "verified_by": "@pbuendia",
       "added_edited_by": "@pbuendia",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-23",
       "version": "1.0",
       "publication_version_date": "2026-09-03",
       "resource_type": "Specification",
@@ -89,7 +89,8 @@
         "Service Identity and Delegated Access",
         "Model Routing and Data Retention",
         "Outbound Data Controls",
-        "Human Approval Gate"
+        "Human Approval Gate",
+        "Provenance and Reversibility"
       ],
       "relevance_to_research_cyberinfrastructure": "Makes data outputs FAIR at the point of publication",
       "maturity_level": "Emerging",
@@ -100,7 +101,7 @@
       "regional_applicability": [
         "Global"
       ],
-      "_content_hash": "fc9efeaa522aa91ba02688f951876c746db55bdf83c33b0c2e3d57c6ae2e04ca"
+      "_content_hash": "1ca3608e7671b050e59ffd549b803a557f2f0e45f72d41a7e8d74e2289a1e703"
     },
     {
       "id": "161f1860",
@@ -435,13 +436,13 @@
     },
     {
       "id": "6b9e7398",
-      "resource_name": "Anthropic Security Safeguards",
+      "resource_name": "Claude Code Security",
       "url": "https://code.claude.com/docs/en/security",
       "source_organization": "Anthropic",
       "last_verified": "2026-11-30",
       "verified_by": "@patbuen1",
-      "added_edited_by": "Claude",
-      "last_updated": "2026-11-30",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Documentation",
@@ -454,19 +455,21 @@
         "Security"
       ],
       "alaf_checklist_mapping": [
+        "Model Routing and Data Retention",
         "Agent Manifesto",
-        "Model Routing and Data Retention"
+        "Service Identity and Delegated Access",
+        "Outbound Data Controls"
       ],
-      "relevance_to_research_cyberinfrastructure": "Useful for research governance teams",
+      "relevance_to_research_cyberinfrastructure": "Permission modes, sandboxing and credential handling of the Claude Code agent",
       "maturity_level": "Mature",
-      "notes_key_takeaways": "Strong alignment with institutional risk controls.",
+      "notes_key_takeaways": "Auto mode is the default starting mode",
       "discovery_date": "2026-04-01",
       "source_class": "Vendor or Open-Source Project",
       "trust_rating": "Medium",
       "regional_applicability": [
         "Global"
       ],
-      "_content_hash": "61a4f8d03ff7f7413237ecc548503e03bf44cc89501bd7c9247c57d3eaf57049"
+      "_content_hash": "0a0a3cb8ad1a559411a13df77dc74b1d228bd7e047cf045f04ed52e1ae69cdaf"
     },
     {
       "id": "69804f39",
@@ -685,48 +688,14 @@
       "_content_hash": "3d8409b6e4047ab0fd1952a4209b3b062878ab7bcc7e58f5fb8d3b9017d69f98"
     },
     {
-      "id": "b4b5a468",
-      "resource_name": "AI Engineering Blueprint for On-Premises RAG Systems",
-      "url": "https://arxiv.org/abs/2604.01395",
-      "source_organization": "arXiv (2604.01395)",
-      "last_verified": "2026-12-02",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Claude",
-      "last_updated": "",
-      "version": "",
-      "publication_version_date": "",
-      "resource_type": "Scientific Literature",
-      "agentic_features_covered": [
-        "Deployment patterns",
-        "Retrieval"
-      ],
-      "topic_focus": [
-        "Self-hosted AI",
-        "Infrastructure Security"
-      ],
-      "alaf_checklist_mapping": [
-        "Remediate Oversharing"
-      ],
-      "relevance_to_research_cyberinfrastructure": "High (Academic/industry validated system design blueprint)",
-      "maturity_level": "Emerging",
-      "notes_key_takeaways": "Moves past simple how-to guides into formal data isolation and local compliance frameworks. Capabilities: End-to-end local reference applications.",
-      "discovery_date": "2026-05-08",
-      "source_class": "Independent Research",
-      "trust_rating": "High",
-      "regional_applicability": [
-        "Global"
-      ],
-      "_content_hash": "6172bd9944bd5fa9ccead8077413971856b235f1840512ca79d937659ef09016"
-    },
-    {
       "id": "359b5ac8",
-      "resource_name": "Coalition for Secure AI (CoSAI) ",
+      "resource_name": "Coalition for Secure AI (CoSAI)",
       "url": "https://www.coalitionforsecureai.org/",
-      "source_organization": "Coalition for Secure AI (CoSAI) ",
+      "source_organization": "Coalition for Secure AI (CoSAI)",
       "last_verified": "2026-08-25",
       "verified_by": "@pbuendia",
-      "added_edited_by": "@biddyman11",
-      "last_updated": "2026-08-25",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Security Guidance & Resources",
@@ -750,7 +719,7 @@
       "regional_applicability": [
         "Global"
       ],
-      "_content_hash": "2dd95b19e0d35caa238c54b9766a50fc0044ad343302625bd88d2c4c9ba81639"
+      "_content_hash": "6881c50ae80bff8516c697b320e5fe8539f86bea1238088898d2dc3d5eb68fe7"
     },
     {
       "id": "5f3954c2",
@@ -759,8 +728,8 @@
       "source_organization": "Anthropic",
       "last_verified": "2026-06-09",
       "verified_by": "Paty Buendia",
-      "added_edited_by": "Paty Buendia",
-      "last_updated": "2026-06-09",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
       "version": "",
       "publication_version_date": "2026-04-07",
       "resource_type": "Security Guidance & Resources",
@@ -771,17 +740,19 @@
         "Infrastructure Security",
         "Security"
       ],
-      "alaf_checklist_mapping": [],
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access"
+      ],
       "relevance_to_research_cyberinfrastructure": "AI models that find high-severity vulnerabilities",
       "maturity_level": "Emerging",
-      "notes_key_takeaways": "See Claude Mythos Preview",
+      "notes_key_takeaways": "Mythos Preview found thousands of flaws",
       "discovery_date": "2026-04-07",
       "source_class": "Vendor or Open-Source Project",
       "trust_rating": "Medium",
       "regional_applicability": [
         "Global"
       ],
-      "_content_hash": "114e60ed6a416bae90e75f2cc7c98a808d8e129fc32938af5b7ba34b27aabe3c"
+      "_content_hash": "7c53501c1ddadd1fa881ea2ef77857a3c3c9f9f3e2b5f71fde32a9bc1544dc54"
     },
     {
       "id": "1c277820",
@@ -899,8 +870,8 @@
       "source_organization": "NIST",
       "last_verified": "2026-12-01",
       "verified_by": "@patbuen1",
-      "added_edited_by": "Claude",
-      "last_updated": "2026-11-30",
+      "added_edited_by": "@pbuendia",
+      "last_updated": "2026-12-23",
       "version": "",
       "publication_version_date": "",
       "resource_type": "Governance Guidance",
@@ -920,7 +891,7 @@
         "Provenance and Reversibility",
         "Outbound Data Controls"
       ],
-      "relevance_to_research_cyberinfrastructure": "Focuses on 4 functions: Govern, Map, Measure, Manage. The Playbook is the companion document. NIST AI RMF 1.0 is used in this project's own vocabulary ",
+      "relevance_to_research_cyberinfrastructure": "Focuses on 4 functions: Govern, Map, Measure, Manage. The Playbook is the companion document. NIST AI RMF 1.0 is used in this project's own vocabulary",
       "maturity_level": "Mature",
       "notes_key_takeaways": "Companion to NIST AI RMF 1.0. Voluntary, free, and organised around Govern, Map, Measure and Manage, with suggested actions and references per outcome. Organisations take as many or as few suggestions as apply.",
       "discovery_date": "2026-08-31",
@@ -929,7 +900,7 @@
       "regional_applicability": [
         "United States"
       ],
-      "_content_hash": "6bdc9722e6abb248a585e5e83ad7013a6381cc888d1ad680f3efbd6e9def9ed3"
+      "_content_hash": "3fab61f3579305d152476d1344fd88c795efd804550cea6ffe8aa4fd973b1edc"
     },
     {
       "id": "419f37d3",
@@ -1035,6 +1006,113 @@
         "Global"
       ],
       "_content_hash": "1b520c91ca9aaf00f06f6f6ec79927b06d52e626ee1b5d4bb3ae6dd236b40d00"
+    },
+    {
+      "id": "ac34d6c7",
+      "resource_name": "HHS Guidance on HIPAA and Cloud Computing",
+      "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+      "source_organization": "U.S. Department of Health and Human Services, Office for Civil Rights (OCR)",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-23",
+      "version": "",
+      "publication_version_date": "2016-10-07",
+      "resource_type": "Governance Guidance",
+      "agentic_features_covered": [
+        "Governance",
+        "Risk Controls"
+      ],
+      "topic_focus": [
+        "Data governance",
+        "Data Protection",
+        "Privacy-Enhanced"
+      ],
+      "alaf_checklist_mapping": [
+        "Model Routing and Data Retention"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Primary source for when a cloud or hosted AI service that handles PHI is a HIPAA business associate and needs a business associate agreement",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "A cloud service provider that creates, receives, maintains or transmits ePHI is a business associate and needs a BAA, even if it stores only encrypted data without the key. The conduit exception covers transmission only. Encryption alone does not meet the Security Rule. Detail in the summary.",
+      "discovery_date": "2026-12-23",
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "United States"
+      ],
+      "_content_hash": "e53f8c8933558c3bc213c2ae52d47c821eb47beea54395393c0fc720e266b132"
+    },
+    {
+      "id": "8585cfb4",
+      "resource_name": "Presidio",
+      "url": "https://presidio.dataprivacystack.org/",
+      "source_organization": "Data Privacy Stack",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-23",
+      "version": "",
+      "publication_version_date": "",
+      "resource_type": "Documentation",
+      "agentic_features_covered": [
+        "Safety / guardrails",
+        "Risk Controls"
+      ],
+      "topic_focus": [
+        "Data Protection",
+        "Privacy-Enhanced",
+        "Data governance"
+      ],
+      "alaf_checklist_mapping": [
+        "Deidentify Data",
+        "Runtime PII Screening"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Open-source PII detection and de-identification that runs self-hosted, for cleaning data before agents reach it and screening each new source at run time",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "The Analyzer only detects PII and returns entity type, position and confidence score; the separate Anonymizer redacts, replaces, masks, hashes or encrypts it. Runs as a Python library, HTTP service or Docker image. No guarantee it finds all PII. Detail in the summary.",
+      "discovery_date": "2026-12-23",
+      "source_class": "Vendor or Open-Source Project",
+      "trust_rating": "Medium",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "69a382b5e8122efe42b777ec2402e34568e2f64147754b41869abdec1b04752d"
+    },
+    {
+      "id": "ca64d197",
+      "resource_name": "OWASP LLM09:2026 Vector and Embedding Weaknesses",
+      "url": "https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/",
+      "source_organization": "OWASP GenAI Security Project",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-23",
+      "version": "2026",
+      "publication_version_date": "2026-09-02",
+      "resource_type": "Security Guidance & Resources",
+      "agentic_features_covered": [
+        "Retrieval",
+        "Risk Controls"
+      ],
+      "topic_focus": [
+        "Security",
+        "Data Protection",
+        "Data governance"
+      ],
+      "alaf_checklist_mapping": [
+        "Remediate Oversharing",
+        "Service Identity and Delegated Access"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Current guidance for keeping retrieval, agent memory and semantic caches from showing users data they are not allowed to see",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "Covers any system that embeds content and uses similarity search, including RAG, agent memory and semantic caches. Enforce tenant scope inside the index query, not as a post-retrieval filter; use chunk-level access control; treat embeddings as sensitive as the source documents. Detail in the summary.",
+      "discovery_date": "2026-12-23",
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "b36e6b5f53fd38f6f2a77826090983b1c976cde6e3b6a6894b412ad39375fb33"
     }
   ]
 }

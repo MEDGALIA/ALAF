@@ -151,7 +151,7 @@ Read-only analysis of the workbook, never opens it in write mode, and asserts th
 - `--xlsx PATH`: workbook to scan (default: `data/VANTAGE-Technology-Radar.xlsx`)
 - `--out PATH`: Markdown report destination (default: `data/reports/workbook_analysis.md`)
 - `--checklist PATH`: readiness checklist to compare against (default: `data/alaf/ALAF_CHECKLIST.md`)
-- `--fail-on-drift`: exit 1 if the checklist headings and the mapping vocabulary disagree, naming each term and heading plus the fix. Used by `checklist-drift.yml` on pull requests touching `data/alaf/**`, the workbook or `dictionary.json`. The report is still written first.
+- `--fail-on-drift`: exit 1 if the checklist headings and the mapping vocabulary disagree, or a mapped row is not linked back, naming each case plus the fix. Used by `checklist-drift.yml` on pull requests touching `data/alaf/**`, the workbook or `data/json/**`. The report is still written first.
 
 **What it reports**
 
@@ -161,7 +161,7 @@ Read-only analysis of the workbook, never opens it in write mode, and asserts th
 - **Missing controlled values**: populated rows with an empty controlled-vocabulary cell, which is usually an oversight rather than a deliberate "not applicable".
 - **Ontology coverage**: which vocabulary terms are backed by a declared standard and which aren't.
 - **Review candidates**: near-duplicate term pairs (one term's words a subset of another's, e.g. `Retrieval` vs `Retrieval Agents`). Not auto-merged.
-- **Checklist drift**: `ALAF Checklist Mapping` terms against the checklist's own `##` headings. Headings may be numbered `## 1. Title` or `## (1) Title`.
+- **Checklist drift**: `ALAF Checklist Mapping` terms against the checklist's own `##` headings. Headings may be numbered `## 1. Title` or `## (1) Title`. Also, every row (read from `data/json/`) must have its URL linked in each checklist item it maps to, usually on its VT Radar resources line.
 
 The script is report-only. No corrected value is ever suggested or written.
 
@@ -207,13 +207,14 @@ Writes still target the real `api.github.com`, so use it for read and render che
 .\.venv\Scripts\python src\tests\run_all.py
 ```
 
-Five suites, no dependencies beyond Python and Node, no network and no browser. Run them after changing `docs/markdown.js`, `stamp_verification.py`, or anything under `data/summaries/` and `data/alaf/`.
+Six suites, no dependencies beyond Python and Node, no network and no browser. Run them after changing `docs/markdown.js`, `stamp_verification.py`, `tech_radar_analysis.py`, or anything under `data/summaries/` and `data/alaf/`.
 
 | Suite | Covers |
 |---|---|
 | `test_front_matter_yaml.py` | Front matter in `data/summaries/` and `data/alaf/` parses as YAML. GitHub renders it as a table and shows a parse error instead of the file when it does not, and `@` cannot start a plain YAML scalar, so handles are quoted |
 | `test_stamp_markdown.py` | `stamp_markdown` stamps a changed file with a blank `reviewed_by`, skips an unchanged one, never overwrites an existing reviewer, and leaves the body alone |
 | `test_stamp_rows.py` | Row stamping replaces an older stamp on a changed row, leaves unchanged rows and rows with only an added column alone, and `--clear` blanks changed rows in the JSON and xlsx |
+| `test_checklist_backlinks.py` | The back-link check reports a mapped row its checklist item does not link, matches a shortened mapping term to its heading, and ignores linked and unmapped rows |
 | `test_markdown_render.mjs` | The checklist renders through `markdown.js` with its task boxes, tables, rules, heading ids, anchors and escapes intact, and no script tags or `javascript:` URLs |
 | `test_summary_render.mjs` | Every file in `data/summaries/` still renders, so a change made for the checklist cannot break summaries |
 
