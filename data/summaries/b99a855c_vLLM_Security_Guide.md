@@ -4,7 +4,7 @@ resource_name: vLLM Security Guide
 url: https://docs.vllm.ai/en/latest/usage/security/
 summarized_date: 2026-12-22
 summarized_by: Claude Sonnet 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Network isolation and API protection are left to the deployment

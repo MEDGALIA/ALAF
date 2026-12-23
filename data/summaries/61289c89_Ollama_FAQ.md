@@ -4,7 +4,7 @@ resource_name: Ollama FAQ
 url: https://docs.ollama.com/faq
 summarized_date: 2026-12-22
 summarized_by: Claude Sonnet 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Local by default, with settings that change that

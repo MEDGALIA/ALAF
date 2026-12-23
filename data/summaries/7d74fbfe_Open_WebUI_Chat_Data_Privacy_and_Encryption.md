@@ -4,7 +4,7 @@ resource_name: Open WebUI Chat Data Privacy and Encryption
 url: https://docs.openwebui.com/security/chat-data-privacy-and-encryption
 summarized_date: 2026-12-22
 summarized_by: Claude Sonnet 5.5
-reviewed_by:
+reviewed_by: "@pbuendia"
 ---
 
 ## Encryption at rest and admin access are left to the deployment
