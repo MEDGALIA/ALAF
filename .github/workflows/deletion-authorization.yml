@@ -45,16 +45,17 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version-file: head/.python-version
 
+      # The script and admin list come from base, so a PR cannot edit the check that gates it.
       - name: Check for unauthorized deletions
         working-directory: head
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python src/scripts/check_deletion_authorization.py \
+          python ../base/src/scripts/check_deletion_authorization.py \
             --base-dir ../base/data/json \
             --head-dir data/json \
-            --admins-file .github/RADAR-ADMINS \
+            --admins-file ../base/.github/RADAR-ADMINS \
             --repo ${{ github.repository }} \
             --pr-number ${{ github.event.pull_request.number }}

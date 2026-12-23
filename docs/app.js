@@ -48,7 +48,7 @@ const state = {
   canWrite: false,
   // Knowledgebase is the sheet curators work in, so it is the default scope
   // rather than an unfiltered mix of all three. (#36)
-  filters: { search: "", sheet: DEFAULT_SHEET, type: "", maturity: "", needsVerification: false, hasSummary: false },
+  filters: { search: "", sheet: DEFAULT_SHEET, type: "", sourceClass: "", trust: "", maturity: "", needsVerification: false, hasSummary: false },
   sort: { key: "resource_name", dir: "asc" },
 };
 
@@ -221,11 +221,13 @@ function allRows() {
 }
 
 function visibleRows() {
-  const { search, sheet, type, maturity, needsVerification, hasSummary: summaryOnly } = state.filters;
+  const { search, sheet, type, sourceClass, trust, maturity, needsVerification, hasSummary: summaryOnly } = state.filters;
   const needle = search.trim().toLowerCase();
   let rows = allRows().filter(({ sheetName, record }) => {
     if (sheet && sheetName !== sheet) return false;
     if (type && record.resource_type !== type) return false;
+    if (sourceClass && record.source_class !== sourceClass) return false;
+    if (trust && record.trust_rating !== trust) return false;
     if (maturity && record.maturity_level !== maturity) return false;
     if (needsVerification && verificationStatus(record).level === "verified") return false;
     if (summaryOnly && !hasSummary(record.id)) return false;
@@ -236,23 +238,41 @@ function visibleRows() {
   });
   const { key, dir } = state.sort;
   const sign = dir === "asc" ? 1 : -1;
+  const rank = trustRank();
   return rows.sort((a, b) => {
+    if (key === "trust_rating") return (rank(a.record.trust_rating) - rank(b.record.trust_rating)) * sign;
     const av = key === "sheet" ? a.sheetName : a.record[key] ?? "";
     const bv = key === "sheet" ? b.sheetName : b.record[key] ?? "";
     return String(av).localeCompare(String(bv), undefined, { sensitivity: "base" }) * sign;
   });
 }
 
+// Trust Rating is ordinal, so it sorts in Dictionary term order instead of alphabetically.
+function trustRank() {
+  const terms = state.dictionary?.columns.find((c) => c.key === "trust_rating")?.terms.map((t) => t.name) ?? [];
+  return (value) => {
+    const i = terms.indexOf(value);
+    return i === -1 ? terms.length : i;
+  };
+}
+
 function buildFilterOptions() {
   const types = new Set();
   const maturities = new Set();
+  const classes = new Set();
+  const trusts = new Set();
   for (const { record } of allRows()) {
     if (record.resource_type) types.add(record.resource_type);
+    if (record.source_class) classes.add(record.source_class);
+    if (record.trust_rating) trusts.add(record.trust_rating);
     if (record.maturity_level) maturities.add(record.maturity_level);
   }
   fillSelect($("#filter-sheet"), Object.keys(SHEETS).map((s) => [s, SHEET_LABELS[s]]), "All sheets");
   $("#filter-sheet").value = state.filters.sheet;
   fillSelect($("#filter-type"), [...types].sort().map((t) => [t, t]), "All types");
+  fillSelect($("#filter-source-class"), [...classes].sort().map((c) => [c, c]), "All source classes");
+  const rank = trustRank();
+  fillSelect($("#filter-trust"), [...trusts].sort((a, b) => rank(a) - rank(b)).map((t) => [t, t]), "All ratings");
   fillSelect($("#filter-maturity"), [...maturities].sort().map((m) => [m, m]), "All maturity levels");
 }
 
@@ -295,6 +315,8 @@ function renderTable() {
           ${sortableHeader("resource_name", "Resource")}
           ${sortableHeader("source_organization", "Organization")}
           ${sortableHeader("resource_type", "Type")}
+          ${sortableHeader("source_class", "Class")}
+          ${sortableHeader("trust_rating", "Trust")}
           ${sortableHeader("maturity_level", "Maturity")}
           ${sortableHeader("last_verified", "Verification")}
         </tr>
@@ -374,6 +396,8 @@ function renderRow({ sheetName, record }, showVerify) {
     </td>
     <td>${escapeHtml(record.source_organization || "")}</td>
     <td>${escapeHtml(record.resource_type || "")}</td>
+    <td>${escapeHtml(record.source_class || "")}</td>
+    <td>${escapeHtml(record.trust_rating || "")}</td>
     <td>${escapeHtml(record.maturity_level || "")}</td>
     <td>
       <span class="pill pill--${status.level}">${escapeHtml(status.label)}</span>
@@ -1045,6 +1069,14 @@ function wireControls() {
     state.filters.type = e.target.value;
     renderTable();
   });
+  $("#filter-source-class").addEventListener("change", (e) => {
+    state.filters.sourceClass = e.target.value;
+    renderTable();
+  });
+  $("#filter-trust").addEventListener("change", (e) => {
+    state.filters.trust = e.target.value;
+    renderTable();
+  });
   $("#filter-maturity").addEventListener("change", (e) => {
     state.filters.maturity = e.target.value;
     renderTable();
@@ -1058,10 +1090,12 @@ function wireControls() {
     renderTable();
   });
   $("#filters-reset").addEventListener("click", () => {
-    state.filters = { search: "", sheet: DEFAULT_SHEET, type: "", maturity: "", needsVerification: false, hasSummary: false };
+    state.filters = { search: "", sheet: DEFAULT_SHEET, type: "", sourceClass: "", trust: "", maturity: "", needsVerification: false, hasSummary: false };
     $("#search").value = "";
     $("#filter-sheet").value = DEFAULT_SHEET;
     $("#filter-type").value = "";
+    $("#filter-source-class").value = "";
+    $("#filter-trust").value = "";
     $("#filter-maturity").value = "";
     $("#filter-needs-verification").checked = false;
     $("#filter-has-summary").checked = false;

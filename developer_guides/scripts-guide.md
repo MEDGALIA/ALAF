@@ -15,7 +15,7 @@ All are plain Python 3 scripts with no project framework dependency, runnable st
 
 ## Environment setup
 
-The repo uses a local virtual environment at `.venv/`.
+The repo uses a local virtual environment at `.venv/`, built with Python 3.12 or newer. The version is declared once in [`.python-version`](../.python-version), and the workflows read the same file. Older versions fail, for example `Path.write_text(newline=...)` needs 3.10. On macOS or Linux create the environment with `python3.12 -m venv .venv`.
 
 ```powershell
 python -m venv .venv

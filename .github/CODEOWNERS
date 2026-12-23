@@ -9,3 +9,4 @@ data/alaf/** @pbuendia @gnanabharathy @seykim10 @patbuen1
 .github/CODEOWNERS @pbuendia
 .github/RADAR-ADMINS @pbuendia
 .github/RADAR-CONFIG @pbuendia
+/.python-version @pbuendia

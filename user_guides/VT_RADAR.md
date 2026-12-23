@@ -89,7 +89,7 @@ Work in the `Pending review` panel on the site, or on github.com.
    This is **not** the review — it only releases the automation and records nothing about
    verification. (Confusingly, GitHub also calls this one "Approve". The actual review is step 3.)
    See [Approving workflow runs from forks](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks).
-2. Read the change and open the resource links to check them.
+2. Read the change and open the resource links to check them. Confirm the `Trust Rating` against the four questions in [Describe the source](VT_RADAR_Contributing.md#describe-the-source).
 3. Approve it:
    - **On the site:** click **Approve & merge**, one button does both.
    - **On github.com:** a green **Submit review** button sits in the top-right corner of the PR

@@ -49,7 +49,7 @@ export function sameValue(a, b) {
 // than one long column.
 const SECTIONS = [
   { title: "Identity", keys: ["resource_name", "url", "source_organization", "version"] },
-  { title: "Classification", keys: ["resource_type", "maturity_level", "agentic_features_covered", "topic_focus", "alaf_checklist_mapping"] },
+  { title: "Classification", keys: ["resource_type", "source_class", "trust_rating", "regional_applicability", "maturity_level", "agentic_features_covered", "topic_focus", "alaf_checklist_mapping"] },
   { title: "Dates", keys: ["publication_version_date", "discovery_date", "deprecation_date"] },
 ];
 
