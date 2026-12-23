@@ -8,9 +8,9 @@ Read-only scan. No cell in the workbook was modified. Findings are flagged, not 
 
 ### Knowledgebase
 
-- Total data rows: 31
+- Total data rows: 32
 - Empty rows: 0 (rows none)
-- Populated rows: 31
+- Populated rows: 32
 - Anomalous cells: 0
 
 ### Deprecated
@@ -50,13 +50,13 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Topic Focus (`controlled_multi`)
 
-- Vocabulary size: 29; distinct values in use: 17
+- Vocabulary size: 29; distinct values in use: 18
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Data architecture, analysis and design`, `Data curation and archival`, `Data identity and mapping`, `Data integration and warehousing`, `Data quality management`, `Data rescue`, `Evaluation`, `Explainable and Interpretable`, `FAIR data`, `Fair (harmful bias managed)`, `Model selection`, `Safe`
+- In `Vocabulary` but **never used**: `Data architecture, analysis and design`, `Data curation and archival`, `Data identity and mapping`, `Data integration and warehousing`, `Data quality management`, `Data rescue`, `Explainable and Interpretable`, `FAIR data`, `Fair (harmful bias managed)`, `Model selection`, `Safe`
 
 ### ALAF Checklist Mapping (`controlled_multi`)
 
-- Vocabulary size: 9; distinct values in use: 9
+- Vocabulary size: 10; distinct values in use: 10
 - Used but **not in `Vocabulary`**: none
 - In `Vocabulary` but **never used**: none
 
@@ -80,9 +80,9 @@ Only columns whose `Value Type` is a controlled vocabulary are checked; free-tex
 
 ### Regional Applicability (`controlled_multi`)
 
-- Vocabulary size: 9; distinct values in use: 3
+- Vocabulary size: 9; distinct values in use: 6
 - Used but **not in `Vocabulary`**: none
-- In `Vocabulary` but **never used**: `Africa`, `Asia`, `Canada`, `Latin America and the Caribbean`, `Oceania`, `United Kingdom`
+- In `Vocabulary` but **never used**: `Africa`, `Asia`, `Latin America and the Caribbean`
 
 ## Missing controlled values
 
@@ -92,7 +92,6 @@ Populated rows with an empty controlled-vocabulary cell.
 - row 4: `161f1860` is missing `ALAF Checklist Mapping`
 - row 6: `d6d28dfa` is missing `ALAF Checklist Mapping`
 - row 8: `dbe3741e` is missing `ALAF Checklist Mapping`
-- row 11: `f51ea180` is missing `ALAF Checklist Mapping`
 - row 12: `4ccfda21` is missing `ALAF Checklist Mapping`
 - row 13: `2e24be4d` is missing `ALAF Checklist Mapping`
 
@@ -130,7 +129,7 @@ Declared standards: `EDAM` (http://edamontology.org/topic_3071), `NIST-AI-RMF` (
 
 ### ALAF Checklist Mapping
 
-- Standards-backed terms (9): `Agent Manifesto → ALAF-CHECKLIST`, `Deidentify Data → ALAF-CHECKLIST`, `Human Approval Gate → ALAF-CHECKLIST`, `Model Routing and Data Retention → ALAF-CHECKLIST`, `Outbound Data Controls → ALAF-CHECKLIST`, `Provenance and Reversibility → ALAF-CHECKLIST`, `Remediate Oversharing → ALAF-CHECKLIST`, `Runtime PII Screening → ALAF-CHECKLIST`, `Service Identity and Delegated Access → ALAF-CHECKLIST`
+- Standards-backed terms (10): `Agent Manifesto → ALAF-CHECKLIST`, `Deidentify Data → ALAF-CHECKLIST`, `Human Approval Gate → ALAF-CHECKLIST`, `Model Behaviour Checks → ALAF-CHECKLIST`, `Model Routing and Data Retention → ALAF-CHECKLIST`, `Outbound Data Controls → ALAF-CHECKLIST`, `Provenance and Reversibility → ALAF-CHECKLIST`, `Remediate Oversharing → ALAF-CHECKLIST`, `Runtime PII Screening → ALAF-CHECKLIST`, `Service Identity and Delegated Access → ALAF-CHECKLIST`
 - **Not backed by any standard** (0): none
 
 ### Maturity Level
@@ -168,7 +167,7 @@ Term pairs where one term's words are a subset of the other's. These were left a
 
 ## ALAF Checklist Mapping vs the checklist
 
-Source: `data/alaf/ALAF_CHECKLIST.md` (9 items, 9 vocabulary terms)
+Source: `data/alaf/ALAF_CHECKLIST.md` (10 items, 10 vocabulary terms)
 
 In sync: every checklist item has a term and every term has an item.
 
