@@ -1,8 +1,8 @@
 """Check stamp_verification row stamping: changed rows always carry the approval.
 
 Covers: a changed row with an older stamp is restamped, an unchanged row and a
-row with only an added column keep theirs, and --clear blanks changed rows in
-both JSON and xlsx.
+row with only an added column keep theirs, --clear blanks changed rows in
+both JSON and xlsx, and a row whose summary changed counts as changed.
 
 Usage:
     python src/tests/test_stamp_rows.py
@@ -21,7 +21,12 @@ sys.path.insert(0, str(REPO / "src" / "scripts"))
 import openpyxl  # noqa: E402
 
 from radar_sync_common import load_sheet_json, save_sheet_json  # noqa: E402
-from stamp_verification import apply_json_stamps, apply_xlsx_stamps, find_changed_row_ids  # noqa: E402
+from stamp_verification import (  # noqa: E402
+    apply_json_stamps,
+    apply_xlsx_stamps,
+    changed_summary_row_ids,
+    find_changed_row_ids,
+)
 
 JSON_DIR = REPO / "data" / "json"
 XLSX = REPO / "data" / "VANTAGE-Technology-Radar.xlsx"
@@ -77,6 +82,18 @@ def main() -> int:
     row = next(r for r in ws.iter_rows(min_row=2) if r[headers["ID"] - 1].value == edited["id"])
     check("clear blanks the changed row in xlsx",
           row[headers["Verified By"] - 1].value is None and row[headers["Last Verified"] - 1].value is None)
+
+    # A summary edited without touching its row still marks that row changed.
+    sum_base, sum_head = tmp / "sum_base", tmp / "sum_head"
+    sum_base.mkdir()
+    sum_head.mkdir()
+    (sum_base / f"{untouched['id']}_Same.md").write_text("same\n", encoding="utf-8")
+    (sum_head / f"{untouched['id']}_Same.md").write_text("same\n", encoding="utf-8")
+    (sum_base / "abcd1234_Edited.md").write_text("old\n", encoding="utf-8")
+    (sum_head / "abcd1234_Edited.md").write_text("new\n", encoding="utf-8")
+    (sum_head / "ef567890_New.md").write_text("new\n", encoding="utf-8")
+    check("a changed or new summary marks its row changed, an unchanged one does not",
+          changed_summary_row_ids(sum_head, sum_base) == {"abcd1234", "ef567890"})
 
     shutil.rmtree(tmp)
     print("All checks passed." if not failures else f"{len(failures)} check(s) failed.")

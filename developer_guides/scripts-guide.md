@@ -212,8 +212,8 @@ Six suites, no dependencies beyond Python and Node, no network and no browser. R
 | Suite | Covers |
 |---|---|
 | `test_front_matter_yaml.py` | Front matter in `data/summaries/` and `data/alaf/` parses as YAML. GitHub renders it as a table and shows a parse error instead of the file when it does not, and `@` cannot start a plain YAML scalar, so handles are quoted |
-| `test_stamp_markdown.py` | `stamp_markdown` stamps a changed file with a blank `reviewed_by`, skips an unchanged one, never overwrites an existing reviewer, and leaves the body alone |
-| `test_stamp_rows.py` | Row stamping replaces an older stamp on a changed row, leaves unchanged rows and rows with only an added column alone, and `--clear` blanks changed rows in the JSON and xlsx |
+| `test_stamp_markdown.py` | `stamp_markdown` stamps a changed file with a blank `reviewed_by`, skips an unchanged one, replaces an existing reviewer, clears it for `no-verify`, and leaves the body alone |
+| `test_stamp_rows.py` | Row stamping replaces an older stamp on a changed row, leaves unchanged rows and rows with only an added column alone, `--clear` blanks changed rows in the JSON and xlsx, and a row whose summary changed counts as changed |
 | `test_checklist_backlinks.py` | The back-link check reports a mapped row its checklist item does not link, matches a shortened mapping term to its heading, and ignores linked and unmapped rows |
 | `test_markdown_render.mjs` | The checklist renders through `markdown.js` with its task boxes, tables, rules, heading ids, anchors and escapes intact, and no script tags or `javascript:` URLs |
 | `test_summary_render.mjs` | Every file in `data/summaries/` still renders, so a change made for the checklist cannot break summaries |
