@@ -17,6 +17,9 @@ control, PII handling, or leak prevention, whether or not it names a specific re
 - **Too old**: published more than 3 years ago, with no strong reason to include it anyway. The
   agentic AI field moves fast; a dated resource usually describes capabilities or risks that no
   longer match current practice.
+- **A single vulnerability**: one CVE or one advisory does not get its own row. Add it as an
+  example to the summary of the affected product's row, linked to its page in the
+  [National Vulnerability Database](https://nvd.nist.gov/vuln/), which has its own row.
 
 Search the table first. If a close match exists, add to or correct that resource's summary
 instead of adding a new row.
