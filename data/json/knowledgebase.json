@@ -943,42 +943,6 @@
       "_content_hash": "d06ac305746204c981de1021af482c66370724c7f5aa90f6526d403c137737c5"
     },
     {
-      "id": "aa9078b9",
-      "resource_name": "Ollama Vulnerability Advisories",
-      "url": "https://kb.cert.org/vuls/id/518910",
-      "source_organization": "CERT Coordination Center (CERT/CC)",
-      "last_verified": "2026-12-23",
-      "verified_by": "@pbuendia",
-      "added_edited_by": "Claude (requested by @pbuendia)",
-      "last_updated": "2026-12-22",
-      "version": "",
-      "publication_version_date": "2026-04-22",
-      "resource_type": "Security Guidance & Resources",
-      "agentic_features_covered": [
-        "Risk Controls",
-        "Deployment patterns"
-      ],
-      "topic_focus": [
-        "Security",
-        "Self-hosted AI",
-        "Infrastructure Security"
-      ],
-      "alaf_checklist_mapping": [
-        "Service Identity and Delegated Access",
-        "Outbound Data Controls"
-      ],
-      "relevance_to_research_cyberinfrastructure": "Primary source for how an exposed Ollama server leaks memory and data, since Ollama publishes no advisories of its own",
-      "maturity_level": "Emerging",
-      "notes_key_takeaways": "CVE-2026-5757: a crafted model file leaks server memory, and the leak can be pushed to an outside registry. No patch at publication. Further Ollama CVEs are listed in the summary. Detail in the summary.",
-      "discovery_date": "2026-12-22",
-      "source_class": "Standards Body or Regulator",
-      "trust_rating": "High",
-      "regional_applicability": [
-        "Global"
-      ],
-      "_content_hash": "1b520c91ca9aaf00f06f6f6ec79927b06d52e626ee1b5d4bb3ae6dd236b40d00"
-    },
-    {
       "id": "ac34d6c7",
       "resource_name": "HHS Guidance on HIPAA and Cloud Computing",
       "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
@@ -1123,6 +1087,42 @@
         "Oceania"
       ],
       "_content_hash": "f89abb0e574c321cb68af46357acf453facca40e280ab862a9311ff0195e1f8c"
+    },
+    {
+      "id": "e9df6e9d",
+      "resource_name": "National Vulnerability Database (NVD)",
+      "url": "https://nvd.nist.gov/vuln/",
+      "source_organization": "National Institute of Standards and Technology (NIST)",
+      "last_verified": "",
+      "verified_by": "",
+      "added_edited_by": "Claude (requested by @pbuendia)",
+      "last_updated": "2026-12-29",
+      "version": "",
+      "publication_version_date": "",
+      "resource_type": "Security Guidance & Resources",
+      "agentic_features_covered": [
+        "Risk Controls",
+        "Cybersecurity"
+      ],
+      "topic_focus": [
+        "Security",
+        "Infrastructure Security",
+        "Self-hosted AI"
+      ],
+      "alaf_checklist_mapping": [
+        "Service Identity and Delegated Access",
+        "Outbound Data Controls"
+      ],
+      "relevance_to_research_cyberinfrastructure": "Catalog of known flaws, by product and version, for every self-hosted component of an agent deployment",
+      "maturity_level": "Mature",
+      "notes_key_takeaways": "Every CVE record, with NIST's severity score, flaw type and affected versions. New records can wait for analysis, so a product search can miss them. Example: CVE-2026-5757 in Ollama.",
+      "discovery_date": "2026-12-29",
+      "source_class": "Standards Body or Regulator",
+      "trust_rating": "High",
+      "regional_applicability": [
+        "Global"
+      ],
+      "_content_hash": "0c86f2f64b581d9a9672ee366ef2765bcb0e49b191fca76df5d3f47b82ed426a"
     }
   ]
 }
