@@ -106,14 +106,14 @@ Work in the `Pending review` panel on the site, or on github.com.
 
 Within about a minute a commit from `vt-radar-verification-bot` lands on `main` and writes:
 
-- `Verified By` and `Last Verified` on every row that changed, using your handle and the date you approved. An older stamp is replaced, since it does not cover the new content. A column added by the pull request does not count as a change.
-- `reviewed_by` in the front matter of any summary file the pull request changed.
+- `Verified By` and `Last Verified` on every row that changed, including a row whose summary changed, using your handle and the date you approved. An older stamp is replaced, since it does not cover the new content. A column added by the pull request does not count as a change.
+- `reviewed_by` in the front matter of any summary file, or the ALAF Checklist, that the pull request changed, replacing an older reviewer, as for rows.
 
 The bot also comments on the pull request saying what it stamped.
 
 **You cannot approve your own pull request.** GitHub blocks this for everyone, including admins. Another curator has to review it.
 
-**Bulk or mechanical edits:** if you did not check the resources row by row, add the **`no-verify`** label before merging. The changed rows are then cleared to Unverified instead of stamped.
+**Bulk or mechanical edits:** if you did not check the resources row by row, add the **`no-verify`** label before merging. The changed rows are then cleared to Unverified instead of stamped, and so is `reviewed_by` on the changed summaries and checklist.
 
 ## Alternative route: upload the spreadsheet
 

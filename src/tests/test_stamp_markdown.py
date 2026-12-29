@@ -1,8 +1,8 @@
 """Check stamp_verification.stamp_markdown against the real checklist.
 
-Covers the four cases that matter: a changed file with a blank reviewer gets
-stamped, an unchanged file does not, an existing reviewer is never overwritten,
-and the body is left byte for byte alone. (#40)
+Covers: a changed file with a blank reviewer gets stamped, an unchanged file
+does not, an existing reviewer is replaced, an empty reviewer clears the
+field, and the body is left byte for byte alone. (#40)
 
 Usage:
     python src/tests/test_stamp_markdown.py
@@ -94,15 +94,21 @@ def main() -> int:
     shutil.copy(SRC, base / SRC.name)
     check("unchanged file is skipped", stamp_markdown(head, base, REVIEWER) == [])
 
-    # Reviewer already present -> preserved.
+    # Reviewer already present -> replaced, as a changed row's stamp is; an
+    # empty reviewer (no-verify) clears it.
     head, base = fresh(tmp)
     (head / SRC.name).write_text(
-        SRC.read_text(encoding="utf-8").replace("reviewed_by:", "reviewed_by: @someoneElse"),
-        encoding="utf-8",
+        unreviewed.replace("reviewed_by:", 'reviewed_by: "@someoneElse"', 1), encoding="utf-8"
     )
     (base / SRC.name).write_text("different content\n", encoding="utf-8")
-    check("existing reviewer preserved", stamp_markdown(head, base, REVIEWER) == [])
-    check("existing handle intact", "@someoneElse" in (head / SRC.name).read_text(encoding="utf-8"))
+    got = stamp_markdown(head, base, REVIEWER)
+    text = (head / SRC.name).read_text(encoding="utf-8")
+    check("existing reviewer is replaced", got == [SRC.name] and f'reviewed_by: "{REVIEWER}"' in text
+          and "@someoneElse" not in text, str(got))
+    check("replaced front matter is valid yaml", yaml_ok(text), yaml_err(text))
+    stamp_markdown(head, base, "")
+    text = (head / SRC.name).read_text(encoding="utf-8")
+    check("empty reviewer clears the field", re.search(r"(?m)^reviewed_by:$", text) is not None)
 
     # Body untouched by stamping.
     head, base = fresh(tmp)

@@ -9,7 +9,8 @@ that, only a self-created GitHub App can. (PR #20)
 
 Every row that is new or whose existing fields changed in this PR gets
 stamped, replacing any older stamp, because an earlier verification does not
-cover the new content. A column added by the PR is not an edit. With
+cover the new content. A row whose summary the PR added or changed counts as
+changed too. A column added by the PR is not an edit. With
 --clear (the PR carries the `no-verify` label) those rows are cleared to
 unverified instead.
 
@@ -65,6 +66,27 @@ def find_changed_row_ids(base_dir: Path, head_dir: Path) -> set[str]:
         if content_hash(old) != content_hash({k: rec.get(k) for k in old}):
             changed.add(row_id)
     return changed
+
+
+def _changed_markdown(head_dir: Path, base_dir: Path) -> list[Path]:
+    """Markdown files in head_dir that the PR added or changed."""
+    if not head_dir.is_dir():
+        return []
+    changed = []
+    for path in sorted(head_dir.glob("*.md")):
+        base_path = base_dir / path.name
+        if not base_path.exists() or base_path.read_text(encoding="utf-8") != path.read_text(encoding="utf-8"):
+            changed.append(path)
+    return changed
+
+
+def changed_summary_row_ids(head_dir: Path, base_dir: Path) -> set[str]:
+    """Row IDs whose summary the PR added or changed.
+
+    A summary is part of its row's resource, so editing only the summary still
+    needs the row restamped. Summary files are named "<id>_<resource name>.md".
+    """
+    return {path.name.split("_", 1)[0] for path in _changed_markdown(head_dir, base_dir)}
 
 
 def approving_review(repo: str, pr_number: int) -> tuple[str, str] | None:
@@ -126,26 +148,22 @@ def apply_xlsx_stamps(xlsx_path: Path, row_ids: set[str], approver: str, approve
 
 
 def stamp_markdown(head_dir: Path, base_dir: Path, reviewer: str) -> list[str]:
-    """Fill a blank `reviewed_by` on Markdown files this PR changed.
+    """Write `reviewed_by` on Markdown files this PR changed.
 
-    Only files touched by the PR, and only where the field is still blank, so a
-    hand-entered reviewer is never overwritten. Used for data/summaries and
-    data/alaf, which share the front matter key. (#40)
+    Only files touched by the PR. An existing reviewer is replaced, as a changed
+    row's stamp is, since it does not cover the new content; an empty reviewer
+    clears the field (no-verify). Used for data/summaries and data/alaf, which
+    share the front matter key. (#40)
     """
-    if not head_dir.is_dir():
-        return []
     stamped = []
-    for path in sorted(head_dir.glob("*.md")):
+    pattern = r"(?m)^reviewed_by:.*$"
+    # Quoted: "@" is a reserved YAML indicator and cannot start a plain
+    # scalar, so an unquoted handle breaks GitHub's front matter render. (#40)
+    value = f'reviewed_by: "{reviewer}"' if reviewer else "reviewed_by:"
+    for path in _changed_markdown(head_dir, base_dir):
         text = path.read_text(encoding="utf-8")
-        base_path = base_dir / path.name
-        if base_path.exists() and base_path.read_text(encoding="utf-8") == text:
-            continue
-        # Quoted: "@" is a reserved YAML indicator and cannot start a plain
-        # scalar, so an unquoted handle breaks GitHub's front matter render. (#40)
-        updated, count = re.subn(
-            r"(?m)^reviewed_by:[^\S\r\n]*$", f'reviewed_by: "{reviewer}"', text, count=1
-        )
-        if count:
+        updated, count = re.subn(pattern, value, text, count=1)
+        if count and updated != text:
             path.write_text(updated, encoding="utf-8", newline="\n")
             stamped.append(path.name)
     return stamped
@@ -165,8 +183,23 @@ def main() -> None:
     parser.add_argument("--clear", action="store_true", help="no-verify label: clear changed rows instead of stamping")
     args = parser.parse_args()
 
+    changed_ids = find_changed_row_ids(args.base_dir, args.write_dir)
+    if args.summaries_dir and args.base_summaries_dir:
+        changed_ids |= changed_summary_row_ids(args.summaries_dir, args.base_summaries_dir)
+    markdown_dirs = [
+        (head_dir, base_dir, label)
+        for head_dir, base_dir, label in (
+            (args.summaries_dir, args.base_summaries_dir, "summary"),
+            (args.alaf_dir, args.base_alaf_dir, "ALAF"),
+        )
+        if head_dir and base_dir
+    ]
+
     if args.clear:
-        changed_ids = find_changed_row_ids(args.base_dir, args.write_dir)
+        for head_dir, base_dir, label in markdown_dirs:
+            files = stamp_markdown(head_dir, base_dir, "")
+            if files:
+                print(f"no-verify: cleared reviewed_by on {len(files)} {label} file(s): {files}")
         cleared = apply_json_stamps(args.write_dir, changed_ids, "", "")
         apply_xlsx_stamps(args.xlsx, cleared, "", "")
         print(f"no-verify: cleared verification on {len(cleared)} changed row(s): {sorted(cleared)}")
@@ -179,16 +212,11 @@ def main() -> None:
     handle, approved_date = approval
     approver = f"@{handle}"
 
-    for head_dir, base_dir, label in (
-        (args.summaries_dir, args.base_summaries_dir, "summary"),
-        (args.alaf_dir, args.base_alaf_dir, "ALAF"),
-    ):
-        if head_dir and base_dir:
-            files = stamp_markdown(head_dir, base_dir, approver)
-            if files:
-                print(f"Stamped reviewed_by={approver} on {len(files)} {label} file(s): {files}")
+    for head_dir, base_dir, label in markdown_dirs:
+        files = stamp_markdown(head_dir, base_dir, approver)
+        if files:
+            print(f"Stamped reviewed_by={approver} on {len(files)} {label} file(s): {files}")
 
-    changed_ids = find_changed_row_ids(args.base_dir, args.write_dir)
     if not changed_ids:
         print("No rows changed in this PR -- nothing to stamp.")
         return
